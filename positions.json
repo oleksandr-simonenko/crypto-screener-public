@@ -1,51 +1,348 @@
 {
   "open": [
     {
-      "sym": "ZORA",
-      "name": "Zora",
-      "cg_id": "zora",
-      "entry_date": "2026-08-31",
-      "entry_price": 0.00937186,
-      "last_price": 0.00610845,
-      "peak_price": 0.00937186,
-      "trough_price": 0.00610845,
-      "score": 75,
-      "revolut": true,
+      "sym": "XDP",
+      "name": "Doppler Finance",
+      "cg_id": "doppler-finance",
+      "entry_date": "2026-10-12",
+      "entry_price": 0.02114608,
+      "last_price": 0.01271089,
+      "peak_price": 0.02114608,
+      "trough_price": 0.01160947,
+      "score": 65,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 59,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -20.6,
+          "date": "2026-11-05"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -40.6,
+          "date": "2026-11-26"
+        }
+      }
+    },
+    {
+      "sym": "AIA",
+      "name": "DeAgentAI",
+      "cg_id": "aia",
+      "entry_date": "2026-10-15",
+      "entry_price": 0.075057,
+      "last_price": 0.0268035,
+      "peak_price": 0.075549,
+      "trough_price": 0.0268035,
+      "score": 70,
+      "revolut": false,
       "stake_usd": 100,
       "miss": 0,
       "age_days": 56,
       "shadow": {
         "t20": {
           "fired": true,
-          "ret": -22.4,
-          "date": "2026-09-03"
+          "ret": -19.8,
+          "date": "2026-11-09"
         },
         "t30": {
           "fired": true,
-          "ret": -30.9,
-          "date": "2026-10-15"
+          "ret": -56.3,
+          "date": "2026-12-04"
         }
       }
     },
     {
-      "sym": "BTR",
-      "name": "Bitlayer",
-      "cg_id": "bitlayer-bitvm",
-      "entry_date": "2026-09-03",
-      "entry_price": 0.05154,
-      "last_price": 0.056166,
-      "peak_price": 0.056251,
-      "trough_price": 0.04304798,
+      "sym": "NEWT",
+      "name": "Newton Protocol",
+      "cg_id": "newton-protocol",
+      "entry_date": "2026-10-15",
+      "entry_price": 0.0421426,
+      "last_price": 0.02767655,
+      "peak_price": 0.04364054,
+      "trough_price": 0.02767655,
+      "score": 68,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 56,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -17.7,
+          "date": "2026-11-23"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -30.7,
+          "date": "2026-12-07"
+        }
+      }
+    },
+    {
+      "sym": "KAT",
+      "name": "Katana",
+      "cg_id": "katana-network-token",
+      "entry_date": "2026-10-19",
+      "entry_price": 0.00411587,
+      "last_price": 0.00243968,
+      "peak_price": 0.0047394,
+      "trough_price": 0.00215631,
+      "score": 75,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 52,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -9.6,
+          "date": "2026-11-05"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -23.3,
+          "date": "2026-11-12"
+        }
+      }
+    },
+    {
+      "sym": "WHUF",
+      "name": "Whuffie",
+      "cg_id": "whuffie",
+      "entry_date": "2026-10-19",
+      "entry_price": 2.56,
+      "last_price": 0.835606,
+      "peak_price": 2.79,
+      "trough_price": 0.818293,
+      "score": 70,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 52,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -16.0,
+          "date": "2026-10-26"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -24.6,
+          "date": "2026-10-29"
+        }
+      }
+    },
+    {
+      "sym": "BLEND",
+      "name": "Fluent",
+      "cg_id": "fluent-network",
+      "entry_date": "2026-10-19",
+      "entry_price": 0.04914103,
+      "last_price": 0.0357637,
+      "peak_price": 0.05669,
+      "trough_price": 0.0357637,
+      "score": 70,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 52,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -8.4,
+          "date": "2026-11-16"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -26.1,
+          "date": "2026-12-07"
+        }
+      }
+    },
+    {
+      "sym": "DNA",
+      "name": "NeoSoul",
+      "cg_id": "neosoul",
+      "entry_date": "2026-10-22",
+      "entry_price": 0.201238,
+      "last_price": 0.139045,
+      "peak_price": 0.201238,
+      "trough_price": 0.133855,
+      "score": 65,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 49,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -23.3,
+          "date": "2026-11-12"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -33.5,
+          "date": "2026-11-26"
+        }
+      }
+    },
+    {
+      "sym": "IRYS",
+      "name": "Irys",
+      "cg_id": "irys",
+      "entry_date": "2026-10-26",
+      "entry_price": 0.02854032,
+      "last_price": 0.01143842,
+      "peak_price": 0.02854032,
+      "trough_price": 0.01143842,
       "score": 85,
       "revolut": false,
       "stake_usd": 100,
       "miss": 0,
-      "age_days": 53,
+      "age_days": 45,
       "shadow": {
         "t20": {
           "fired": true,
-          "ret": -16.5,
-          "date": "2026-10-19"
+          "ret": -21.7,
+          "date": "2026-10-29"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -30.1,
+          "date": "2026-11-02"
+        }
+      }
+    },
+    {
+      "sym": "BREV",
+      "name": "Brevis",
+      "cg_id": "brevis",
+      "entry_date": "2026-10-26",
+      "entry_price": 0.080131,
+      "last_price": 0.050337,
+      "peak_price": 0.081531,
+      "trough_price": 0.047767,
+      "score": 85,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 45,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -21.3,
+          "date": "2026-11-12"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -32.7,
+          "date": "2026-11-30"
+        }
+      }
+    },
+    {
+      "sym": "HAEDAL",
+      "name": "Haedal Protocol",
+      "cg_id": "haedal",
+      "entry_date": "2026-11-02",
+      "entry_price": 0.02634362,
+      "last_price": 0.01477548,
+      "peak_price": 0.02634362,
+      "trough_price": 0.01374095,
+      "score": 95,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 38,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -22.5,
+          "date": "2026-11-16"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -31.0,
+          "date": "2026-11-23"
+        }
+      }
+    },
+    {
+      "sym": "INIT",
+      "name": "Initia",
+      "cg_id": "initia",
+      "entry_date": "2026-11-02",
+      "entry_price": 0.141294,
+      "last_price": 0.142324,
+      "peak_price": 0.142324,
+      "trough_price": 0.085749,
+      "score": 75,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 38,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -27.1,
+          "date": "2026-11-16"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -39.3,
+          "date": "2026-11-23"
+        }
+      }
+    },
+    {
+      "sym": "AXIS",
+      "name": "Axis Robotics",
+      "cg_id": "axis-robotics",
+      "entry_date": "2026-11-02",
+      "entry_price": 0.123156,
+      "last_price": 0.062699,
+      "peak_price": 0.139255,
+      "trough_price": 0.053371,
+      "score": 75,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 38,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -9.9,
+          "date": "2026-11-09"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -23.1,
+          "date": "2026-11-12"
+        }
+      }
+    },
+    {
+      "sym": "TRUST",
+      "name": "Intuition",
+      "cg_id": "intuition",
+      "entry_date": "2026-11-02",
+      "entry_price": 0.052147,
+      "last_price": 0.074477,
+      "peak_price": 0.074477,
+      "trough_price": 0.04245301,
+      "score": 65,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 38,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -18.6,
+          "date": "2026-11-16"
         },
         "t30": {
           "fired": false,
@@ -55,204 +352,15 @@
       }
     },
     {
-      "sym": "ROBO",
-      "name": "Fabric Protocol",
-      "cg_id": "robo-token-2",
-      "entry_date": "2026-09-03",
-      "entry_price": 0.01172245,
-      "last_price": 0.00552578,
-      "peak_price": 0.01172245,
-      "trough_price": 0.00552578,
-      "score": 75,
-      "revolut": false,
-      "stake_usd": 100,
-      "miss": 0,
-      "age_days": 53,
-      "shadow": {
-        "t20": {
-          "fired": true,
-          "ret": -28.7,
-          "date": "2026-09-14"
-        },
-        "t30": {
-          "fired": true,
-          "ret": -30.8,
-          "date": "2026-10-08"
-        }
-      }
-    },
-    {
-      "sym": "FLOCK",
-      "name": "FLOCK",
-      "cg_id": "flock-2",
-      "entry_date": "2026-09-03",
-      "entry_price": 0.0391626,
-      "last_price": 0.04052161,
-      "peak_price": 0.075968,
-      "trough_price": 0.0391626,
-      "score": 75,
-      "revolut": false,
-      "stake_usd": 100,
-      "miss": 0,
-      "age_days": 53,
-      "shadow": {
-        "t20": {
-          "fired": true,
-          "ret": 49.3,
-          "date": "2026-10-08"
-        },
-        "t30": {
-          "fired": true,
-          "ret": 30.2,
-          "date": "2026-10-12"
-        }
-      }
-    },
-    {
-      "sym": "DEBIT",
-      "name": "Teller",
-      "cg_id": "teller",
-      "entry_date": "2026-09-07",
-      "entry_price": 1.7,
-      "last_price": 1.1,
-      "peak_price": 3.25,
-      "trough_price": 1.1,
-      "score": 75,
-      "revolut": false,
-      "stake_usd": 100,
-      "miss": 0,
-      "age_days": 49,
-      "shadow": {
-        "t20": {
-          "fired": true,
-          "ret": 50.6,
-          "date": "2026-09-17"
-        },
-        "t30": {
-          "fired": true,
-          "ret": 21.2,
-          "date": "2026-09-24"
-        }
-      }
-    },
-    {
-      "sym": "HEMI",
-      "name": "Hemi",
-      "cg_id": "hemi",
-      "entry_date": "2026-09-07",
-      "entry_price": 0.00894011,
-      "last_price": 0.00464751,
-      "peak_price": 0.00894011,
-      "trough_price": 0.00464751,
-      "score": 75,
-      "revolut": false,
-      "stake_usd": 100,
-      "miss": 0,
-      "age_days": 49,
-      "shadow": {
-        "t20": {
-          "fired": true,
-          "ret": -31.5,
-          "date": "2026-09-14"
-        },
-        "t30": {
-          "fired": true,
-          "ret": -31.5,
-          "date": "2026-09-14"
-        }
-      }
-    },
-    {
-      "sym": "BIRB",
-      "name": "Moonbirds",
-      "cg_id": "moonbirds",
-      "entry_date": "2026-09-10",
-      "entry_price": 0.067928,
-      "last_price": 0.067341,
-      "peak_price": 0.068154,
-      "trough_price": 0.04672381,
-      "score": 90,
-      "revolut": false,
-      "stake_usd": 100,
-      "miss": 0,
-      "age_days": 46,
-      "shadow": {
-        "t20": {
-          "fired": true,
-          "ret": -27.3,
-          "date": "2026-10-15"
-        },
-        "t30": {
-          "fired": true,
-          "ret": -31.2,
-          "date": "2026-10-19"
-        }
-      }
-    },
-    {
-      "sym": "TREE",
-      "name": "Treehouse",
-      "cg_id": "treehouse",
-      "entry_date": "2026-09-14",
-      "entry_price": 0.04501643,
-      "last_price": 0.03792392,
-      "peak_price": 0.04698554,
-      "trough_price": 0.03618644,
-      "score": 80,
-      "revolut": true,
-      "stake_usd": 100,
-      "miss": 0,
-      "age_days": 42,
-      "shadow": {
-        "t20": {
-          "fired": true,
-          "ret": -19.6,
-          "date": "2026-10-19"
-        },
-        "t30": {
-          "fired": false,
-          "ret": null,
-          "date": null
-        }
-      }
-    },
-    {
-      "sym": "SOPH",
-      "name": "Sophon",
-      "cg_id": "sophon",
-      "entry_date": "2026-09-17",
-      "entry_price": 0.00390844,
-      "last_price": 0.00141988,
-      "peak_price": 0.00444019,
-      "trough_price": 0.00141988,
-      "score": 75,
-      "revolut": false,
-      "stake_usd": 100,
-      "miss": 0,
-      "age_days": 39,
-      "shadow": {
-        "t20": {
-          "fired": true,
-          "ret": -10.2,
-          "date": "2026-09-28"
-        },
-        "t30": {
-          "fired": true,
-          "ret": -37.2,
-          "date": "2026-10-15"
-        }
-      }
-    },
-    {
-      "sym": "OPN",
-      "name": "Opinion",
-      "cg_id": "opinion",
-      "entry_date": "2026-09-21",
-      "entry_price": 0.05003,
-      "last_price": 0.0485238,
-      "peak_price": 0.06447,
-      "trough_price": 0.04831163,
-      "score": 75,
+      "sym": "AKE",
+      "name": "Akedo",
+      "cg_id": "akedo",
+      "entry_date": "2026-11-05",
+      "entry_price": 0.00258169,
+      "last_price": 0.00053103,
+      "peak_price": 0.01071245,
+      "trough_price": 0.00053103,
+      "score": 70,
       "revolut": false,
       "stake_usd": 100,
       "miss": 0,
@@ -260,80 +368,134 @@
       "shadow": {
         "t20": {
           "fired": true,
-          "ret": -3.4,
-          "date": "2026-10-19"
+          "ret": 9.5,
+          "date": "2026-11-12"
         },
         "t30": {
-          "fired": false,
-          "ret": null,
-          "date": null
+          "fired": true,
+          "ret": 9.5,
+          "date": "2026-11-12"
         }
       }
     },
     {
-      "sym": "CP",
-      "name": "Cluster Protocol",
-      "cg_id": "cluster-protocol",
-      "entry_date": "2026-09-24",
-      "entry_price": 0.01268577,
-      "last_price": 0.00857386,
-      "peak_price": 0.01268577,
-      "trough_price": 0.00845966,
-      "score": 65,
+      "sym": "AIN",
+      "name": "Infinity Ground",
+      "cg_id": "infinity-ground",
+      "entry_date": "2026-11-05",
+      "entry_price": 0.276451,
+      "last_price": 0.064516,
+      "peak_price": 0.276451,
+      "trough_price": 0.064516,
+      "score": 70,
       "revolut": false,
       "stake_usd": 100,
       "miss": 0,
-      "age_days": 32,
+      "age_days": 35,
       "shadow": {
         "t20": {
           "fired": true,
-          "ret": -30.0,
-          "date": "2026-10-15"
+          "ret": -62.1,
+          "date": "2026-11-09"
         },
         "t30": {
           "fired": true,
-          "ret": -30.0,
-          "date": "2026-10-15"
+          "ret": -62.1,
+          "date": "2026-11-09"
         }
       }
     },
     {
-      "sym": "B2",
-      "name": "BSquared Network",
-      "cg_id": "bsquared-network",
-      "entry_date": "2026-09-24",
-      "entry_price": 0.494988,
-      "last_price": 0.421268,
-      "peak_price": 0.535965,
-      "trough_price": 0.407411,
-      "score": 65,
+      "sym": "JCT",
+      "name": "Janction",
+      "cg_id": "janction",
+      "entry_date": "2026-11-05",
+      "entry_price": 0.00362653,
+      "last_price": 0.00083771,
+      "peak_price": 0.00991856,
+      "trough_price": 0.00083419,
+      "score": 70,
       "revolut": false,
       "stake_usd": 100,
       "miss": 0,
-      "age_days": 32,
+      "age_days": 35,
       "shadow": {
         "t20": {
           "fired": true,
-          "ret": -17.2,
-          "date": "2026-10-15"
+          "ret": -22.2,
+          "date": "2026-11-12"
         },
         "t30": {
-          "fired": false,
-          "ret": null,
-          "date": null
+          "fired": true,
+          "ret": -22.2,
+          "date": "2026-11-12"
         }
       }
     },
     {
-      "sym": "EDGE",
-      "name": "Definitive",
-      "cg_id": "definitive",
-      "entry_date": "2026-09-28",
-      "entry_price": 0.114952,
-      "last_price": 0.081598,
-      "peak_price": 0.115676,
-      "trough_price": 0.081598,
+      "sym": "HUMA",
+      "name": "Huma Finance",
+      "cg_id": "huma-finance",
+      "entry_date": "2026-11-09",
+      "entry_price": 0.01039012,
+      "last_price": 0.00510004,
+      "peak_price": 0.01039012,
+      "trough_price": 0.00510004,
       "score": 75,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 31,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -22.2,
+          "date": "2026-11-12"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -34.9,
+          "date": "2026-11-26"
+        }
+      }
+    },
+    {
+      "sym": "NXPC",
+      "name": "Nexpace",
+      "cg_id": "nexpace",
+      "entry_date": "2026-11-09",
+      "entry_price": 0.154751,
+      "last_price": 0.094882,
+      "peak_price": 0.154751,
+      "trough_price": 0.094882,
+      "score": 75,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 31,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -23.7,
+          "date": "2026-12-04"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -38.5,
+          "date": "2026-12-07"
+        }
+      }
+    },
+    {
+      "sym": "PRL",
+      "name": "Perle",
+      "cg_id": "perle",
+      "entry_date": "2026-11-12",
+      "entry_price": 0.07252,
+      "last_price": 0.053747,
+      "peak_price": 0.07252,
+      "trough_price": 0.052347,
+      "score": 85,
       "revolut": false,
       "stake_usd": 100,
       "miss": 0,
@@ -341,8 +503,8 @@
       "shadow": {
         "t20": {
           "fired": true,
-          "ret": -29.0,
-          "date": "2026-10-26"
+          "ret": -27.8,
+          "date": "2026-12-07"
         },
         "t30": {
           "fired": false,
@@ -352,78 +514,78 @@
       }
     },
     {
-      "sym": "LA",
-      "name": "Lagrange",
-      "cg_id": "lagrange",
-      "entry_date": "2026-09-28",
-      "entry_price": 0.067456,
-      "last_price": 0.058367,
-      "peak_price": 0.070001,
-      "trough_price": 0.052913,
-      "score": 75,
-      "revolut": true,
-      "stake_usd": 100,
-      "miss": 0,
-      "age_days": 28,
-      "shadow": {
-        "t20": {
-          "fired": true,
-          "ret": -21.6,
-          "date": "2026-10-19"
-        },
-        "t30": {
-          "fired": false,
-          "ret": null,
-          "date": null
-        }
-      }
-    },
-    {
-      "sym": "SAGA",
-      "name": "Saga",
-      "cg_id": "saga-2",
-      "entry_date": "2026-09-28",
-      "entry_price": 0.026912,
-      "last_price": 0.01784236,
-      "peak_price": 0.026912,
-      "trough_price": 0.01784236,
-      "score": 75,
-      "revolut": false,
-      "stake_usd": 100,
-      "miss": 0,
-      "age_days": 28,
-      "shadow": {
-        "t20": {
-          "fired": true,
-          "ret": -21.8,
-          "date": "2026-10-12"
-        },
-        "t30": {
-          "fired": true,
-          "ret": -30.3,
-          "date": "2026-10-19"
-        }
-      }
-    },
-    {
-      "sym": "PROMPT",
-      "name": "Wayfinder",
-      "cg_id": "wayfinder",
-      "entry_date": "2026-10-01",
-      "entry_price": 0.02262408,
-      "last_price": 0.01704593,
-      "peak_price": 0.02262408,
-      "trough_price": 0.01672824,
+      "sym": "BIRB",
+      "name": "Moonbirds",
+      "cg_id": "moonbirds",
+      "entry_date": "2026-11-16",
+      "entry_price": 0.067332,
+      "last_price": 0.057423,
+      "peak_price": 0.068956,
+      "trough_price": 0.051694,
       "score": 80,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 24,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -21.1,
+          "date": "2026-11-26"
+        },
+        "t30": {
+          "fired": false,
+          "ret": null,
+          "date": null
+        }
+      }
+    },
+    {
+      "sym": "ZKC",
+      "name": "Boundless",
+      "cg_id": "boundless",
+      "entry_date": "2026-11-19",
+      "entry_price": 0.02655748,
+      "last_price": 0.01743597,
+      "peak_price": 0.02655748,
+      "trough_price": 0.01743597,
+      "score": 85,
       "revolut": true,
       "stake_usd": 100,
       "miss": 0,
-      "age_days": 25,
+      "age_days": 21,
       "shadow": {
         "t20": {
           "fired": true,
-          "ret": -23.2,
-          "date": "2026-10-15"
+          "ret": -20.8,
+          "date": "2026-11-30"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -30.9,
+          "date": "2026-12-07"
+        }
+      }
+    },
+    {
+      "sym": "YB",
+      "name": "Yield Basis",
+      "cg_id": "yield-basis",
+      "entry_date": "2026-11-19",
+      "entry_price": 0.063573,
+      "last_price": 0.06047,
+      "peak_price": 0.072014,
+      "trough_price": 0.05109,
+      "score": 75,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 21,
+      "shadow": {
+        "t20": {
+          "fired": false,
+          "ret": null,
+          "date": null
         },
         "t30": {
           "fired": false,
@@ -433,151 +595,124 @@
       }
     },
     {
-      "sym": "LAYER",
-      "name": "Solayer",
-      "cg_id": "solayer",
-      "entry_date": "2026-10-01",
-      "entry_price": 0.076278,
-      "last_price": 0.064717,
-      "peak_price": 0.077052,
-      "trough_price": 0.064359,
-      "score": 65,
+      "sym": "ENSO",
+      "name": "Enso",
+      "cg_id": "enso",
+      "entry_date": "2026-11-23",
+      "entry_price": 0.444286,
+      "last_price": 0.310942,
+      "peak_price": 0.444286,
+      "trough_price": 0.310942,
+      "score": 85,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 17,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -20.1,
+          "date": "2026-12-04"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -30.0,
+          "date": "2026-12-10"
+        }
+      }
+    },
+    {
+      "sym": "MMT",
+      "name": "Momentum",
+      "cg_id": "momentum-3",
+      "entry_date": "2026-11-23",
+      "entry_price": 0.19065,
+      "last_price": 0.103266,
+      "peak_price": 0.192508,
+      "trough_price": 0.102913,
+      "score": 75,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 17,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -36.7,
+          "date": "2026-11-30"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -36.7,
+          "date": "2026-11-30"
+        }
+      }
+    },
+    {
+      "sym": "NES",
+      "name": "Nesa",
+      "cg_id": "nesa",
+      "entry_date": "2026-11-23",
+      "entry_price": 0.156829,
+      "last_price": 0.127097,
+      "peak_price": 0.29561,
+      "trough_price": 0.127097,
+      "score": 73,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 17,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": 48.5,
+          "date": "2026-12-04"
+        },
+        "t30": {
+          "fired": true,
+          "ret": 0.5,
+          "date": "2026-12-07"
+        }
+      }
+    },
+    {
+      "sym": "DOS",
+      "name": "DAPPOS",
+      "cg_id": "dappos",
+      "entry_date": "2026-11-26",
+      "entry_price": 0.075088,
+      "last_price": 0.053681,
+      "peak_price": 0.075088,
+      "trough_price": 0.050878,
+      "score": 75,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 14,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -21.7,
+          "date": "2026-12-04"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -32.2,
+          "date": "2026-12-07"
+        }
+      }
+    },
+    {
+      "sym": "KERNEL",
+      "name": "KernelDAO",
+      "cg_id": "kernel-2",
+      "entry_date": "2026-11-26",
+      "entry_price": 0.04376371,
+      "last_price": 0.03612165,
+      "peak_price": 0.04376371,
+      "trough_price": 0.03558046,
+      "score": 70,
       "revolut": true,
-      "stake_usd": 100,
-      "miss": 0,
-      "age_days": 25,
-      "shadow": {
-        "t20": {
-          "fired": false,
-          "ret": null,
-          "date": null
-        },
-        "t30": {
-          "fired": false,
-          "ret": null,
-          "date": null
-        }
-      }
-    },
-    {
-      "sym": "SCR",
-      "name": "Scroll",
-      "cg_id": "scroll",
-      "entry_date": "2026-10-05",
-      "entry_price": 0.02860248,
-      "last_price": 0.01948776,
-      "peak_price": 0.02860248,
-      "trough_price": 0.01948776,
-      "score": 95,
-      "revolut": false,
-      "stake_usd": 100,
-      "miss": 0,
-      "age_days": 21,
-      "shadow": {
-        "t20": {
-          "fired": true,
-          "ret": -26.1,
-          "date": "2026-10-15"
-        },
-        "t30": {
-          "fired": true,
-          "ret": -31.5,
-          "date": "2026-10-19"
-        }
-      }
-    },
-    {
-      "sym": "US",
-      "name": "Talus",
-      "cg_id": "talus",
-      "entry_date": "2026-10-05",
-      "entry_price": 0.01167766,
-      "last_price": 0.00453341,
-      "peak_price": 0.01434645,
-      "trough_price": 0.00453341,
-      "score": 70,
-      "revolut": false,
-      "stake_usd": 100,
-      "miss": 0,
-      "age_days": 21,
-      "shadow": {
-        "t20": {
-          "fired": true,
-          "ret": -4.5,
-          "date": "2026-10-12"
-        },
-        "t30": {
-          "fired": true,
-          "ret": -42.2,
-          "date": "2026-10-15"
-        }
-      }
-    },
-    {
-      "sym": "ZKP",
-      "name": "zkPass",
-      "cg_id": "zkpass",
-      "entry_date": "2026-10-05",
-      "entry_price": 0.05133,
-      "last_price": 0.04155479,
-      "peak_price": 0.05133,
-      "trough_price": 0.040541,
-      "score": 70,
-      "revolut": false,
-      "stake_usd": 100,
-      "miss": 0,
-      "age_days": 21,
-      "shadow": {
-        "t20": {
-          "fired": true,
-          "ret": -21.0,
-          "date": "2026-10-19"
-        },
-        "t30": {
-          "fired": false,
-          "ret": null,
-          "date": null
-        }
-      }
-    },
-    {
-      "sym": "SHELL",
-      "name": "MyShell",
-      "cg_id": "myshell",
-      "entry_date": "2026-10-08",
-      "entry_price": 0.024011,
-      "last_price": 0.02217601,
-      "peak_price": 0.024011,
-      "trough_price": 0.02114558,
-      "score": 65,
-      "revolut": false,
-      "stake_usd": 100,
-      "miss": 0,
-      "age_days": 18,
-      "shadow": {
-        "t20": {
-          "fired": false,
-          "ret": null,
-          "date": null
-        },
-        "t30": {
-          "fired": false,
-          "ret": null,
-          "date": null
-        }
-      }
-    },
-    {
-      "sym": "XDP",
-      "name": "Doppler Finance",
-      "cg_id": "doppler-finance",
-      "entry_date": "2026-10-12",
-      "entry_price": 0.02114608,
-      "last_price": 0.01852503,
-      "peak_price": 0.02114608,
-      "trough_price": 0.01852503,
-      "score": 65,
-      "revolut": false,
       "stake_usd": 100,
       "miss": 0,
       "age_days": 14,
@@ -595,19 +730,19 @@
       }
     },
     {
-      "sym": "AIA",
-      "name": "DeAgentAI",
-      "cg_id": "aia",
-      "entry_date": "2026-10-15",
-      "entry_price": 0.075057,
-      "last_price": 0.069911,
-      "peak_price": 0.075549,
-      "trough_price": 0.069911,
-      "score": 70,
+      "sym": "VANA",
+      "name": "Vana",
+      "cg_id": "vana",
+      "entry_date": "2026-11-30",
+      "entry_price": 0.671737,
+      "last_price": 0.588957,
+      "peak_price": 0.671737,
+      "trough_price": 0.577725,
+      "score": 85,
       "revolut": false,
       "stake_usd": 100,
       "miss": 0,
-      "age_days": 11,
+      "age_days": 10,
       "shadow": {
         "t20": {
           "fired": false,
@@ -622,46 +757,19 @@
       }
     },
     {
-      "sym": "NEWT",
-      "name": "Newton Protocol",
-      "cg_id": "newton-protocol",
-      "entry_date": "2026-10-15",
-      "entry_price": 0.0421426,
-      "last_price": 0.04364054,
-      "peak_price": 0.04364054,
-      "trough_price": 0.04129889,
-      "score": 68,
-      "revolut": false,
-      "stake_usd": 100,
-      "miss": 0,
-      "age_days": 11,
-      "shadow": {
-        "t20": {
-          "fired": false,
-          "ret": null,
-          "date": null
-        },
-        "t30": {
-          "fired": false,
-          "ret": null,
-          "date": null
-        }
-      }
-    },
-    {
-      "sym": "KAT",
-      "name": "Katana",
-      "cg_id": "katana-network-token",
-      "entry_date": "2026-10-19",
-      "entry_price": 0.00411587,
-      "last_price": 0.0047394,
-      "peak_price": 0.0047394,
-      "trough_price": 0.00394132,
+      "sym": "ZORA",
+      "name": "Zora",
+      "cg_id": "zora",
+      "entry_date": "2026-11-30",
+      "entry_price": 0.00431686,
+      "last_price": 0.00349707,
+      "peak_price": 0.00431686,
+      "trough_price": 0.0034589,
       "score": 75,
-      "revolut": false,
+      "revolut": true,
       "stake_usd": 100,
       "miss": 0,
-      "age_days": 7,
+      "age_days": 10,
       "shadow": {
         "t20": {
           "fired": false,
@@ -676,73 +784,46 @@
       }
     },
     {
-      "sym": "WHUF",
-      "name": "Whuffie",
-      "cg_id": "whuffie",
-      "entry_date": "2026-10-19",
-      "entry_price": 2.56,
-      "last_price": 2.15,
-      "peak_price": 2.79,
-      "trough_price": 2.15,
-      "score": 70,
-      "revolut": false,
-      "stake_usd": 100,
-      "miss": 0,
-      "age_days": 7,
-      "shadow": {
-        "t20": {
-          "fired": true,
-          "ret": -16.0,
-          "date": "2026-10-26"
-        },
-        "t30": {
-          "fired": false,
-          "ret": null,
-          "date": null
-        }
-      }
-    },
-    {
-      "sym": "BLEND",
-      "name": "Fluent",
-      "cg_id": "fluent-network",
-      "entry_date": "2026-10-19",
-      "entry_price": 0.04914103,
-      "last_price": 0.052115,
-      "peak_price": 0.052115,
-      "trough_price": 0.04914103,
-      "score": 70,
-      "revolut": false,
-      "stake_usd": 100,
-      "miss": 0,
-      "age_days": 7,
-      "shadow": {
-        "t20": {
-          "fired": false,
-          "ret": null,
-          "date": null
-        },
-        "t30": {
-          "fired": false,
-          "ret": null,
-          "date": null
-        }
-      }
-    },
-    {
-      "sym": "DNA",
-      "name": "NeoSoul",
-      "cg_id": "neosoul",
-      "entry_date": "2026-10-22",
-      "entry_price": 0.201238,
-      "last_price": 0.189888,
-      "peak_price": 0.201238,
-      "trough_price": 0.189888,
+      "sym": "US",
+      "name": "Talus",
+      "cg_id": "talus",
+      "entry_date": "2026-12-04",
+      "entry_price": 0.00315631,
+      "last_price": 0.00235043,
+      "peak_price": 0.00315631,
+      "trough_price": 0.00232228,
       "score": 65,
       "revolut": false,
       "stake_usd": 100,
       "miss": 0,
-      "age_days": 4,
+      "age_days": 6,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -26.4,
+          "date": "2026-12-07"
+        },
+        "t30": {
+          "fired": false,
+          "ret": null,
+          "date": null
+        }
+      }
+    },
+    {
+      "sym": "SAPIEN",
+      "name": "Sapien",
+      "cg_id": "sapien-2",
+      "entry_date": "2026-12-07",
+      "entry_price": 0.02948894,
+      "last_price": 0.03317772,
+      "peak_price": 0.03317772,
+      "trough_price": 0.02948894,
+      "score": 75,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 3,
       "shadow": {
         "t20": {
           "fired": false,
@@ -757,31 +838,112 @@
       }
     },
     {
-      "sym": "IRYS",
-      "name": "Irys",
-      "cg_id": "irys",
-      "entry_date": "2026-10-26",
-      "entry_price": 0.02854032,
-      "last_price": 0.02854032,
-      "peak_price": 0.02854032,
-      "trough_price": 0.02854032,
-      "score": 85,
+      "sym": "LINEA",
+      "name": "Linea",
+      "cg_id": "linea",
+      "entry_date": "2026-12-07",
+      "entry_price": 0.00166525,
+      "last_price": 0.00176147,
+      "peak_price": 0.00176147,
+      "trough_price": 0.00166525,
+      "score": 75,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 3,
+      "shadow": {
+        "t20": {
+          "fired": false,
+          "ret": null,
+          "date": null
+        },
+        "t30": {
+          "fired": false,
+          "ret": null,
+          "date": null
+        }
+      }
+    },
+    {
+      "sym": "AZTEC",
+      "name": "Aztec",
+      "cg_id": "aztec",
+      "entry_date": "2026-12-07",
+      "entry_price": 0.00894787,
+      "last_price": 0.00871341,
+      "peak_price": 0.00894787,
+      "trough_price": 0.00871341,
+      "score": 75,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 3,
+      "shadow": {
+        "t20": {
+          "fired": false,
+          "ret": null,
+          "date": null
+        },
+        "t30": {
+          "fired": false,
+          "ret": null,
+          "date": null
+        }
+      }
+    },
+    {
+      "sym": "ESP",
+      "name": "Espresso",
+      "cg_id": "espresso",
+      "entry_date": "2026-12-07",
+      "entry_price": 0.109398,
+      "last_price": 0.090767,
+      "peak_price": 0.109398,
+      "trough_price": 0.090767,
+      "score": 70,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 3,
+      "shadow": {
+        "t20": {
+          "fired": false,
+          "ret": null,
+          "date": null
+        },
+        "t30": {
+          "fired": false,
+          "ret": null,
+          "date": null
+        }
+      }
+    },
+    {
+      "sym": "STRN",
+      "name": "Saturn",
+      "cg_id": "saturn",
+      "entry_date": "2026-12-10",
+      "entry_price": 0.092312,
+      "last_price": 0.092312,
+      "peak_price": 0.092312,
+      "trough_price": 0.092312,
+      "score": 75,
       "revolut": false,
       "stake_usd": 100,
       "miss": 0,
       "age_days": 0
     },
     {
-      "sym": "BREV",
-      "name": "Brevis",
-      "cg_id": "brevis",
-      "entry_date": "2026-10-26",
-      "entry_price": 0.080131,
-      "last_price": 0.080131,
-      "peak_price": 0.080131,
-      "trough_price": 0.080131,
-      "score": 85,
-      "revolut": false,
+      "sym": "LAYER",
+      "name": "Solayer",
+      "cg_id": "solayer",
+      "entry_date": "2026-12-10",
+      "entry_price": 0.03377703,
+      "last_price": 0.03377703,
+      "peak_price": 0.03377703,
+      "trough_price": 0.03377703,
+      "score": 65,
+      "revolut": true,
       "stake_usd": 100,
       "miss": 0,
       "age_days": 0
@@ -2079,6 +2241,720 @@
       "peak_ret_pct": 36.6,
       "shadow_t20_ret": 7.6,
       "shadow_t30_ret": 18.4
+    },
+    {
+      "sym": "ZORA",
+      "name": "Zora",
+      "cg_id": "zora",
+      "entry_date": "2026-08-31",
+      "entry_price": 0.00937186,
+      "last_price": 0.00567734,
+      "peak_price": 0.00937186,
+      "trough_price": 0.00567734,
+      "score": 75,
+      "revolut": true,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 63,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -22.4,
+          "date": "2026-09-03"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -30.9,
+          "date": "2026-10-15"
+        }
+      },
+      "close_date": "2026-11-02",
+      "close_price": 0.00567734,
+      "close_reason": "выдержка 60 дн",
+      "ret_pct": -39.4,
+      "peak_ret_pct": 0.0,
+      "shadow_t20_ret": -22.4,
+      "shadow_t30_ret": -30.9
+    },
+    {
+      "sym": "BTR",
+      "name": "Bitlayer",
+      "cg_id": "bitlayer-bitvm",
+      "entry_date": "2026-09-03",
+      "entry_price": 0.05154,
+      "last_price": 0.04736407,
+      "peak_price": 0.056251,
+      "trough_price": 0.04304798,
+      "score": 85,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 60,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -16.5,
+          "date": "2026-10-19"
+        },
+        "t30": {
+          "fired": false,
+          "ret": null,
+          "date": null
+        }
+      },
+      "close_date": "2026-11-02",
+      "close_price": 0.04736407,
+      "close_reason": "выдержка 60 дн",
+      "ret_pct": -8.1,
+      "peak_ret_pct": 9.1,
+      "shadow_t20_ret": -16.5,
+      "shadow_t30_ret": -8.1
+    },
+    {
+      "sym": "ROBO",
+      "name": "Fabric Protocol",
+      "cg_id": "robo-token-2",
+      "entry_date": "2026-09-03",
+      "entry_price": 0.01172245,
+      "last_price": 0.00496995,
+      "peak_price": 0.01172245,
+      "trough_price": 0.00496995,
+      "score": 75,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 60,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -28.7,
+          "date": "2026-09-14"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -30.8,
+          "date": "2026-10-08"
+        }
+      },
+      "close_date": "2026-11-02",
+      "close_price": 0.00496995,
+      "close_reason": "выдержка 60 дн",
+      "ret_pct": -57.6,
+      "peak_ret_pct": 0.0,
+      "shadow_t20_ret": -28.7,
+      "shadow_t30_ret": -30.8
+    },
+    {
+      "sym": "FLOCK",
+      "name": "FLOCK",
+      "cg_id": "flock-2",
+      "entry_date": "2026-09-03",
+      "entry_price": 0.0391626,
+      "last_price": 0.03726602,
+      "peak_price": 0.075968,
+      "trough_price": 0.03726602,
+      "score": 75,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 60,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": 49.3,
+          "date": "2026-10-08"
+        },
+        "t30": {
+          "fired": true,
+          "ret": 30.2,
+          "date": "2026-10-12"
+        }
+      },
+      "close_date": "2026-11-02",
+      "close_price": 0.03726602,
+      "close_reason": "выдержка 60 дн",
+      "ret_pct": -4.8,
+      "peak_ret_pct": 94.0,
+      "shadow_t20_ret": 49.3,
+      "shadow_t30_ret": 30.2
+    },
+    {
+      "sym": "DEBIT",
+      "name": "Teller",
+      "cg_id": "teller",
+      "entry_date": "2026-09-07",
+      "entry_price": 1.7,
+      "last_price": 0.870413,
+      "peak_price": 3.25,
+      "trough_price": 0.870413,
+      "score": 75,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 63,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": 50.6,
+          "date": "2026-09-17"
+        },
+        "t30": {
+          "fired": true,
+          "ret": 21.2,
+          "date": "2026-09-24"
+        }
+      },
+      "close_date": "2026-11-09",
+      "close_price": 0.870413,
+      "close_reason": "выдержка 60 дн",
+      "ret_pct": -48.8,
+      "peak_ret_pct": 91.2,
+      "shadow_t20_ret": 50.6,
+      "shadow_t30_ret": 21.2
+    },
+    {
+      "sym": "HEMI",
+      "name": "Hemi",
+      "cg_id": "hemi",
+      "entry_date": "2026-09-07",
+      "entry_price": 0.00894011,
+      "last_price": 0.00429886,
+      "peak_price": 0.00894011,
+      "trough_price": 0.00429886,
+      "score": 75,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 63,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -31.5,
+          "date": "2026-09-14"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -31.5,
+          "date": "2026-09-14"
+        }
+      },
+      "close_date": "2026-11-09",
+      "close_price": 0.00429886,
+      "close_reason": "выдержка 60 дн",
+      "ret_pct": -51.9,
+      "peak_ret_pct": 0.0,
+      "shadow_t20_ret": -31.5,
+      "shadow_t30_ret": -31.5
+    },
+    {
+      "sym": "BIRB",
+      "name": "Moonbirds",
+      "cg_id": "moonbirds",
+      "entry_date": "2026-09-10",
+      "entry_price": 0.067928,
+      "last_price": 0.089368,
+      "peak_price": 0.091232,
+      "trough_price": 0.04672381,
+      "score": 90,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 60,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -27.3,
+          "date": "2026-10-15"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -31.2,
+          "date": "2026-10-19"
+        }
+      },
+      "close_date": "2026-11-09",
+      "close_price": 0.089368,
+      "close_reason": "выдержка 60 дн",
+      "ret_pct": 31.6,
+      "peak_ret_pct": 34.3,
+      "shadow_t20_ret": -27.3,
+      "shadow_t30_ret": -31.2
+    },
+    {
+      "sym": "TREE",
+      "name": "Treehouse",
+      "cg_id": "treehouse",
+      "entry_date": "2026-09-14",
+      "entry_price": 0.04501643,
+      "last_price": 0.02835321,
+      "peak_price": 0.04698554,
+      "trough_price": 0.02835321,
+      "score": 80,
+      "revolut": true,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 63,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -19.6,
+          "date": "2026-10-19"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -27.8,
+          "date": "2026-11-05"
+        }
+      },
+      "close_date": "2026-11-16",
+      "close_price": 0.02835321,
+      "close_reason": "выдержка 60 дн",
+      "ret_pct": -37.0,
+      "peak_ret_pct": 4.4,
+      "shadow_t20_ret": -19.6,
+      "shadow_t30_ret": -27.8
+    },
+    {
+      "sym": "SOPH",
+      "name": "Sophon",
+      "cg_id": "sophon",
+      "entry_date": "2026-09-17",
+      "entry_price": 0.00390844,
+      "last_price": 0.00093689,
+      "peak_price": 0.00444019,
+      "trough_price": 0.00093689,
+      "score": 75,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 60,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -10.2,
+          "date": "2026-09-28"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -37.2,
+          "date": "2026-10-15"
+        }
+      },
+      "close_date": "2026-11-16",
+      "close_price": 0.00093689,
+      "close_reason": "выдержка 60 дн",
+      "ret_pct": -76.0,
+      "peak_ret_pct": 13.6,
+      "shadow_t20_ret": -10.2,
+      "shadow_t30_ret": -37.2
+    },
+    {
+      "sym": "OPN",
+      "name": "Opinion",
+      "cg_id": "opinion",
+      "entry_date": "2026-09-21",
+      "entry_price": 0.05003,
+      "last_price": 0.03150105,
+      "peak_price": 0.06447,
+      "trough_price": 0.02986874,
+      "score": 75,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 63,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -3.4,
+          "date": "2026-10-19"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -15.5,
+          "date": "2026-11-02"
+        }
+      },
+      "close_date": "2026-11-23",
+      "close_price": 0.03150105,
+      "close_reason": "выдержка 60 дн",
+      "ret_pct": -37.0,
+      "peak_ret_pct": 28.9,
+      "shadow_t20_ret": -3.4,
+      "shadow_t30_ret": -15.5
+    },
+    {
+      "sym": "CP",
+      "name": "Cluster Protocol",
+      "cg_id": "cluster-protocol",
+      "entry_date": "2026-09-24",
+      "entry_price": 0.01268577,
+      "last_price": 0.00646141,
+      "peak_price": 0.01268577,
+      "trough_price": 0.0057533,
+      "score": 65,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 60,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -30.0,
+          "date": "2026-10-15"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -30.0,
+          "date": "2026-10-15"
+        }
+      },
+      "close_date": "2026-11-23",
+      "close_price": 0.00646141,
+      "close_reason": "выдержка 60 дн",
+      "ret_pct": -49.1,
+      "peak_ret_pct": 0.0,
+      "shadow_t20_ret": -30.0,
+      "shadow_t30_ret": -30.0
+    },
+    {
+      "sym": "B2",
+      "name": "BSquared Network",
+      "cg_id": "bsquared-network",
+      "entry_date": "2026-09-24",
+      "entry_price": 0.494988,
+      "last_price": 0.38875,
+      "peak_price": 0.535965,
+      "trough_price": 0.38875,
+      "score": 65,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 60,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -17.2,
+          "date": "2026-10-15"
+        },
+        "t30": {
+          "fired": false,
+          "ret": null,
+          "date": null
+        }
+      },
+      "close_date": "2026-11-23",
+      "close_price": 0.38875,
+      "close_reason": "выдержка 60 дн",
+      "ret_pct": -21.5,
+      "peak_ret_pct": 8.3,
+      "shadow_t20_ret": -17.2,
+      "shadow_t30_ret": -21.5
+    },
+    {
+      "sym": "EDGE",
+      "name": "Definitive",
+      "cg_id": "definitive",
+      "entry_date": "2026-09-28",
+      "entry_price": 0.114952,
+      "last_price": 0.070654,
+      "peak_price": 0.115676,
+      "trough_price": 0.070654,
+      "score": 75,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 63,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -29.0,
+          "date": "2026-10-26"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -35.3,
+          "date": "2026-11-02"
+        }
+      },
+      "close_date": "2026-11-30",
+      "close_price": 0.070654,
+      "close_reason": "выдержка 60 дн",
+      "ret_pct": -38.5,
+      "peak_ret_pct": 0.6,
+      "shadow_t20_ret": -29.0,
+      "shadow_t30_ret": -35.3
+    },
+    {
+      "sym": "LA",
+      "name": "Lagrange",
+      "cg_id": "lagrange",
+      "entry_date": "2026-09-28",
+      "entry_price": 0.067456,
+      "last_price": 0.03859985,
+      "peak_price": 0.070001,
+      "trough_price": 0.03859985,
+      "score": 75,
+      "revolut": true,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 63,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -21.6,
+          "date": "2026-10-19"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -30.9,
+          "date": "2026-11-12"
+        }
+      },
+      "close_date": "2026-11-30",
+      "close_price": 0.03859985,
+      "close_reason": "выдержка 60 дн",
+      "ret_pct": -42.8,
+      "peak_ret_pct": 3.8,
+      "shadow_t20_ret": -21.6,
+      "shadow_t30_ret": -30.9
+    },
+    {
+      "sym": "SAGA",
+      "name": "Saga",
+      "cg_id": "saga-2",
+      "entry_date": "2026-09-28",
+      "entry_price": 0.026912,
+      "last_price": 0.01336453,
+      "peak_price": 0.026912,
+      "trough_price": 0.01336453,
+      "score": 75,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 63,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -21.8,
+          "date": "2026-10-12"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -30.3,
+          "date": "2026-10-19"
+        }
+      },
+      "close_date": "2026-11-30",
+      "close_price": 0.01336453,
+      "close_reason": "выдержка 60 дн",
+      "ret_pct": -50.3,
+      "peak_ret_pct": 0.0,
+      "shadow_t20_ret": -21.8,
+      "shadow_t30_ret": -30.3
+    },
+    {
+      "sym": "PROMPT",
+      "name": "Wayfinder",
+      "cg_id": "wayfinder",
+      "entry_date": "2026-10-01",
+      "entry_price": 0.02262408,
+      "last_price": 0.00888875,
+      "peak_price": 0.02262408,
+      "trough_price": 0.00888875,
+      "score": 80,
+      "revolut": true,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 60,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -23.2,
+          "date": "2026-10-15"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -39.1,
+          "date": "2026-11-12"
+        }
+      },
+      "close_date": "2026-11-30",
+      "close_price": 0.00888875,
+      "close_reason": "выдержка 60 дн",
+      "ret_pct": -60.7,
+      "peak_ret_pct": 0.0,
+      "shadow_t20_ret": -23.2,
+      "shadow_t30_ret": -39.1
+    },
+    {
+      "sym": "LAYER",
+      "name": "Solayer",
+      "cg_id": "solayer",
+      "entry_date": "2026-10-01",
+      "entry_price": 0.076278,
+      "last_price": 0.04170642,
+      "peak_price": 0.077052,
+      "trough_price": 0.04170642,
+      "score": 65,
+      "revolut": true,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 60,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -23.9,
+          "date": "2026-11-02"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -33.0,
+          "date": "2026-11-09"
+        }
+      },
+      "close_date": "2026-11-30",
+      "close_price": 0.04170642,
+      "close_reason": "выдержка 60 дн",
+      "ret_pct": -45.3,
+      "peak_ret_pct": 1.0,
+      "shadow_t20_ret": -23.9,
+      "shadow_t30_ret": -33.0
+    },
+    {
+      "sym": "SCR",
+      "name": "Scroll",
+      "cg_id": "scroll",
+      "entry_date": "2026-10-05",
+      "entry_price": 0.02860248,
+      "last_price": 0.01605093,
+      "peak_price": 0.02860248,
+      "trough_price": 0.01605093,
+      "score": 95,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 60,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -26.1,
+          "date": "2026-10-15"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -31.5,
+          "date": "2026-10-19"
+        }
+      },
+      "close_date": "2026-12-04",
+      "close_price": 0.01605093,
+      "close_reason": "выдержка 60 дн",
+      "ret_pct": -43.9,
+      "peak_ret_pct": 0.0,
+      "shadow_t20_ret": -26.1,
+      "shadow_t30_ret": -31.5
+    },
+    {
+      "sym": "US",
+      "name": "Talus",
+      "cg_id": "talus",
+      "entry_date": "2026-10-05",
+      "entry_price": 0.01167766,
+      "last_price": 0.00318542,
+      "peak_price": 0.01434645,
+      "trough_price": 0.0029871,
+      "score": 70,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 60,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -4.5,
+          "date": "2026-10-12"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -42.2,
+          "date": "2026-10-15"
+        }
+      },
+      "close_date": "2026-12-04",
+      "close_price": 0.00318542,
+      "close_reason": "выдержка 60 дн",
+      "ret_pct": -72.7,
+      "peak_ret_pct": 22.9,
+      "shadow_t20_ret": -4.5,
+      "shadow_t30_ret": -42.2
+    },
+    {
+      "sym": "ZKP",
+      "name": "zkPass",
+      "cg_id": "zkpass",
+      "entry_date": "2026-10-05",
+      "entry_price": 0.05133,
+      "last_price": 0.0239841,
+      "peak_price": 0.05133,
+      "trough_price": 0.0239841,
+      "score": 70,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 60,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -21.0,
+          "date": "2026-10-19"
+        },
+        "t30": {
+          "fired": true,
+          "ret": -30.5,
+          "date": "2026-11-09"
+        }
+      },
+      "close_date": "2026-12-04",
+      "close_price": 0.0239841,
+      "close_reason": "выдержка 60 дн",
+      "ret_pct": -53.3,
+      "peak_ret_pct": 0.0,
+      "shadow_t20_ret": -21.0,
+      "shadow_t30_ret": -30.5
+    },
+    {
+      "sym": "SHELL",
+      "name": "MyShell",
+      "cg_id": "myshell",
+      "entry_date": "2026-10-08",
+      "entry_price": 0.024011,
+      "last_price": 0.02254406,
+      "peak_price": 0.02806824,
+      "trough_price": 0.01909346,
+      "score": 65,
+      "revolut": false,
+      "stake_usd": 100,
+      "miss": 0,
+      "age_days": 60,
+      "shadow": {
+        "t20": {
+          "fired": true,
+          "ret": -20.5,
+          "date": "2026-11-12"
+        },
+        "t30": {
+          "fired": false,
+          "ret": null,
+          "date": null
+        }
+      },
+      "close_date": "2026-12-07",
+      "close_price": 0.02254406,
+      "close_reason": "выдержка 60 дн",
+      "ret_pct": -6.1,
+      "peak_ret_pct": 16.9,
+      "shadow_t20_ret": -20.5,
+      "shadow_t30_ret": -6.1
     }
   ],
   "meta": {

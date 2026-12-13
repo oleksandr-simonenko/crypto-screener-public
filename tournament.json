@@ -3,264 +3,12 @@
   "A1": {
    "open": [
     {
-     "sym": "HNT",
-     "cg_id": "helium",
-     "entry_date": "2026-08-31",
-     "entry_price": 0.73154,
-     "last_price": 0.392633,
-     "peak_price": 0.73154,
-     "miss": 0
-    },
-    {
-     "sym": "ZORA",
-     "cg_id": "zora",
-     "entry_date": "2026-08-31",
-     "entry_price": 0.00937186,
-     "last_price": 0.00610429,
-     "peak_price": 0.00937186,
-     "miss": 0
-    },
-    {
-     "sym": "FLOCK",
-     "cg_id": "flock-2",
-     "entry_date": "2026-08-31",
-     "entry_price": 0.03951108,
-     "last_price": 0.04052323,
-     "peak_price": 0.075936,
-     "miss": 0
-    },
-    {
-     "sym": "ANIME",
-     "cg_id": "anime",
-     "entry_date": "2026-08-31",
-     "entry_price": 0.0029337,
-     "last_price": 0.00283682,
-     "peak_price": 0.00334335,
-     "miss": 0
-    },
-    {
-     "sym": "KERNEL",
-     "cg_id": "kernel-2",
-     "entry_date": "2026-09-21",
-     "entry_price": 0.04693479,
-     "last_price": 0.04741041,
-     "peak_price": 0.054611,
-     "miss": 0
-    },
-    {
-     "sym": "VTHO",
-     "cg_id": "vethor-token",
-     "entry_date": "2026-09-21",
-     "entry_price": 0.00067867,
-     "last_price": 0.00057353,
-     "peak_price": 0.00075519,
-     "miss": 0
-    },
-    {
-     "sym": "G",
-     "cg_id": "g-token",
-     "entry_date": "2026-09-21",
-     "entry_price": 0.00660239,
-     "last_price": 0.00360673,
-     "peak_price": 0.00660239,
-     "miss": 0
-    },
-    {
-     "sym": "AVA",
-     "cg_id": "concierge-io",
-     "entry_date": "2026-09-21",
-     "entry_price": 0.237474,
-     "last_price": 0.366533,
-     "peak_price": 0.410155,
-     "miss": 0
-    },
-    {
-     "sym": "IOST",
-     "cg_id": "iostoken",
-     "entry_date": "2026-09-21",
-     "entry_price": 0.00088158,
-     "last_price": 0.00076608,
-     "peak_price": 0.00091012,
-     "miss": 0
-    },
-    {
-     "sym": "ONE",
-     "cg_id": "cross-2",
-     "entry_date": "2026-09-24",
-     "entry_price": 0.146423,
-     "last_price": 0.102323,
-     "peak_price": 0.154423,
-     "miss": 0
-    },
-    {
-     "sym": "CELR",
-     "cg_id": "celer-network",
-     "entry_date": "2026-09-24",
-     "entry_price": 0.00310984,
-     "last_price": 0.00242771,
-     "peak_price": 0.00316453,
-     "miss": 0
-    },
-    {
-     "sym": "STEEM",
-     "cg_id": "steem",
-     "entry_date": "2026-09-24",
-     "entry_price": 0.062418,
-     "last_price": 0.04988535,
-     "peak_price": 0.063365,
-     "miss": 0
-    },
-    {
-     "sym": "CVC",
-     "cg_id": "civic",
-     "entry_date": "2026-09-24",
-     "entry_price": 0.0314147,
-     "last_price": 0.02379947,
-     "peak_price": 0.0314147,
-     "miss": 0
-    },
-    {
-     "sym": "DBR",
-     "cg_id": "debridge",
-     "entry_date": "2026-09-24",
-     "entry_price": 0.02025778,
-     "last_price": 0.01582457,
-     "peak_price": 0.02085401,
-     "miss": 0
-    },
-    {
-     "sym": "SAGA",
-     "cg_id": "saga-2",
-     "entry_date": "2026-09-28",
-     "entry_price": 0.026912,
-     "last_price": 0.0178495,
-     "peak_price": 0.026912,
-     "miss": 0
-    },
-    {
-     "sym": "MAGIC",
-     "cg_id": "magic",
-     "entry_date": "2026-09-28",
-     "entry_price": 0.053828,
-     "last_price": 0.082108,
-     "peak_price": 0.122566,
-     "miss": 0
-    },
-    {
-     "sym": "NMR",
-     "cg_id": "numeraire",
-     "entry_date": "2026-09-28",
-     "entry_price": 11.06,
-     "last_price": 9.73,
-     "peak_price": 13.83,
-     "miss": 0
-    },
-    {
-     "sym": "ARK",
-     "cg_id": "ark",
-     "entry_date": "2026-10-01",
-     "entry_price": 0.236825,
-     "last_price": 0.159182,
-     "peak_price": 0.236825,
-     "miss": 0
-    },
-    {
-     "sym": "PEAQ",
-     "cg_id": "peaq-2",
-     "entry_date": "2026-10-01",
-     "entry_price": 0.04065404,
-     "last_price": 0.03553953,
-     "peak_price": 0.04312627,
-     "miss": 0
-    },
-    {
-     "sym": "KII",
-     "cg_id": "kiichain",
-     "entry_date": "2026-10-01",
-     "entry_price": 0.08796,
-     "last_price": 0.084649,
-     "peak_price": 0.088374,
-     "miss": 0
-    },
-    {
-     "sym": "SNT",
-     "cg_id": "status",
-     "entry_date": "2026-10-01",
-     "entry_price": 0.00830798,
-     "last_price": 0.00725204,
-     "peak_price": 0.00852501,
-     "miss": 0
-    },
-    {
-     "sym": "B3",
-     "cg_id": "b3",
-     "entry_date": "2026-10-01",
-     "entry_price": 0.00079105,
-     "last_price": 0.00065568,
-     "peak_price": 0.00083869,
-     "miss": 0
-    },
-    {
-     "sym": "CARV",
-     "cg_id": "carv",
-     "entry_date": "2026-10-05",
-     "entry_price": 0.052175,
-     "last_price": 0.03541418,
-     "peak_price": 0.052175,
-     "miss": 0
-    },
-    {
-     "sym": "UMA",
-     "cg_id": "uma",
-     "entry_date": "2026-10-05",
-     "entry_price": 0.423335,
-     "last_price": 0.352681,
-     "peak_price": 0.423335,
-     "miss": 0
-    },
-    {
-     "sym": "ORCA",
-     "cg_id": "orca",
-     "entry_date": "2026-10-05",
-     "entry_price": 1.97,
-     "last_price": 1.69,
-     "peak_price": 2.58,
-     "miss": 0
-    },
-    {
-     "sym": "MOVR",
-     "cg_id": "moonriver",
-     "entry_date": "2026-10-05",
-     "entry_price": 2.02,
-     "last_price": 1.1,
-     "peak_price": 2.02,
-     "miss": 0
-    },
-    {
-     "sym": "INX",
-     "cg_id": "infinex-2",
-     "entry_date": "2026-10-05",
-     "entry_price": 0.00586107,
-     "last_price": 0.00444475,
-     "peak_price": 0.00586107,
-     "miss": 0
-    },
-    {
-     "sym": "CTSI",
-     "cg_id": "cartesi",
-     "entry_date": "2026-10-08",
-     "entry_price": 0.04168011,
-     "last_price": 0.02804826,
-     "peak_price": 0.04168011,
-     "miss": 0
-    },
-    {
      "sym": "SXT",
      "cg_id": "space-and-time",
      "entry_date": "2026-10-12",
      "entry_price": 0.00948942,
-     "last_price": 0.008184,
-     "peak_price": 0.00948942,
+     "last_price": 0.00689519,
+     "peak_price": 0.00949263,
      "miss": 0
     },
     {
@@ -268,7 +16,7 @@
      "cg_id": "iexec-rlc",
      "entry_date": "2026-10-12",
      "entry_price": 1.007,
-     "last_price": 0.553437,
+     "last_price": 0.282746,
      "peak_price": 1.007,
      "miss": 0
     },
@@ -277,7 +25,7 @@
      "cg_id": "nervos-network",
      "entry_date": "2026-10-12",
      "entry_price": 0.00166981,
-     "last_price": 0.00139586,
+     "last_price": 0.00150289,
      "peak_price": 0.00166981,
      "miss": 0
     },
@@ -286,7 +34,7 @@
      "cg_id": "stonk-3",
      "entry_date": "2026-10-12",
      "entry_price": 0.147438,
-     "last_price": 0.130198,
+     "last_price": 0.058006,
      "peak_price": 0.147438,
      "miss": 0
     },
@@ -295,7 +43,7 @@
      "cg_id": "reserve-rights-token",
      "entry_date": "2026-10-15",
      "entry_price": 0.00193066,
-     "last_price": 0.00160376,
+     "last_price": 0.00103783,
      "peak_price": 0.00193066,
      "miss": 0
     },
@@ -304,7 +52,7 @@
      "cg_id": "walrus-2",
      "entry_date": "2026-10-15",
      "entry_price": 0.051859,
-     "last_price": 0.03296224,
+     "last_price": 0.01876997,
      "peak_price": 0.051859,
      "miss": 0
     },
@@ -313,7 +61,7 @@
      "cg_id": "nexus-4",
      "entry_date": "2026-10-15",
      "entry_price": 7.14924e-07,
-     "last_price": 8.03093e-07,
+     "last_price": 4.92648e-07,
      "peak_price": 8.03093e-07,
      "miss": 0
     },
@@ -322,7 +70,7 @@
      "cg_id": "storj",
      "entry_date": "2026-10-15",
      "entry_price": 0.02697642,
-     "last_price": 0.02167493,
+     "last_price": 0.01015339,
      "peak_price": 0.02697642,
      "miss": 0
     },
@@ -331,7 +79,7 @@
      "cg_id": "loopring",
      "entry_date": "2026-10-15",
      "entry_price": 0.0089365,
-     "last_price": 0.00827567,
+     "last_price": 0.00548929,
      "peak_price": 0.0089365,
      "miss": 0
     },
@@ -340,7 +88,7 @@
      "cg_id": "iotex",
      "entry_date": "2026-10-19",
      "entry_price": 0.00392054,
-     "last_price": 0.00366471,
+     "last_price": 0.00401941,
      "peak_price": 0.00405466,
      "miss": 0
     },
@@ -349,7 +97,7 @@
      "cg_id": "aioz-network",
      "entry_date": "2026-10-19",
      "entry_price": 0.105006,
-     "last_price": 0.098042,
+     "last_price": 0.057398,
      "peak_price": 0.105006,
      "miss": 0
     },
@@ -358,7 +106,7 @@
      "cg_id": "bedrock-token",
      "entry_date": "2026-10-19",
      "entry_price": 0.493846,
-     "last_price": 0.483229,
+     "last_price": 0.256698,
      "peak_price": 0.493846,
      "miss": 0
     },
@@ -367,8 +115,8 @@
      "cg_id": "blur",
      "entry_date": "2026-10-19",
      "entry_price": 0.00951502,
-     "last_price": 0.00740893,
-     "peak_price": 0.00951502,
+     "last_price": 0.00334173,
+     "peak_price": 0.00958358,
      "miss": 0
     },
     {
@@ -376,7 +124,7 @@
      "cg_id": "bubblemaps",
      "entry_date": "2026-10-22",
      "entry_price": 0.02249479,
-     "last_price": 0.0299919,
+     "last_price": 0.01282088,
      "peak_price": 0.0299919,
      "miss": 0
     },
@@ -385,7 +133,7 @@
      "cg_id": "pha",
      "entry_date": "2026-10-22",
      "entry_price": 0.059029,
-     "last_price": 0.05046,
+     "last_price": 0.02461072,
      "peak_price": 0.059029,
      "miss": 0
     },
@@ -394,7 +142,7 @@
      "cg_id": "gitcoin",
      "entry_date": "2026-10-22",
      "entry_price": 0.279248,
-     "last_price": 0.230973,
+     "last_price": 0.096971,
      "peak_price": 0.279248,
      "miss": 0
     },
@@ -403,7 +151,7 @@
      "cg_id": "cat-in-a-dogs-world",
      "entry_date": "2026-10-22",
      "entry_price": 0.00044959,
-     "last_price": 0.00044163,
+     "last_price": 0.00024989,
      "peak_price": 0.00044959,
      "miss": 0
     },
@@ -412,7 +160,7 @@
      "cg_id": "doodles",
      "entry_date": "2026-10-26",
      "entry_price": 0.00248462,
-     "last_price": 0.00248462,
+     "last_price": 0.0010392,
      "peak_price": 0.00248462,
      "miss": 0
     },
@@ -421,7 +169,7 @@
      "cg_id": "katana-network-token",
      "entry_date": "2026-10-26",
      "entry_price": 0.00466823,
-     "last_price": 0.00466823,
+     "last_price": 0.00244092,
      "peak_price": 0.00466823,
      "miss": 0
     },
@@ -430,8 +178,8 @@
      "cg_id": "altlayer",
      "entry_date": "2026-10-26",
      "entry_price": 0.00652738,
-     "last_price": 0.00652738,
-     "peak_price": 0.00652738,
+     "last_price": 0.00355366,
+     "peak_price": 0.00656079,
      "miss": 0
     },
     {
@@ -439,7 +187,7 @@
      "cg_id": "polymesh",
      "entry_date": "2026-10-26",
      "entry_price": 0.03528456,
-     "last_price": 0.03528456,
+     "last_price": 0.02110705,
      "peak_price": 0.03528456,
      "miss": 0
     },
@@ -448,8 +196,350 @@
      "cg_id": "moonbirds",
      "entry_date": "2026-10-26",
      "entry_price": 0.067674,
-     "last_price": 0.067674,
-     "peak_price": 0.067674,
+     "last_price": 0.05742,
+     "peak_price": 0.090817,
+     "miss": 0
+    },
+    {
+     "sym": "CAT",
+     "cg_id": "simon-s-cat",
+     "entry_date": "2026-11-02",
+     "entry_price": 1.79e-06,
+     "last_price": 1.16e-06,
+     "peak_price": 1.79e-06,
+     "miss": 0
+    },
+    {
+     "sym": "POWR",
+     "cg_id": "power-ledger",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.055143,
+     "last_price": 0.03653708,
+     "peak_price": 0.055367,
+     "miss": 0
+    },
+    {
+     "sym": "LSK",
+     "cg_id": "lisk",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.186945,
+     "last_price": 0.109569,
+     "peak_price": 0.199885,
+     "miss": 0
+    },
+    {
+     "sym": "AKE",
+     "cg_id": "akedo",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.0056181,
+     "last_price": 0.00053412,
+     "peak_price": 0.01074601,
+     "miss": 0
+    },
+    {
+     "sym": "COW",
+     "cg_id": "cow-protocol",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.118134,
+     "last_price": 0.079624,
+     "peak_price": 0.118134,
+     "miss": 0
+    },
+    {
+     "sym": "AXIS",
+     "cg_id": "axis-robotics",
+     "entry_date": "2026-11-05",
+     "entry_price": 0.138854,
+     "last_price": 0.063396,
+     "peak_price": 0.138854,
+     "miss": 0
+    },
+    {
+     "sym": "T",
+     "cg_id": "threshold-network-token",
+     "entry_date": "2026-11-05",
+     "entry_price": 0.00473523,
+     "last_price": 0.00322846,
+     "peak_price": 0.00473523,
+     "miss": 0
+    },
+    {
+     "sym": "PUFFER",
+     "cg_id": "puffer-finance",
+     "entry_date": "2026-11-05",
+     "entry_price": 0.02692892,
+     "last_price": 0.01411744,
+     "peak_price": 0.02692892,
+     "miss": 0
+    },
+    {
+     "sym": "TST",
+     "cg_id": "test-3",
+     "entry_date": "2026-11-09",
+     "entry_price": 0.01319338,
+     "last_price": 0.00909458,
+     "peak_price": 0.01319338,
+     "miss": 0
+    },
+    {
+     "sym": "INIT",
+     "cg_id": "initia",
+     "entry_date": "2026-11-09",
+     "entry_price": 0.135051,
+     "last_price": 0.142382,
+     "peak_price": 0.142382,
+     "miss": 0
+    },
+    {
+     "sym": "CYBER",
+     "cg_id": "cyberconnect",
+     "entry_date": "2026-11-09",
+     "entry_price": 0.267455,
+     "last_price": 0.171131,
+     "peak_price": 0.267455,
+     "miss": 0
+    },
+    {
+     "sym": "HUMA",
+     "cg_id": "huma-finance",
+     "entry_date": "2026-11-09",
+     "entry_price": 0.01039012,
+     "last_price": 0.00510684,
+     "peak_price": 0.01039012,
+     "miss": 0
+    },
+    {
+     "sym": "ZIL",
+     "cg_id": "zilliqa",
+     "entry_date": "2026-11-09",
+     "entry_price": 0.00169631,
+     "last_price": 0.00071661,
+     "peak_price": 0.00169631,
+     "miss": 0
+    },
+    {
+     "sym": "PRL",
+     "cg_id": "perle",
+     "entry_date": "2026-11-12",
+     "entry_price": 0.07252,
+     "last_price": 0.053822,
+     "peak_price": 0.072576,
+     "miss": 0
+    },
+    {
+     "sym": "ONE",
+     "cg_id": "cross-2",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.13004,
+     "last_price": 0.105002,
+     "peak_price": 0.131532,
+     "miss": 0
+    },
+    {
+     "sym": "BARD",
+     "cg_id": "lombard-protocol",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.087288,
+     "last_price": 0.055389,
+     "peak_price": 0.087288,
+     "miss": 0
+    },
+    {
+     "sym": "BNT",
+     "cg_id": "bancor",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.221047,
+     "last_price": 0.186578,
+     "peak_price": 0.221047,
+     "miss": 0
+    },
+    {
+     "sym": "ENSO",
+     "cg_id": "enso",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.444286,
+     "last_price": 0.310903,
+     "peak_price": 0.444286,
+     "miss": 0
+    },
+    {
+     "sym": "ACE",
+     "cg_id": "endurance",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.086324,
+     "last_price": 0.076965,
+     "peak_price": 0.086324,
+     "miss": 0
+    },
+    {
+     "sym": "HNT",
+     "cg_id": "helium",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.232775,
+     "last_price": 0.182775,
+     "peak_price": 0.232775,
+     "miss": 0
+    },
+    {
+     "sym": "ME",
+     "cg_id": "magic-eden",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.0408671,
+     "last_price": 0.02735603,
+     "peak_price": 0.0408671,
+     "miss": 0
+    },
+    {
+     "sym": "LAYER",
+     "cg_id": "solayer",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.04709753,
+     "last_price": 0.03372727,
+     "peak_price": 0.04709753,
+     "miss": 0
+    },
+    {
+     "sym": "MANTRA",
+     "cg_id": "mantra",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.00240846,
+     "last_price": 0.00161574,
+     "peak_price": 0.00240846,
+     "miss": 0
+    },
+    {
+     "sym": "BIGTIME",
+     "cg_id": "big-time",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.00555563,
+     "last_price": 0.00408985,
+     "peak_price": 0.00555563,
+     "miss": 0
+    },
+    {
+     "sym": "QTUM",
+     "cg_id": "qtum",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.668921,
+     "last_price": 0.566619,
+     "peak_price": 0.668921,
+     "miss": 0
+    },
+    {
+     "sym": "EUL",
+     "cg_id": "euler",
+     "entry_date": "2026-11-30",
+     "entry_price": 1.27,
+     "last_price": 0.718729,
+     "peak_price": 1.27,
+     "miss": 0
+    },
+    {
+     "sym": "VANA",
+     "cg_id": "vana",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.671737,
+     "last_price": 0.590677,
+     "peak_price": 0.671737,
+     "miss": 0
+    },
+    {
+     "sym": "RIVER",
+     "cg_id": "river",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.70231,
+     "last_price": 0.64601,
+     "peak_price": 0.804532,
+     "miss": 0
+    },
+    {
+     "sym": "RE",
+     "cg_id": "re",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.221951,
+     "last_price": 0.17064,
+     "peak_price": 0.221951,
+     "miss": 0
+    },
+    {
+     "sym": "APE",
+     "cg_id": "apecoin",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.051645,
+     "last_price": 0.050769,
+     "peak_price": 0.051645,
+     "miss": 0
+    },
+    {
+     "sym": "PEAQ",
+     "cg_id": "peaq-2",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.02018648,
+     "last_price": 0.01904315,
+     "peak_price": 0.02125728,
+     "miss": 0
+    },
+    {
+     "sym": "MMT",
+     "cg_id": "momentum-3",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.111449,
+     "last_price": 0.103369,
+     "peak_price": 0.111449,
+     "miss": 0
+    },
+    {
+     "sym": "CVC",
+     "cg_id": "civic",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.01409856,
+     "last_price": 0.01220602,
+     "peak_price": 0.01409856,
+     "miss": 0
+    },
+    {
+     "sym": "US",
+     "cg_id": "talus",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.00315631,
+     "last_price": 0.0023549,
+     "peak_price": 0.00315631,
+     "miss": 0
+    },
+    {
+     "sym": "NES",
+     "cg_id": "nesa",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.157554,
+     "last_price": 0.126274,
+     "peak_price": 0.157554,
+     "miss": 0
+    },
+    {
+     "sym": "SAPIEN",
+     "cg_id": "sapien-2",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.02948894,
+     "last_price": 0.03322173,
+     "peak_price": 0.03322173,
+     "miss": 0
+    },
+    {
+     "sym": "AZTEC",
+     "cg_id": "aztec",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.00894787,
+     "last_price": 0.0087295,
+     "peak_price": 0.00894787,
+     "miss": 0
+    },
+    {
+     "sym": "XEC",
+     "cg_id": "ecash",
+     "entry_date": "2026-12-07",
+     "entry_price": 4.76e-06,
+     "last_price": 4.44e-06,
+     "peak_price": 4.76e-06,
      "miss": 0
     }
    ],
@@ -1181,287 +1271,381 @@
      "peak_ret_pct": 6.0,
      "close_date": "2026-10-26",
      "close_reason": "60д"
-    }
-   ]
-  },
-  "A2": {
-   "open": [
+    },
     {
-     "sym": "PROVE",
-     "cg_id": "succinct",
+     "sym": "HNT",
+     "cg_id": "helium",
+     "entry_date": "2026-08-31",
+     "entry_price": 0.73154,
+     "last_price": 0.350138,
+     "peak_price": 0.73154,
+     "miss": 0,
+     "ret_pct": -52.1,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-02",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "ZORA",
+     "cg_id": "zora",
+     "entry_date": "2026-08-31",
+     "entry_price": 0.00937186,
+     "last_price": 0.00567734,
+     "peak_price": 0.00937186,
+     "miss": 0,
+     "ret_pct": -39.4,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-02",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "FLOCK",
+     "cg_id": "flock-2",
+     "entry_date": "2026-08-31",
+     "entry_price": 0.03951108,
+     "last_price": 0.03725778,
+     "peak_price": 0.075936,
+     "miss": 0,
+     "ret_pct": -5.7,
+     "peak_ret_pct": 92.2,
+     "close_date": "2026-11-02",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "ANIME",
+     "cg_id": "anime",
+     "entry_date": "2026-08-31",
+     "entry_price": 0.0029337,
+     "last_price": 0.00266526,
+     "peak_price": 0.00334335,
+     "miss": 0,
+     "ret_pct": -9.2,
+     "peak_ret_pct": 14.0,
+     "close_date": "2026-11-02",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "KERNEL",
+     "cg_id": "kernel-2",
      "entry_date": "2026-09-21",
-     "entry_price": 0.2572,
-     "last_price": 0.183191,
-     "peak_price": 0.2572,
-     "miss": 0
+     "entry_price": 0.04693479,
+     "last_price": 0.04293623,
+     "peak_price": 0.054611,
+     "miss": 0,
+     "ret_pct": -8.5,
+     "peak_ret_pct": 16.4,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "C",
-     "cg_id": "chainbase",
+     "sym": "VTHO",
+     "cg_id": "vethor-token",
      "entry_date": "2026-09-21",
-     "entry_price": 0.077217,
-     "last_price": 0.080745,
-     "peak_price": 0.105826,
-     "miss": 0
+     "entry_price": 0.00067867,
+     "last_price": 0.00043513,
+     "peak_price": 0.00075519,
+     "miss": 0,
+     "ret_pct": -35.9,
+     "peak_ret_pct": 11.3,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "PARTI",
-     "cg_id": "particle-network",
+     "sym": "G",
+     "cg_id": "g-token",
      "entry_date": "2026-09-21",
-     "entry_price": 0.02554486,
-     "last_price": 0.03341606,
-     "peak_price": 0.03469439,
-     "miss": 0
+     "entry_price": 0.00660239,
+     "last_price": 0.00270324,
+     "peak_price": 0.00660239,
+     "miss": 0,
+     "ret_pct": -59.1,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "MITO",
-     "cg_id": "mitosis",
+     "sym": "AVA",
+     "cg_id": "concierge-io",
      "entry_date": "2026-09-21",
-     "entry_price": 0.01654798,
-     "last_price": 0.00874265,
-     "peak_price": 0.01654798,
-     "miss": 0
+     "entry_price": 0.237474,
+     "last_price": 0.20589,
+     "peak_price": 0.410155,
+     "miss": 0,
+     "ret_pct": -13.3,
+     "peak_ret_pct": 72.7,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "ALICE",
-     "cg_id": "my-neighbor-alice",
+     "sym": "IOST",
+     "cg_id": "iostoken",
      "entry_date": "2026-09-21",
-     "entry_price": 0.14187,
-     "last_price": 0.134671,
-     "peak_price": 0.18345,
-     "miss": 0
+     "entry_price": 0.00088158,
+     "last_price": 0.00060598,
+     "peak_price": 0.00091012,
+     "miss": 0,
+     "ret_pct": -31.3,
+     "peak_ret_pct": 3.2,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "ACE",
-     "cg_id": "endurance",
+     "sym": "ONE",
+     "cg_id": "cross-2",
      "entry_date": "2026-09-24",
-     "entry_price": 0.17744,
-     "last_price": 0.1377,
-     "peak_price": 0.188699,
-     "miss": 0
+     "entry_price": 0.146423,
+     "last_price": 0.130071,
+     "peak_price": 0.168029,
+     "miss": 0,
+     "ret_pct": -11.2,
+     "peak_ret_pct": 14.8,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "TAKE",
-     "cg_id": "overtake",
+     "sym": "CELR",
+     "cg_id": "celer-network",
      "entry_date": "2026-09-24",
-     "entry_price": 0.062996,
-     "last_price": 0.066838,
-     "peak_price": 0.068146,
-     "miss": 0
+     "entry_price": 0.00310984,
+     "last_price": 0.00195975,
+     "peak_price": 0.00316453,
+     "miss": 0,
+     "ret_pct": -37.0,
+     "peak_ret_pct": 1.8,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "SPY",
-     "cg_id": "spdr-s-p-500-etf-trust-robinhood-tokenized-stock",
+     "sym": "STEEM",
+     "cg_id": "steem",
      "entry_date": "2026-09-24",
-     "entry_price": 764.61,
-     "last_price": 763.63,
-     "peak_price": 779.54,
-     "miss": 0
+     "entry_price": 0.062418,
+     "last_price": 0.04466291,
+     "peak_price": 0.063365,
+     "miss": 0,
+     "ret_pct": -28.4,
+     "peak_ret_pct": 1.5,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "COTI",
-     "cg_id": "coti",
+     "sym": "CVC",
+     "cg_id": "civic",
      "entry_date": "2026-09-24",
-     "entry_price": 0.01537045,
-     "last_price": 0.01028644,
-     "peak_price": 0.01537045,
-     "miss": 0
+     "entry_price": 0.0314147,
+     "last_price": 0.01873998,
+     "peak_price": 0.0314147,
+     "miss": 0,
+     "ret_pct": -40.3,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "TUT",
-     "cg_id": "tutorial",
+     "sym": "DBR",
+     "cg_id": "debridge",
      "entry_date": "2026-09-24",
-     "entry_price": 0.02744202,
-     "last_price": 0.01686443,
-     "peak_price": 0.02744202,
-     "miss": 0
+     "entry_price": 0.02025778,
+     "last_price": 0.0135073,
+     "peak_price": 0.02085401,
+     "miss": 0,
+     "ret_pct": -33.3,
+     "peak_ret_pct": 2.9,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "SAGA",
+     "cg_id": "saga-2",
+     "entry_date": "2026-09-28",
+     "entry_price": 0.026912,
+     "last_price": 0.01336637,
+     "peak_price": 0.026912,
+     "miss": 0,
+     "ret_pct": -50.3,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
      "sym": "MAGIC",
      "cg_id": "magic",
      "entry_date": "2026-09-28",
      "entry_price": 0.053828,
-     "last_price": 0.082108,
+     "last_price": 0.063924,
      "peak_price": 0.122566,
-     "miss": 0
+     "miss": 0,
+     "ret_pct": 18.8,
+     "peak_ret_pct": 127.7,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
-     "sym": "AUDIO",
-     "cg_id": "audius",
+     "sym": "NMR",
+     "cg_id": "numeraire",
      "entry_date": "2026-09-28",
-     "entry_price": 0.01655057,
-     "last_price": 0.01415943,
-     "peak_price": 0.01870503,
-     "miss": 0
+     "entry_price": 11.06,
+     "last_price": 7.13,
+     "peak_price": 13.83,
+     "miss": 0,
+     "ret_pct": -35.5,
+     "peak_ret_pct": 25.0,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
-     "sym": "TRUST",
-     "cg_id": "intuition",
-     "entry_date": "2026-09-28",
-     "entry_price": 0.062721,
-     "last_price": 0.050817,
-     "peak_price": 0.062721,
-     "miss": 0
-    },
-    {
-     "sym": "IRYS",
-     "cg_id": "irys",
-     "entry_date": "2026-09-28",
-     "entry_price": 0.01696987,
-     "last_price": 0.02831281,
-     "peak_price": 0.02831281,
-     "miss": 0
-    },
-    {
-     "sym": "ACT",
-     "cg_id": "act-i-the-ai-prophecy",
-     "entry_date": "2026-09-28",
-     "entry_price": 0.01051344,
-     "last_price": 0.00850301,
-     "peak_price": 0.01085755,
-     "miss": 0
-    },
-    {
-     "sym": "PROMPT",
-     "cg_id": "wayfinder",
+     "sym": "ARK",
+     "cg_id": "ark",
      "entry_date": "2026-10-01",
-     "entry_price": 0.02262408,
-     "last_price": 0.01705055,
-     "peak_price": 0.02262408,
-     "miss": 0
+     "entry_price": 0.236825,
+     "last_price": 0.12079,
+     "peak_price": 0.236825,
+     "miss": 0,
+     "ret_pct": -49.0,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
-     "sym": "VTHO",
-     "cg_id": "vethor-token",
+     "sym": "PEAQ",
+     "cg_id": "peaq-2",
      "entry_date": "2026-10-01",
-     "entry_price": 0.00066298,
-     "last_price": 0.00057353,
-     "peak_price": 0.00069825,
-     "miss": 0
+     "entry_price": 0.04065404,
+     "last_price": 0.02120062,
+     "peak_price": 0.04312627,
+     "miss": 0,
+     "ret_pct": -47.9,
+     "peak_ret_pct": 6.1,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
-     "sym": "OTC",
-     "cg_id": "otc",
+     "sym": "KII",
+     "cg_id": "kiichain",
      "entry_date": "2026-10-01",
-     "entry_price": 0.0111158,
-     "last_price": 0.00767888,
-     "peak_price": 0.0111158,
-     "miss": 0
+     "entry_price": 0.08796,
+     "last_price": 0.083328,
+     "peak_price": 0.088374,
+     "miss": 0,
+     "ret_pct": -5.3,
+     "peak_ret_pct": 0.5,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
-     "sym": "LYN",
-     "cg_id": "everlyn",
+     "sym": "SNT",
+     "cg_id": "status",
      "entry_date": "2026-10-01",
-     "entry_price": 0.02446619,
-     "last_price": 0.01352409,
-     "peak_price": 0.0278501,
-     "miss": 0
+     "entry_price": 0.00830798,
+     "last_price": 0.00547784,
+     "peak_price": 0.00852501,
+     "miss": 0,
+     "ret_pct": -34.1,
+     "peak_ret_pct": 2.6,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
-     "sym": "OPN",
-     "cg_id": "opinion",
+     "sym": "B3",
+     "cg_id": "b3",
      "entry_date": "2026-10-01",
-     "entry_price": 0.061999,
-     "last_price": 0.04856323,
-     "peak_price": 0.064362,
-     "miss": 0
-    },
-    {
-     "sym": "XDP",
-     "cg_id": "doppler-finance",
-     "entry_date": "2026-10-05",
-     "entry_price": 0.02050794,
-     "last_price": 0.01853017,
-     "peak_price": 0.02115715,
-     "miss": 0
-    },
-    {
-     "sym": "SCR",
-     "cg_id": "scroll",
-     "entry_date": "2026-10-05",
-     "entry_price": 0.02860248,
-     "last_price": 0.01948647,
-     "peak_price": 0.02860248,
-     "miss": 0
-    },
-    {
-     "sym": "SAGA",
-     "cg_id": "saga-2",
-     "entry_date": "2026-10-05",
-     "entry_price": 0.02416893,
-     "last_price": 0.0178495,
-     "peak_price": 0.02416893,
-     "miss": 0
-    },
-    {
-     "sym": "NOM",
-     "cg_id": "nomina",
-     "entry_date": "2026-10-05",
-     "entry_price": 0.00243914,
-     "last_price": 0.0016994,
-     "peak_price": 0.00243914,
-     "miss": 0
+     "entry_price": 0.00079105,
+     "last_price": 0.00041091,
+     "peak_price": 0.00083869,
+     "miss": 0,
+     "ret_pct": -48.1,
+     "peak_ret_pct": 6.0,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
      "sym": "CARV",
      "cg_id": "carv",
      "entry_date": "2026-10-05",
      "entry_price": 0.052175,
-     "last_price": 0.03541418,
+     "last_price": 0.02280652,
      "peak_price": 0.052175,
-     "miss": 0
+     "miss": 0,
+     "ret_pct": -56.3,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
     },
     {
-     "sym": "AIA",
-     "cg_id": "aia",
-     "entry_date": "2026-10-08",
-     "entry_price": 0.081442,
-     "last_price": 0.069959,
-     "peak_price": 0.081442,
-     "miss": 0
+     "sym": "UMA",
+     "cg_id": "uma",
+     "entry_date": "2026-10-05",
+     "entry_price": 0.423335,
+     "last_price": 0.21777,
+     "peak_price": 0.423335,
+     "miss": 0,
+     "ret_pct": -48.6,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
     },
     {
-     "sym": "AEVO",
-     "cg_id": "aevo-exchange",
-     "entry_date": "2026-10-08",
-     "entry_price": 0.02644429,
-     "last_price": 0.02147935,
-     "peak_price": 0.02644429,
-     "miss": 0
+     "sym": "ORCA",
+     "cg_id": "orca",
+     "entry_date": "2026-10-05",
+     "entry_price": 1.97,
+     "last_price": 1.19,
+     "peak_price": 2.58,
+     "miss": 0,
+     "ret_pct": -39.6,
+     "peak_ret_pct": 31.0,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
     },
     {
-     "sym": "W",
-     "cg_id": "wormhole",
-     "entry_date": "2026-10-08",
-     "entry_price": 0.01629727,
-     "last_price": 0.01192649,
-     "peak_price": 0.02424357,
-     "miss": 0
+     "sym": "MOVR",
+     "cg_id": "moonriver",
+     "entry_date": "2026-10-05",
+     "entry_price": 2.02,
+     "last_price": 0.782175,
+     "peak_price": 2.02,
+     "miss": 0,
+     "ret_pct": -61.3,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "INX",
+     "cg_id": "infinex-2",
+     "entry_date": "2026-10-05",
+     "entry_price": 0.00586107,
+     "last_price": 0.0043988,
+     "peak_price": 0.00586107,
+     "miss": 0,
+     "ret_pct": -24.9,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
     },
     {
      "sym": "CTSI",
      "cg_id": "cartesi",
      "entry_date": "2026-10-08",
      "entry_price": 0.04168011,
-     "last_price": 0.02804826,
+     "last_price": 0.01665476,
      "peak_price": 0.04168011,
-     "miss": 0
-    },
-    {
-     "sym": "C98",
-     "cg_id": "coin98",
-     "entry_date": "2026-10-08",
-     "entry_price": 0.01679492,
-     "last_price": 0.01423922,
-     "peak_price": 0.01747863,
-     "miss": 0
-    },
+     "miss": 0,
+     "ret_pct": -60.0,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
+    }
+   ]
+  },
+  "A2": {
+   "open": [
     {
      "sym": "DYM",
      "cg_id": "dymension",
      "entry_date": "2026-10-12",
      "entry_price": 0.0199748,
-     "last_price": 0.01782836,
+     "last_price": 0.00861147,
      "peak_price": 0.0199748,
      "miss": 0
     },
@@ -1470,7 +1654,7 @@
      "cg_id": "cyberconnect",
      "entry_date": "2026-10-12",
      "entry_price": 0.378655,
-     "last_price": 0.294435,
+     "last_price": 0.171131,
      "peak_price": 0.378655,
      "miss": 0
     },
@@ -1479,8 +1663,8 @@
      "cg_id": "claudia-2",
      "entry_date": "2026-10-12",
      "entry_price": 0.00530579,
-     "last_price": 0.00380547,
-     "peak_price": 0.00668369,
+     "last_price": 0.01247393,
+     "peak_price": 0.01247393,
      "miss": 0
     },
     {
@@ -1488,7 +1672,7 @@
      "cg_id": "lumia",
      "entry_date": "2026-10-12",
      "entry_price": 0.109538,
-     "last_price": 0.081145,
+     "last_price": 0.03577325,
      "peak_price": 0.109538,
      "miss": 0
     },
@@ -1497,7 +1681,7 @@
      "cg_id": "origin-protocol",
      "entry_date": "2026-10-12",
      "entry_price": 0.03335608,
-     "last_price": 0.02612547,
+     "last_price": 0.01626928,
      "peak_price": 0.03335608,
      "miss": 0
     },
@@ -1506,7 +1690,7 @@
      "cg_id": "epic-chain",
      "entry_date": "2026-10-15",
      "entry_price": 0.250938,
-     "last_price": 0.115267,
+     "last_price": 0.054642,
      "peak_price": 0.261292,
      "miss": 0
     },
@@ -1515,7 +1699,7 @@
      "cg_id": "concierge-io",
      "entry_date": "2026-10-15",
      "entry_price": 0.26996,
-     "last_price": 0.366533,
+     "last_price": 0.200684,
      "peak_price": 0.410155,
      "miss": 0
     },
@@ -1524,7 +1708,7 @@
      "cg_id": "walrus-2",
      "entry_date": "2026-10-15",
      "entry_price": 0.051859,
-     "last_price": 0.03296224,
+     "last_price": 0.01876997,
      "peak_price": 0.051859,
      "miss": 0
     },
@@ -1533,7 +1717,7 @@
      "cg_id": "connect-token-wct",
      "entry_date": "2026-10-15",
      "entry_price": 0.03802336,
-     "last_price": 0.03613971,
+     "last_price": 0.02392778,
      "peak_price": 0.03802336,
      "miss": 0
     },
@@ -1542,7 +1726,7 @@
      "cg_id": "talus",
      "entry_date": "2026-10-15",
      "entry_price": 0.00676463,
-     "last_price": 0.00452754,
+     "last_price": 0.0023549,
      "peak_price": 0.00676463,
      "miss": 0
     },
@@ -1551,7 +1735,7 @@
      "cg_id": "ethgas-2",
      "entry_date": "2026-10-19",
      "entry_price": 0.02176334,
-     "last_price": 0.02117736,
+     "last_price": 0.00979306,
      "peak_price": 0.02176334,
      "miss": 0
     },
@@ -1560,8 +1744,8 @@
      "cg_id": "apriori",
      "entry_date": "2026-10-19",
      "entry_price": 0.02477727,
-     "last_price": 0.03539299,
-     "peak_price": 0.03539299,
+     "last_price": 0.02049303,
+     "peak_price": 0.055215,
      "miss": 0
     },
     {
@@ -1569,8 +1753,8 @@
      "cg_id": "elsa",
      "entry_date": "2026-10-19",
      "entry_price": 0.062507,
-     "last_price": 0.071522,
-     "peak_price": 0.071522,
+     "last_price": 0.107197,
+     "peak_price": 0.112515,
      "miss": 0
     },
     {
@@ -1578,7 +1762,7 @@
      "cg_id": "zerebro",
      "entry_date": "2026-10-19",
      "entry_price": 0.02438422,
-     "last_price": 0.02919142,
+     "last_price": 0.02235417,
      "peak_price": 0.02919142,
      "miss": 0
     },
@@ -1587,7 +1771,7 @@
      "cg_id": "neosoul",
      "entry_date": "2026-10-19",
      "entry_price": 0.232528,
-     "last_price": 0.189948,
+     "last_price": 0.139193,
      "peak_price": 0.232528,
      "miss": 0
     },
@@ -1596,7 +1780,7 @@
      "cg_id": "iostoken",
      "entry_date": "2026-10-22",
      "entry_price": 0.00091457,
-     "last_price": 0.00076608,
+     "last_price": 0.00049268,
      "peak_price": 0.00091457,
      "miss": 0
     },
@@ -1605,7 +1789,7 @@
      "cg_id": "axis-robotics",
      "entry_date": "2026-10-22",
      "entry_price": 0.286919,
-     "last_price": 0.265537,
+     "last_price": 0.063396,
      "peak_price": 0.286919,
      "miss": 0
     },
@@ -1614,7 +1798,7 @@
      "cg_id": "bubblemaps",
      "entry_date": "2026-10-22",
      "entry_price": 0.02249479,
-     "last_price": 0.0299919,
+     "last_price": 0.01282088,
      "peak_price": 0.0299919,
      "miss": 0
     },
@@ -1623,7 +1807,7 @@
      "cg_id": "altlayer",
      "entry_date": "2026-10-22",
      "entry_price": 0.00831814,
-     "last_price": 0.00654328,
+     "last_price": 0.00355366,
      "peak_price": 0.00831814,
      "miss": 0
     },
@@ -1632,7 +1816,7 @@
      "cg_id": "billions-network",
      "entry_date": "2026-10-22",
      "entry_price": 0.00660712,
-     "last_price": 0.00580054,
+     "last_price": 0.00364201,
      "peak_price": 0.00660712,
      "miss": 0
     },
@@ -1641,8 +1825,8 @@
      "cg_id": "big-titty-coin",
      "entry_date": "2026-10-26",
      "entry_price": 0.02122634,
-     "last_price": 0.02122634,
-     "peak_price": 0.02122634,
+     "last_price": 2.47e-06,
+     "peak_price": 0.02541949,
      "miss": 0
     },
     {
@@ -1650,7 +1834,7 @@
      "cg_id": "katana-network-token",
      "entry_date": "2026-10-26",
      "entry_price": 0.00466823,
-     "last_price": 0.00466823,
+     "last_price": 0.00244092,
      "peak_price": 0.00466823,
      "miss": 0
     },
@@ -1659,7 +1843,7 @@
      "cg_id": "treehouse",
      "entry_date": "2026-10-26",
      "entry_price": 0.03679701,
-     "last_price": 0.03679701,
+     "last_price": 0.02026069,
      "peak_price": 0.03679701,
      "miss": 0
     },
@@ -1668,7 +1852,7 @@
      "cg_id": "citrea",
      "entry_date": "2026-10-26",
      "entry_price": 0.01745353,
-     "last_price": 0.01745353,
+     "last_price": 0.01533779,
      "peak_price": 0.01745353,
      "miss": 0
     },
@@ -1677,8 +1861,323 @@
      "cg_id": "dodo",
      "entry_date": "2026-10-26",
      "entry_price": 0.02365107,
-     "last_price": 0.02365107,
-     "peak_price": 0.02365107,
+     "last_price": 0.03499738,
+     "peak_price": 0.04044626,
+     "miss": 0
+    },
+    {
+     "sym": "HAEDAL",
+     "cg_id": "haedal",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.02634362,
+     "last_price": 0.01477993,
+     "peak_price": 0.02634362,
+     "miss": 0
+    },
+    {
+     "sym": "SOPH",
+     "cg_id": "sophon",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.00151329,
+     "last_price": 0.00061459,
+     "peak_price": 0.00151329,
+     "miss": 0
+    },
+    {
+     "sym": "SLX",
+     "cg_id": "solstice",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.0417873,
+     "last_price": 0.02210425,
+     "peak_price": 0.0417873,
+     "miss": 0
+    },
+    {
+     "sym": "BIRB",
+     "cg_id": "moonbirds",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.07869,
+     "last_price": 0.05742,
+     "peak_price": 0.090817,
+     "miss": 0
+    },
+    {
+     "sym": "ZKP",
+     "cg_id": "zkpass",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.04042665,
+     "last_price": 0.02186772,
+     "peak_price": 0.04042665,
+     "miss": 0
+    },
+    {
+     "sym": "ACE",
+     "cg_id": "endurance",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.086324,
+     "last_price": 0.076965,
+     "peak_price": 0.086324,
+     "miss": 0
+    },
+    {
+     "sym": "PRL",
+     "cg_id": "perle",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.07111,
+     "last_price": 0.053822,
+     "peak_price": 0.07111,
+     "miss": 0
+    },
+    {
+     "sym": "SPY",
+     "cg_id": "spdr-s-p-500-etf-trust-robinhood-tokenized-stock",
+     "entry_date": "2026-11-23",
+     "entry_price": 725.26,
+     "last_price": 701.84,
+     "peak_price": 733.64,
+     "miss": 0
+    },
+    {
+     "sym": "RARE",
+     "cg_id": "superrare",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.01322685,
+     "last_price": 0.0097421,
+     "peak_price": 0.01322685,
+     "miss": 0
+    },
+    {
+     "sym": "ALICE",
+     "cg_id": "my-neighbor-alice",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.095715,
+     "last_price": 0.080178,
+     "peak_price": 0.099985,
+     "miss": 0
+    },
+    {
+     "sym": "BIGTIME",
+     "cg_id": "big-time",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.00555563,
+     "last_price": 0.00408985,
+     "peak_price": 0.00555563,
+     "miss": 0
+    },
+    {
+     "sym": "MANTRA",
+     "cg_id": "mantra",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.00240846,
+     "last_price": 0.00161574,
+     "peak_price": 0.00240846,
+     "miss": 0
+    },
+    {
+     "sym": "INIT",
+     "cg_id": "initia",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.143576,
+     "last_price": 0.142382,
+     "peak_price": 0.143576,
+     "miss": 0
+    },
+    {
+     "sym": "MMT",
+     "cg_id": "momentum-3",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.193495,
+     "last_price": 0.103369,
+     "peak_price": 0.193495,
+     "miss": 0
+    },
+    {
+     "sym": "LAYER",
+     "cg_id": "solayer",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.04709753,
+     "last_price": 0.03372727,
+     "peak_price": 0.04709753,
+     "miss": 0
+    },
+    {
+     "sym": "BLUR",
+     "cg_id": "blur",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.00395152,
+     "last_price": 0.00334173,
+     "peak_price": 0.00395152,
+     "miss": 0
+    },
+    {
+     "sym": "ROBO",
+     "cg_id": "robo-token-2",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.00308919,
+     "last_price": 0.00234268,
+     "peak_price": 0.00308919,
+     "miss": 0
+    },
+    {
+     "sym": "PORTAL",
+     "cg_id": "portal-2",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.01293964,
+     "last_price": 0.01833251,
+     "peak_price": 0.01833251,
+     "miss": 0
+    },
+    {
+     "sym": "ACT",
+     "cg_id": "act-i-the-ai-prophecy",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.00692508,
+     "last_price": 0.01161734,
+     "peak_price": 0.01161734,
+     "miss": 0
+    },
+    {
+     "sym": "SWARMS",
+     "cg_id": "swarms",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.0071841,
+     "last_price": 0.0059031,
+     "peak_price": 0.0071841,
+     "miss": 0
+    },
+    {
+     "sym": "PARTI",
+     "cg_id": "particle-network",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.02872139,
+     "last_price": 0.02750776,
+     "peak_price": 0.03017898,
+     "miss": 0
+    },
+    {
+     "sym": "AKE",
+     "cg_id": "akedo",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.00065287,
+     "last_price": 0.00053412,
+     "peak_price": 0.00065287,
+     "miss": 0
+    },
+    {
+     "sym": "XDP",
+     "cg_id": "doppler-finance",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.0115656,
+     "last_price": 0.01271095,
+     "peak_price": 0.01439747,
+     "miss": 0
+    },
+    {
+     "sym": "MEME",
+     "cg_id": "memecoin-2",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.00039641,
+     "last_price": 0.00034774,
+     "peak_price": 0.00039641,
+     "miss": 0
+    },
+    {
+     "sym": "DOGS",
+     "cg_id": "dogs-2",
+     "entry_date": "2026-12-04",
+     "entry_price": 2.521e-05,
+     "last_price": 2.064e-05,
+     "peak_price": 2.521e-05,
+     "miss": 0
+    },
+    {
+     "sym": "SAPIEN",
+     "cg_id": "sapien-2",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.02948894,
+     "last_price": 0.03322173,
+     "peak_price": 0.03322173,
+     "miss": 0
+    },
+    {
+     "sym": "G",
+     "cg_id": "g-token",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.00232424,
+     "last_price": 0.00227744,
+     "peak_price": 0.00232424,
+     "miss": 0
+    },
+    {
+     "sym": "FHE",
+     "cg_id": "mind-network",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.02169703,
+     "last_price": 0.01787148,
+     "peak_price": 0.02169703,
+     "miss": 0
+    },
+    {
+     "sym": "AZTEC",
+     "cg_id": "aztec",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.00894787,
+     "last_price": 0.0087295,
+     "peak_price": 0.00894787,
+     "miss": 0
+    },
+    {
+     "sym": "BSB",
+     "cg_id": "block-street",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.056928,
+     "last_price": 0.0576,
+     "peak_price": 0.0576,
+     "miss": 0
+    },
+    {
+     "sym": "STRN",
+     "cg_id": "saturn",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.092312,
+     "last_price": 0.092312,
+     "peak_price": 0.092312,
+     "miss": 0
+    },
+    {
+     "sym": "SHELL",
+     "cg_id": "myshell",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.04025507,
+     "last_price": 0.04025507,
+     "peak_price": 0.04025507,
+     "miss": 0
+    },
+    {
+     "sym": "UMA",
+     "cg_id": "uma",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.258836,
+     "last_price": 0.258836,
+     "peak_price": 0.258836,
+     "miss": 0
+    },
+    {
+     "sym": "EVAA",
+     "cg_id": "evaa-protocol",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.429145,
+     "last_price": 0.429145,
+     "peak_price": 0.429145,
+     "miss": 0
+    },
+    {
+     "sym": "SKL",
+     "cg_id": "skale",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.00254874,
+     "last_price": 0.00254874,
+     "peak_price": 0.00254874,
      "miss": 0
     }
    ],
@@ -2462,288 +2961,408 @@
      "peak_ret_pct": 5.2,
      "close_date": "2026-10-26",
      "close_reason": "60д"
-    }
-   ]
-  },
-  "A3": {
-   "open": [
+    },
     {
-     "sym": "UP",
-     "cg_id": "up-2",
+     "sym": "PROVE",
+     "cg_id": "succinct",
      "entry_date": "2026-09-21",
-     "entry_price": 0.501896,
-     "last_price": 0.163856,
-     "peak_price": 0.501896,
-     "miss": 0
+     "entry_price": 0.2572,
+     "last_price": 0.13534,
+     "peak_price": 0.2572,
+     "miss": 0,
+     "ret_pct": -47.4,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "STBL",
-     "cg_id": "stbl",
+     "sym": "C",
+     "cg_id": "chainbase",
      "entry_date": "2026-09-21",
-     "entry_price": 0.02727894,
-     "last_price": 0.02766273,
-     "peak_price": 0.02766273,
-     "miss": 0
+     "entry_price": 0.077217,
+     "last_price": 0.061897,
+     "peak_price": 0.105826,
+     "miss": 0,
+     "ret_pct": -19.8,
+     "peak_ret_pct": 37.1,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "PLAY",
-     "cg_id": "playsout",
+     "sym": "PARTI",
+     "cg_id": "particle-network",
      "entry_date": "2026-09-21",
-     "entry_price": 0.03221276,
-     "last_price": 0.01764107,
-     "peak_price": 0.03322867,
-     "miss": 0
+     "entry_price": 0.02554486,
+     "last_price": 0.03941901,
+     "peak_price": 0.04898587,
+     "miss": 0,
+     "ret_pct": 54.3,
+     "peak_ret_pct": 91.8,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "APM",
-     "cg_id": "apm-fashion",
+     "sym": "MITO",
+     "cg_id": "mitosis",
      "entry_date": "2026-09-21",
-     "entry_price": 0.00583493,
-     "last_price": 0.0036299,
-     "peak_price": 0.00583493,
-     "miss": 0
+     "entry_price": 0.01654798,
+     "last_price": 0.00469441,
+     "peak_price": 0.01654798,
+     "miss": 0,
+     "ret_pct": -71.6,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "MCAT",
-     "cg_id": "marscat-token",
+     "sym": "ALICE",
+     "cg_id": "my-neighbor-alice",
      "entry_date": "2026-09-21",
-     "entry_price": 0.612474,
-     "last_price": 0.614918,
-     "peak_price": 0.765714,
-     "miss": 0
+     "entry_price": 0.14187,
+     "last_price": 0.095986,
+     "peak_price": 0.18345,
+     "miss": 0,
+     "ret_pct": -32.3,
+     "peak_ret_pct": 29.3,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "AIA",
-     "cg_id": "aia",
+     "sym": "ACE",
+     "cg_id": "endurance",
      "entry_date": "2026-09-24",
-     "entry_price": 0.0682,
-     "last_price": 0.069959,
-     "peak_price": 0.081254,
-     "miss": 0
+     "entry_price": 0.17744,
+     "last_price": 0.086634,
+     "peak_price": 0.188699,
+     "miss": 0,
+     "ret_pct": -51.2,
+     "peak_ret_pct": 6.3,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "LIGHT",
-     "cg_id": "bitlight",
+     "sym": "TAKE",
+     "cg_id": "overtake",
      "entry_date": "2026-09-24",
-     "entry_price": 0.179187,
-     "last_price": 0.275752,
-     "peak_price": 0.275752,
-     "miss": 0
+     "entry_price": 0.062996,
+     "last_price": 0.060242,
+     "peak_price": 0.069375,
+     "miss": 0,
+     "ret_pct": -4.4,
+     "peak_ret_pct": 10.1,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "MEGA",
-     "cg_id": "megaeth",
+     "sym": "SPY",
+     "cg_id": "spdr-s-p-500-etf-trust-robinhood-tokenized-stock",
      "entry_date": "2026-09-24",
-     "entry_price": 0.0431303,
-     "last_price": 0.0477594,
-     "peak_price": 0.04937442,
-     "miss": 0
+     "entry_price": 764.61,
+     "last_price": 725.56,
+     "peak_price": 779.54,
+     "miss": 0,
+     "ret_pct": -5.1,
+     "peak_ret_pct": 2.0,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "BLUAI",
-     "cg_id": "bluwhale",
+     "sym": "COTI",
+     "cg_id": "coti",
      "entry_date": "2026-09-24",
-     "entry_price": 0.0107792,
-     "last_price": 0.0088805,
-     "peak_price": 0.0107792,
-     "miss": 0
+     "entry_price": 0.01537045,
+     "last_price": 0.00845381,
+     "peak_price": 0.01537045,
+     "miss": 0,
+     "ret_pct": -45.0,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "CLO",
-     "cg_id": "yei-finance",
+     "sym": "TUT",
+     "cg_id": "tutorial",
      "entry_date": "2026-09-24",
-     "entry_price": 0.059908,
-     "last_price": 0.054932,
-     "peak_price": 0.061236,
-     "miss": 0
+     "entry_price": 0.02744202,
+     "last_price": 0.01287022,
+     "peak_price": 0.02744202,
+     "miss": 0,
+     "ret_pct": -53.1,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "ZEST",
-     "cg_id": "zest-protocol",
+     "sym": "MAGIC",
+     "cg_id": "magic",
      "entry_date": "2026-09-28",
-     "entry_price": 0.182542,
-     "last_price": 0.181626,
-     "peak_price": 0.187424,
-     "miss": 0
+     "entry_price": 0.053828,
+     "last_price": 0.063924,
+     "peak_price": 0.122566,
+     "miss": 0,
+     "ret_pct": 18.8,
+     "peak_ret_pct": 127.7,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
-     "sym": "NAORIS",
-     "cg_id": "naoris",
+     "sym": "AUDIO",
+     "cg_id": "audius",
      "entry_date": "2026-09-28",
-     "entry_price": 0.03363496,
-     "last_price": 0.02950544,
-     "peak_price": 0.03369782,
-     "miss": 0
+     "entry_price": 0.01655057,
+     "last_price": 0.01005171,
+     "peak_price": 0.01870503,
+     "miss": 0,
+     "ret_pct": -39.3,
+     "peak_ret_pct": 13.0,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
-     "sym": "BTX",
-     "cg_id": "beatswap",
+     "sym": "TRUST",
+     "cg_id": "intuition",
      "entry_date": "2026-09-28",
-     "entry_price": 0.02301091,
-     "last_price": 0.0038663,
-     "peak_price": 0.02310288,
-     "miss": 0
+     "entry_price": 0.062721,
+     "last_price": 0.051691,
+     "peak_price": 0.062721,
+     "miss": 0,
+     "ret_pct": -17.6,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
-     "sym": "CTR",
-     "cg_id": "citrea",
+     "sym": "IRYS",
+     "cg_id": "irys",
      "entry_date": "2026-09-28",
-     "entry_price": 0.01177991,
-     "last_price": 0.01753391,
-     "peak_price": 0.01753391,
-     "miss": 0
+     "entry_price": 0.01696987,
+     "last_price": 0.01389678,
+     "peak_price": 0.02831281,
+     "miss": 0,
+     "ret_pct": -18.1,
+     "peak_ret_pct": 66.8,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
-     "sym": "SONIC",
-     "cg_id": "sonic-svm",
+     "sym": "ACT",
+     "cg_id": "act-i-the-ai-prophecy",
      "entry_date": "2026-09-28",
-     "entry_price": 0.02634061,
-     "last_price": 0.02122236,
-     "peak_price": 0.02789627,
-     "miss": 0
+     "entry_price": 0.01051344,
+     "last_price": 0.00689457,
+     "peak_price": 0.01085755,
+     "miss": 0,
+     "ret_pct": -34.4,
+     "peak_ret_pct": 3.3,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
-     "sym": "TURTLE",
-     "cg_id": "turtle-4",
+     "sym": "PROMPT",
+     "cg_id": "wayfinder",
      "entry_date": "2026-10-01",
-     "entry_price": 0.04239159,
-     "last_price": 0.03529179,
-     "peak_price": 0.04301886,
-     "miss": 0
+     "entry_price": 0.02262408,
+     "last_price": 0.0088754,
+     "peak_price": 0.02262408,
+     "miss": 0,
+     "ret_pct": -60.8,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
-     "sym": "CAP",
-     "cg_id": "cap-4",
+     "sym": "VTHO",
+     "cg_id": "vethor-token",
      "entry_date": "2026-10-01",
-     "entry_price": 0.076941,
-     "last_price": 0.088867,
-     "peak_price": 0.096204,
-     "miss": 0
+     "entry_price": 0.00066298,
+     "last_price": 0.00041139,
+     "peak_price": 0.00069825,
+     "miss": 0,
+     "ret_pct": -37.9,
+     "peak_ret_pct": 5.3,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
-     "sym": "TREE",
-     "cg_id": "treehouse",
+     "sym": "OTC",
+     "cg_id": "otc",
      "entry_date": "2026-10-01",
-     "entry_price": 0.04502112,
-     "last_price": 0.03790931,
-     "peak_price": 0.04588198,
-     "miss": 0
+     "entry_price": 0.0111158,
+     "last_price": 0.00125206,
+     "peak_price": 0.0111158,
+     "miss": 0,
+     "ret_pct": -88.7,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
-     "sym": "OL",
-     "cg_id": "open-loot",
+     "sym": "LYN",
+     "cg_id": "everlyn",
      "entry_date": "2026-10-01",
-     "entry_price": 0.00682355,
-     "last_price": 0.00588194,
-     "peak_price": 0.00704849,
-     "miss": 0
+     "entry_price": 0.02446619,
+     "last_price": 0.02003668,
+     "peak_price": 0.0278501,
+     "miss": 0,
+     "ret_pct": -18.1,
+     "peak_ret_pct": 13.8,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
-     "sym": "PRL",
-     "cg_id": "perle",
+     "sym": "OPN",
+     "cg_id": "opinion",
      "entry_date": "2026-10-01",
-     "entry_price": 0.11585,
-     "last_price": 0.095141,
-     "peak_price": 0.11585,
-     "miss": 0
+     "entry_price": 0.061999,
+     "last_price": 0.03191821,
+     "peak_price": 0.064362,
+     "miss": 0,
+     "ret_pct": -48.5,
+     "peak_ret_pct": 3.8,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
      "sym": "XDP",
      "cg_id": "doppler-finance",
      "entry_date": "2026-10-05",
      "entry_price": 0.02050794,
-     "last_price": 0.01853017,
+     "last_price": 0.01163322,
      "peak_price": 0.02115715,
-     "miss": 0
+     "miss": 0,
+     "ret_pct": -43.3,
+     "peak_ret_pct": 3.2,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
     },
     {
-     "sym": "GRVT",
-     "cg_id": "grvt",
+     "sym": "SCR",
+     "cg_id": "scroll",
      "entry_date": "2026-10-05",
-     "entry_price": 0.221003,
-     "last_price": 0.203683,
-     "peak_price": 0.245449,
-     "miss": 0
+     "entry_price": 0.02860248,
+     "last_price": 0.01609512,
+     "peak_price": 0.02860248,
+     "miss": 0,
+     "ret_pct": -43.7,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
     },
     {
-     "sym": "EVAA",
-     "cg_id": "evaa-protocol",
+     "sym": "SAGA",
+     "cg_id": "saga-2",
      "entry_date": "2026-10-05",
-     "entry_price": 0.792447,
-     "last_price": 0.514188,
-     "peak_price": 0.792447,
-     "miss": 0
+     "entry_price": 0.02416893,
+     "last_price": 0.01316411,
+     "peak_price": 0.02416893,
+     "miss": 0,
+     "ret_pct": -45.5,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
     },
     {
-     "sym": "RE",
-     "cg_id": "re",
+     "sym": "NOM",
+     "cg_id": "nomina",
      "entry_date": "2026-10-05",
-     "entry_price": 0.499538,
-     "last_price": 0.361681,
-     "peak_price": 0.499538,
-     "miss": 0
+     "entry_price": 0.00243914,
+     "last_price": 0.0010858,
+     "peak_price": 0.00243914,
+     "miss": 0,
+     "ret_pct": -55.5,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
     },
     {
-     "sym": "C",
-     "cg_id": "chainbase",
+     "sym": "CARV",
+     "cg_id": "carv",
      "entry_date": "2026-10-05",
-     "entry_price": 0.105839,
-     "last_price": 0.080745,
-     "peak_price": 0.105839,
-     "miss": 0
+     "entry_price": 0.052175,
+     "last_price": 0.02280652,
+     "peak_price": 0.052175,
+     "miss": 0,
+     "ret_pct": -56.3,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
     },
     {
-     "sym": "O",
-     "cg_id": "o1-exchange",
+     "sym": "AIA",
+     "cg_id": "aia",
      "entry_date": "2026-10-08",
-     "entry_price": 0.462465,
-     "last_price": 0.420763,
-     "peak_price": 0.476993,
-     "miss": 0
+     "entry_price": 0.081442,
+     "last_price": 0.02886669,
+     "peak_price": 0.081442,
+     "miss": 0,
+     "ret_pct": -64.6,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
     },
     {
-     "sym": "SOMI",
-     "cg_id": "somnia",
+     "sym": "AEVO",
+     "cg_id": "aevo-exchange",
      "entry_date": "2026-10-08",
-     "entry_price": 0.202173,
-     "last_price": 0.176063,
-     "peak_price": 0.202173,
-     "miss": 0
+     "entry_price": 0.02644429,
+     "last_price": 0.0143193,
+     "peak_price": 0.02644429,
+     "miss": 0,
+     "ret_pct": -45.9,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
     },
     {
-     "sym": "CYS",
-     "cg_id": "cysic",
+     "sym": "W",
+     "cg_id": "wormhole",
      "entry_date": "2026-10-08",
-     "entry_price": 0.153316,
-     "last_price": 0.11432,
-     "peak_price": 0.153316,
-     "miss": 0
+     "entry_price": 0.01629727,
+     "last_price": 0.00741735,
+     "peak_price": 0.02424357,
+     "miss": 0,
+     "ret_pct": -54.5,
+     "peak_ret_pct": 48.8,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
     },
     {
-     "sym": "POD",
-     "cg_id": "dolphin-2",
+     "sym": "CTSI",
+     "cg_id": "cartesi",
      "entry_date": "2026-10-08",
-     "entry_price": 0.622029,
-     "last_price": 0.428786,
-     "peak_price": 0.689905,
-     "miss": 0
+     "entry_price": 0.04168011,
+     "last_price": 0.01665476,
+     "peak_price": 0.04168011,
+     "miss": 0,
+     "ret_pct": -60.0,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
     },
     {
-     "sym": "HUMA",
-     "cg_id": "huma-finance",
+     "sym": "C98",
+     "cg_id": "coin98",
      "entry_date": "2026-10-08",
-     "entry_price": 0.02961361,
-     "last_price": 0.02201255,
-     "peak_price": 0.03397412,
-     "miss": 0
-    },
+     "entry_price": 0.01679492,
+     "last_price": 0.00703628,
+     "peak_price": 0.01747863,
+     "miss": 0,
+     "ret_pct": -58.1,
+     "peak_ret_pct": 4.1,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
+    }
+   ]
+  },
+  "A3": {
+   "open": [
     {
      "sym": "COLLECT",
      "cg_id": "collect-on-fanable",
      "entry_date": "2026-10-12",
      "entry_price": 0.02113444,
-     "last_price": 0.02180913,
-     "peak_price": 0.02393153,
+     "last_price": 0.02910134,
+     "peak_price": 0.03265328,
      "miss": 0
     },
     {
@@ -2751,8 +3370,8 @@
      "cg_id": "intuition",
      "entry_date": "2026-10-12",
      "entry_price": 0.053996,
-     "last_price": 0.050817,
-     "peak_price": 0.053996,
+     "last_price": 0.074865,
+     "peak_price": 0.074865,
      "miss": 0
     },
     {
@@ -2760,8 +3379,8 @@
      "cg_id": "tread-fi",
      "entry_date": "2026-10-12",
      "entry_price": 1.008,
-     "last_price": 0.78603,
-     "peak_price": 1.057,
+     "last_price": 1.48,
+     "peak_price": 1.48,
      "miss": 0
     },
     {
@@ -2769,8 +3388,8 @@
      "cg_id": "trusta-ai",
      "entry_date": "2026-10-12",
      "entry_price": 0.050937,
-     "last_price": 0.059323,
-     "peak_price": 0.059323,
+     "last_price": 0.0831,
+     "peak_price": 0.115455,
      "miss": 0
     },
     {
@@ -2778,7 +3397,7 @@
      "cg_id": "opinion",
      "entry_date": "2026-10-12",
      "entry_price": 0.061316,
-     "last_price": 0.04856323,
+     "last_price": 0.02544486,
      "peak_price": 0.064362,
      "miss": 0
     },
@@ -2787,8 +3406,8 @@
      "cg_id": "incentiv",
      "entry_date": "2026-10-15",
      "entry_price": 0.00219229,
-     "last_price": 0.00125962,
-     "peak_price": 0.00219229,
+     "last_price": 0.0020579,
+     "peak_price": 0.0028011,
      "miss": 0
     },
     {
@@ -2796,8 +3415,8 @@
      "cg_id": "aria-ai",
      "entry_date": "2026-10-15",
      "entry_price": 0.03487517,
-     "last_price": 0.083095,
-     "peak_price": 0.083095,
+     "last_price": 0.188432,
+     "peak_price": 0.345142,
      "miss": 0
     },
     {
@@ -2805,8 +3424,8 @@
      "cg_id": "bless-2",
      "entry_date": "2026-10-15",
      "entry_price": 0.00734753,
-     "last_price": 0.00808022,
-     "peak_price": 0.00808022,
+     "last_price": 0.01574017,
+     "peak_price": 0.01867477,
      "miss": 0
     },
     {
@@ -2814,8 +3433,8 @@
      "cg_id": "infinity-ground",
      "entry_date": "2026-10-15",
      "entry_price": 0.04000113,
-     "last_price": 0.04695107,
-     "peak_price": 0.04695107,
+     "last_price": 0.064396,
+     "peak_price": 0.27985,
      "miss": 0
     },
     {
@@ -2823,7 +3442,7 @@
      "cg_id": "chainopera-ai",
      "entry_date": "2026-10-15",
      "entry_price": 0.246969,
-     "last_price": 0.24393,
+     "last_price": 0.174437,
      "peak_price": 0.268383,
      "miss": 0
     },
@@ -2832,7 +3451,7 @@
      "cg_id": "neosoul",
      "entry_date": "2026-10-19",
      "entry_price": 0.232528,
-     "last_price": 0.189948,
+     "last_price": 0.139193,
      "peak_price": 0.232528,
      "miss": 0
     },
@@ -2841,7 +3460,7 @@
      "cg_id": "magma-finance",
      "entry_date": "2026-10-19",
      "entry_price": 0.27159,
-     "last_price": 0.320813,
+     "last_price": 0.218214,
      "peak_price": 0.524274,
      "miss": 0
     },
@@ -2850,8 +3469,8 @@
      "cg_id": "lagrange",
      "entry_date": "2026-10-19",
      "entry_price": 0.053002,
-     "last_price": 0.058393,
-     "peak_price": 0.058393,
+     "last_price": 0.03124849,
+     "peak_price": 0.060942,
      "miss": 0
     },
     {
@@ -2859,8 +3478,8 @@
      "cg_id": "succinct",
      "entry_date": "2026-10-19",
      "entry_price": 0.181462,
-     "last_price": 0.183191,
-     "peak_price": 0.184513,
+     "last_price": 0.095068,
+     "peak_price": 0.197419,
      "miss": 0
     },
     {
@@ -2868,7 +3487,7 @@
      "cg_id": "kiichain",
      "entry_date": "2026-10-19",
      "entry_price": 0.087989,
-     "last_price": 0.084649,
+     "last_price": 0.079332,
      "peak_price": 0.087989,
      "miss": 0
     },
@@ -2877,7 +3496,7 @@
      "cg_id": "axis-robotics",
      "entry_date": "2026-10-22",
      "entry_price": 0.286919,
-     "last_price": 0.265537,
+     "last_price": 0.063396,
      "peak_price": 0.286919,
      "miss": 0
     },
@@ -2886,7 +3505,7 @@
      "cg_id": "river",
      "entry_date": "2026-10-22",
      "entry_price": 1.16,
-     "last_price": 1.011,
+     "last_price": 0.64601,
      "peak_price": 1.16,
      "miss": 0
     },
@@ -2895,8 +3514,8 @@
      "cg_id": "espresso",
      "entry_date": "2026-10-22",
      "entry_price": 0.087447,
-     "last_price": 0.085687,
-     "peak_price": 0.087447,
+     "last_price": 0.091356,
+     "peak_price": 0.109006,
      "miss": 0
     },
     {
@@ -2904,8 +3523,8 @@
      "cg_id": "bsquared-network",
      "entry_date": "2026-10-22",
      "entry_price": 0.428438,
-     "last_price": 0.421034,
-     "peak_price": 0.428438,
+     "last_price": 0.400099,
+     "peak_price": 0.453761,
      "miss": 0
     },
     {
@@ -2913,8 +3532,8 @@
      "cg_id": "ethgas-2",
      "entry_date": "2026-10-22",
      "entry_price": 0.02008878,
-     "last_price": 0.02117736,
-     "peak_price": 0.02117736,
+     "last_price": 0.00979306,
+     "peak_price": 0.02142827,
      "miss": 0
     },
     {
@@ -2922,8 +3541,8 @@
      "cg_id": "dgrid-ai",
      "entry_date": "2026-10-26",
      "entry_price": 0.846427,
-     "last_price": 0.846427,
-     "peak_price": 0.846427,
+     "last_price": 0.755174,
+     "peak_price": 1.07,
      "miss": 0
     },
     {
@@ -2931,7 +3550,7 @@
      "cg_id": "rayls",
      "entry_date": "2026-10-26",
      "entry_price": 0.00266865,
-     "last_price": 0.00266865,
+     "last_price": 0.00086255,
      "peak_price": 0.00266865,
      "miss": 0
     },
@@ -2940,8 +3559,8 @@
      "cg_id": "infinex-2",
      "entry_date": "2026-10-26",
      "entry_price": 0.00442868,
-     "last_price": 0.00442868,
-     "peak_price": 0.00442868,
+     "last_price": 0.00306848,
+     "peak_price": 0.00463319,
      "miss": 0
     },
     {
@@ -2949,7 +3568,7 @@
      "cg_id": "irys",
      "entry_date": "2026-10-26",
      "entry_price": 0.02854032,
-     "last_price": 0.02854032,
+     "last_price": 0.01144718,
      "peak_price": 0.02854032,
      "miss": 0
     },
@@ -2958,8 +3577,323 @@
      "cg_id": "fluent-network",
      "entry_date": "2026-10-26",
      "entry_price": 0.051948,
-     "last_price": 0.051948,
-     "peak_price": 0.051948,
+     "last_price": 0.03586045,
+     "peak_price": 0.056831,
+     "miss": 0
+    },
+    {
+     "sym": "H",
+     "cg_id": "humanity",
+     "entry_date": "2026-10-29",
+     "entry_price": 0.056506,
+     "last_price": 0.00420663,
+     "peak_price": 0.056506,
+     "miss": 0
+    },
+    {
+     "sym": "MX",
+     "cg_id": "mx-token",
+     "entry_date": "2026-10-29",
+     "entry_price": 1.58,
+     "last_price": 1.44,
+     "peak_price": 1.59,
+     "miss": 0
+    },
+    {
+     "sym": "BR",
+     "cg_id": "bedrock-token",
+     "entry_date": "2026-10-29",
+     "entry_price": 0.477002,
+     "last_price": 0.256698,
+     "peak_price": 0.477002,
+     "miss": 0
+    },
+    {
+     "sym": "EDGE",
+     "cg_id": "edgex",
+     "entry_date": "2026-10-29",
+     "entry_price": 0.349006,
+     "last_price": 0.16901,
+     "peak_price": 0.429832,
+     "miss": 0
+    },
+    {
+     "sym": "RITUAL",
+     "cg_id": "ritual",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.0191384,
+     "last_price": 0.04826362,
+     "peak_price": 0.134835,
+     "miss": 0
+    },
+    {
+     "sym": "STBL",
+     "cg_id": "stbl",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.01931996,
+     "last_price": 0.01537901,
+     "peak_price": 0.0204048,
+     "miss": 0
+    },
+    {
+     "sym": "AIA",
+     "cg_id": "aia",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.067654,
+     "last_price": 0.02680256,
+     "peak_price": 0.067654,
+     "miss": 0
+    },
+    {
+     "sym": "LIGHT",
+     "cg_id": "bitlight",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.231579,
+     "last_price": 0.227078,
+     "peak_price": 0.263386,
+     "miss": 0
+    },
+    {
+     "sym": "MEGA",
+     "cg_id": "megaeth",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.04582632,
+     "last_price": 0.03808884,
+     "peak_price": 0.04582632,
+     "miss": 0
+    },
+    {
+     "sym": "AERO",
+     "cg_id": "aerodrome-finance",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.42418,
+     "last_price": 0.325529,
+     "peak_price": 0.42418,
+     "miss": 0
+    },
+    {
+     "sym": "BLUAI",
+     "cg_id": "bluwhale",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.00563996,
+     "last_price": 0.0054255,
+     "peak_price": 0.00609914,
+     "miss": 0
+    },
+    {
+     "sym": "CT",
+     "cg_id": "concrete",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.130057,
+     "last_price": 0.140241,
+     "peak_price": 0.147965,
+     "miss": 0
+    },
+    {
+     "sym": "DOS",
+     "cg_id": "dappos",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.075088,
+     "last_price": 0.053638,
+     "peak_price": 0.075088,
+     "miss": 0
+    },
+    {
+     "sym": "CHIP",
+     "cg_id": "chip-2",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.0268324,
+     "last_price": 0.01826942,
+     "peak_price": 0.0281568,
+     "miss": 0
+    },
+    {
+     "sym": "ZKP",
+     "cg_id": "zkpass",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.02682861,
+     "last_price": 0.02186772,
+     "peak_price": 0.02682861,
+     "miss": 0
+    },
+    {
+     "sym": "ZEST",
+     "cg_id": "zest-protocol",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.110095,
+     "last_price": 0.116775,
+     "peak_price": 0.116775,
+     "miss": 0
+    },
+    {
+     "sym": "NAORIS",
+     "cg_id": "naoris",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.02838289,
+     "last_price": 0.02400995,
+     "peak_price": 0.03190049,
+     "miss": 0
+    },
+    {
+     "sym": "CTR",
+     "cg_id": "citrea",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.01547311,
+     "last_price": 0.01533779,
+     "peak_price": 0.01724789,
+     "miss": 0
+    },
+    {
+     "sym": "SONIC",
+     "cg_id": "sonic-svm",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.01809378,
+     "last_price": 0.01525374,
+     "peak_price": 0.01809378,
+     "miss": 0
+    },
+    {
+     "sym": "CAP",
+     "cg_id": "cap-4",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.091533,
+     "last_price": 0.099923,
+     "peak_price": 0.099923,
+     "miss": 0
+    },
+    {
+     "sym": "XDP",
+     "cg_id": "doppler-finance",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.0115656,
+     "last_price": 0.01271095,
+     "peak_price": 0.01439747,
+     "miss": 0
+    },
+    {
+     "sym": "GRVT",
+     "cg_id": "grvt",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.103364,
+     "last_price": 0.127806,
+     "peak_price": 0.127806,
+     "miss": 0
+    },
+    {
+     "sym": "RE",
+     "cg_id": "re",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.188948,
+     "last_price": 0.17064,
+     "peak_price": 0.188948,
+     "miss": 0
+    },
+    {
+     "sym": "C",
+     "cg_id": "chainbase",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.054904,
+     "last_price": 0.04954161,
+     "peak_price": 0.054904,
+     "miss": 0
+    },
+    {
+     "sym": "PRL",
+     "cg_id": "perle",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.062323,
+     "last_price": 0.053822,
+     "peak_price": 0.062323,
+     "miss": 0
+    },
+    {
+     "sym": "O",
+     "cg_id": "o1-exchange",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.880423,
+     "last_price": 0.647101,
+     "peak_price": 0.880423,
+     "miss": 0
+    },
+    {
+     "sym": "SOMI",
+     "cg_id": "somnia",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.14109,
+     "last_price": 0.138922,
+     "peak_price": 0.14109,
+     "miss": 0
+    },
+    {
+     "sym": "CYS",
+     "cg_id": "cysic",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.03696262,
+     "last_price": 0.03421603,
+     "peak_price": 0.03696262,
+     "miss": 0
+    },
+    {
+     "sym": "HUMA",
+     "cg_id": "huma-finance",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.00530459,
+     "last_price": 0.00510684,
+     "peak_price": 0.00530459,
+     "miss": 0
+    },
+    {
+     "sym": "MMT",
+     "cg_id": "momentum-3",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.103242,
+     "last_price": 0.103369,
+     "peak_price": 0.103369,
+     "miss": 0
+    },
+    {
+     "sym": "STRN",
+     "cg_id": "saturn",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.092312,
+     "last_price": 0.092312,
+     "peak_price": 0.092312,
+     "miss": 0
+    },
+    {
+     "sym": "FIGHT",
+     "cg_id": "fight-2",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.03131845,
+     "last_price": 0.03131845,
+     "peak_price": 0.03131845,
+     "miss": 0
+    },
+    {
+     "sym": "ENSO",
+     "cg_id": "enso",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.311598,
+     "last_price": 0.311598,
+     "peak_price": 0.311598,
+     "miss": 0
+    },
+    {
+     "sym": "ON",
+     "cg_id": "orochi-network",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.075122,
+     "last_price": 0.075122,
+     "peak_price": 0.075122,
+     "miss": 0
+    },
+    {
+     "sym": "TRUTH",
+     "cg_id": "swarm-network",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.01262517,
+     "last_price": 0.01262517,
+     "peak_price": 0.01262517,
      "miss": 0
     }
    ],
@@ -3743,287 +4677,407 @@
      "peak_ret_pct": 105.3,
      "close_date": "2026-10-26",
      "close_reason": "60д"
+    },
+    {
+     "sym": "UP",
+     "cg_id": "up-2",
+     "entry_date": "2026-09-21",
+     "entry_price": 0.501896,
+     "last_price": 0.110948,
+     "peak_price": 0.501896,
+     "miss": 0,
+     "ret_pct": -77.9,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "STBL",
+     "cg_id": "stbl",
+     "entry_date": "2026-09-21",
+     "entry_price": 0.02727894,
+     "last_price": 0.01939795,
+     "peak_price": 0.02766273,
+     "miss": 0,
+     "ret_pct": -28.9,
+     "peak_ret_pct": 1.4,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "PLAY",
+     "cg_id": "playsout",
+     "entry_date": "2026-09-21",
+     "entry_price": 0.03221276,
+     "last_price": 0.00747647,
+     "peak_price": 0.03322867,
+     "miss": 0,
+     "ret_pct": -76.8,
+     "peak_ret_pct": 3.2,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "APM",
+     "cg_id": "apm-fashion",
+     "entry_date": "2026-09-21",
+     "entry_price": 0.00583493,
+     "last_price": 0.00383893,
+     "peak_price": 0.00583493,
+     "miss": 0,
+     "ret_pct": -34.2,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "MCAT",
+     "cg_id": "marscat-token",
+     "entry_date": "2026-09-21",
+     "entry_price": 0.612474,
+     "last_price": 0.587674,
+     "peak_price": 0.765714,
+     "miss": 0,
+     "ret_pct": -4.0,
+     "peak_ret_pct": 25.0,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "AIA",
+     "cg_id": "aia",
+     "entry_date": "2026-09-24",
+     "entry_price": 0.0682,
+     "last_price": 0.067703,
+     "peak_price": 0.081254,
+     "miss": 0,
+     "ret_pct": -0.7,
+     "peak_ret_pct": 19.1,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "LIGHT",
+     "cg_id": "bitlight",
+     "entry_date": "2026-09-24",
+     "entry_price": 0.179187,
+     "last_price": 0.228011,
+     "peak_price": 0.275752,
+     "miss": 0,
+     "ret_pct": 27.2,
+     "peak_ret_pct": 53.9,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "MEGA",
+     "cg_id": "megaeth",
+     "entry_date": "2026-09-24",
+     "entry_price": 0.0431303,
+     "last_price": 0.04589035,
+     "peak_price": 0.057944,
+     "miss": 0,
+     "ret_pct": 6.4,
+     "peak_ret_pct": 34.3,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "BLUAI",
+     "cg_id": "bluwhale",
+     "entry_date": "2026-09-24",
+     "entry_price": 0.0107792,
+     "last_price": 0.00543468,
+     "peak_price": 0.0107792,
+     "miss": 0,
+     "ret_pct": -49.6,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "CLO",
+     "cg_id": "yei-finance",
+     "entry_date": "2026-09-24",
+     "entry_price": 0.059908,
+     "last_price": 0.02960471,
+     "peak_price": 0.061236,
+     "miss": 0,
+     "ret_pct": -50.6,
+     "peak_ret_pct": 2.2,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "ZEST",
+     "cg_id": "zest-protocol",
+     "entry_date": "2026-09-28",
+     "entry_price": 0.182542,
+     "last_price": 0.110096,
+     "peak_price": 0.187424,
+     "miss": 0,
+     "ret_pct": -39.7,
+     "peak_ret_pct": 2.7,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "NAORIS",
+     "cg_id": "naoris",
+     "entry_date": "2026-09-28",
+     "entry_price": 0.03363496,
+     "last_price": 0.02838924,
+     "peak_price": 0.03369782,
+     "miss": 0,
+     "ret_pct": -15.6,
+     "peak_ret_pct": 0.2,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "BTX",
+     "cg_id": "beatswap",
+     "entry_date": "2026-09-28",
+     "entry_price": 0.02301091,
+     "last_price": 0.00323193,
+     "peak_price": 0.02310288,
+     "miss": 0,
+     "ret_pct": -86.0,
+     "peak_ret_pct": 0.4,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "CTR",
+     "cg_id": "citrea",
+     "entry_date": "2026-09-28",
+     "entry_price": 0.01177991,
+     "last_price": 0.01547,
+     "peak_price": 0.01753391,
+     "miss": 0,
+     "ret_pct": 31.3,
+     "peak_ret_pct": 48.8,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "SONIC",
+     "cg_id": "sonic-svm",
+     "entry_date": "2026-09-28",
+     "entry_price": 0.02634061,
+     "last_price": 0.01808527,
+     "peak_price": 0.02789627,
+     "miss": 0,
+     "ret_pct": -31.3,
+     "peak_ret_pct": 5.9,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "TURTLE",
+     "cg_id": "turtle-4",
+     "entry_date": "2026-10-01",
+     "entry_price": 0.04239159,
+     "last_price": 0.02808178,
+     "peak_price": 0.04301886,
+     "miss": 0,
+     "ret_pct": -33.8,
+     "peak_ret_pct": 1.5,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "CAP",
+     "cg_id": "cap-4",
+     "entry_date": "2026-10-01",
+     "entry_price": 0.076941,
+     "last_price": 0.091672,
+     "peak_price": 0.10555,
+     "miss": 0,
+     "ret_pct": 19.1,
+     "peak_ret_pct": 37.2,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "TREE",
+     "cg_id": "treehouse",
+     "entry_date": "2026-10-01",
+     "entry_price": 0.04502112,
+     "last_price": 0.0276536,
+     "peak_price": 0.04588198,
+     "miss": 0,
+     "ret_pct": -38.6,
+     "peak_ret_pct": 1.9,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "OL",
+     "cg_id": "open-loot",
+     "entry_date": "2026-10-01",
+     "entry_price": 0.00682355,
+     "last_price": 0.00226085,
+     "peak_price": 0.00745887,
+     "miss": 0,
+     "ret_pct": -66.9,
+     "peak_ret_pct": 9.3,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "PRL",
+     "cg_id": "perle",
+     "entry_date": "2026-10-01",
+     "entry_price": 0.11585,
+     "last_price": 0.068264,
+     "peak_price": 0.11585,
+     "miss": 0,
+     "ret_pct": -41.1,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "XDP",
+     "cg_id": "doppler-finance",
+     "entry_date": "2026-10-05",
+     "entry_price": 0.02050794,
+     "last_price": 0.01163322,
+     "peak_price": 0.02115715,
+     "miss": 0,
+     "ret_pct": -43.3,
+     "peak_ret_pct": 3.2,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "GRVT",
+     "cg_id": "grvt",
+     "entry_date": "2026-10-05",
+     "entry_price": 0.221003,
+     "last_price": 0.103543,
+     "peak_price": 0.245449,
+     "miss": 0,
+     "ret_pct": -53.1,
+     "peak_ret_pct": 11.1,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "EVAA",
+     "cg_id": "evaa-protocol",
+     "entry_date": "2026-10-05",
+     "entry_price": 0.792447,
+     "last_price": 2.36,
+     "peak_price": 17.67,
+     "miss": 0,
+     "ret_pct": 197.8,
+     "peak_ret_pct": 2129.8,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "RE",
+     "cg_id": "re",
+     "entry_date": "2026-10-05",
+     "entry_price": 0.499538,
+     "last_price": 0.188619,
+     "peak_price": 0.499538,
+     "miss": 0,
+     "ret_pct": -62.2,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "C",
+     "cg_id": "chainbase",
+     "entry_date": "2026-10-05",
+     "entry_price": 0.105839,
+     "last_price": 0.055186,
+     "peak_price": 0.105839,
+     "miss": 0,
+     "ret_pct": -47.9,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "O",
+     "cg_id": "o1-exchange",
+     "entry_date": "2026-10-08",
+     "entry_price": 0.462465,
+     "last_price": 0.878689,
+     "peak_price": 0.878689,
+     "miss": 0,
+     "ret_pct": 90.0,
+     "peak_ret_pct": 90.0,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "SOMI",
+     "cg_id": "somnia",
+     "entry_date": "2026-10-08",
+     "entry_price": 0.202173,
+     "last_price": 0.140532,
+     "peak_price": 0.202173,
+     "miss": 0,
+     "ret_pct": -30.5,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "CYS",
+     "cg_id": "cysic",
+     "entry_date": "2026-10-08",
+     "entry_price": 0.153316,
+     "last_price": 0.03698101,
+     "peak_price": 0.153316,
+     "miss": 0,
+     "ret_pct": -75.9,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "POD",
+     "cg_id": "dolphin-2",
+     "entry_date": "2026-10-08",
+     "entry_price": 0.622029,
+     "last_price": 0.296982,
+     "peak_price": 0.689905,
+     "miss": 0,
+     "ret_pct": -52.3,
+     "peak_ret_pct": 10.9,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "HUMA",
+     "cg_id": "huma-finance",
+     "entry_date": "2026-10-08",
+     "entry_price": 0.02961361,
+     "last_price": 0.00528502,
+     "peak_price": 0.03397412,
+     "miss": 0,
+     "ret_pct": -82.2,
+     "peak_ret_pct": 14.7,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
     }
    ]
   },
   "A4": {
    "open": [
     {
-     "sym": "TAIKO",
-     "cg_id": "taiko",
-     "entry_date": "2026-09-21",
-     "entry_price": 0.091397,
-     "last_price": 0.081591,
-     "peak_price": 0.092964,
-     "miss": 0
-    },
-    {
-     "sym": "HEMI",
-     "cg_id": "hemi",
-     "entry_date": "2026-09-21",
-     "entry_price": 0.00638477,
-     "last_price": 0.00464851,
-     "peak_price": 0.00638477,
-     "miss": 0
-    },
-    {
-     "sym": "B2",
-     "cg_id": "bsquared-network",
-     "entry_date": "2026-09-21",
-     "entry_price": 0.499591,
-     "last_price": 0.421034,
-     "peak_price": 0.535621,
-     "miss": 0
-    },
-    {
-     "sym": "LAYER",
-     "cg_id": "solayer",
-     "entry_date": "2026-09-21",
-     "entry_price": 0.076085,
-     "last_price": 0.064703,
-     "peak_price": 0.080329,
-     "miss": 0
-    },
-    {
-     "sym": "GUN",
-     "cg_id": "gunz",
-     "entry_date": "2026-09-21",
-     "entry_price": 0.0030624,
-     "last_price": 0.00206885,
-     "peak_price": 0.0032466,
-     "miss": 0
-    },
-    {
-     "sym": "CP",
-     "cg_id": "cluster-protocol",
-     "entry_date": "2026-09-24",
-     "entry_price": 0.01268577,
-     "last_price": 0.00857363,
-     "peak_price": 0.01268577,
-     "miss": 0
-    },
-    {
-     "sym": "FIGHT",
-     "cg_id": "fight-2",
-     "entry_date": "2026-09-24",
-     "entry_price": 0.00391889,
-     "last_price": 0.0036201,
-     "peak_price": 0.00415049,
-     "miss": 0
-    },
-    {
-     "sym": "PARTI",
-     "cg_id": "particle-network",
-     "entry_date": "2026-09-24",
-     "entry_price": 0.02515,
-     "last_price": 0.03341606,
-     "peak_price": 0.03469439,
-     "miss": 0
-    },
-    {
-     "sym": "FHE",
-     "cg_id": "mind-network",
-     "entry_date": "2026-09-24",
-     "entry_price": 0.02294264,
-     "last_price": 0.01772063,
-     "peak_price": 0.02294264,
-     "miss": 0
-    },
-    {
-     "sym": "DATA",
-     "cg_id": "story-2",
-     "entry_date": "2026-09-24",
-     "entry_price": 0.214635,
-     "last_price": 0.140328,
-     "peak_price": 0.218582,
-     "miss": 0
-    },
-    {
-     "sym": "OPN",
-     "cg_id": "opinion",
-     "entry_date": "2026-09-28",
-     "entry_price": 0.05083,
-     "last_price": 0.04856323,
-     "peak_price": 0.064362,
-     "miss": 0
-    },
-    {
-     "sym": "EDGE",
-     "cg_id": "definitive",
-     "entry_date": "2026-09-28",
-     "entry_price": 0.114952,
-     "last_price": 0.081585,
-     "peak_price": 0.11551,
-     "miss": 0
-    },
-    {
-     "sym": "LA",
-     "cg_id": "lagrange",
-     "entry_date": "2026-09-28",
-     "entry_price": 0.067456,
-     "last_price": 0.058393,
-     "peak_price": 0.070028,
-     "miss": 0
-    },
-    {
-     "sym": "SAGA",
-     "cg_id": "saga-2",
-     "entry_date": "2026-09-28",
-     "entry_price": 0.026912,
-     "last_price": 0.0178495,
-     "peak_price": 0.026912,
-     "miss": 0
-    },
-    {
-     "sym": "IN",
-     "cg_id": "infinit",
-     "entry_date": "2026-09-28",
-     "entry_price": 0.03792845,
-     "last_price": 0.02927206,
-     "peak_price": 0.03792845,
-     "miss": 0
-    },
-    {
-     "sym": "RECALL",
-     "cg_id": "recall",
-     "entry_date": "2026-10-01",
-     "entry_price": 0.04846725,
-     "last_price": 0.03639104,
-     "peak_price": 0.04846725,
-     "miss": 0
-    },
-    {
-     "sym": "HUMA",
-     "cg_id": "huma-finance",
-     "entry_date": "2026-10-01",
-     "entry_price": 0.03323639,
-     "last_price": 0.02201255,
-     "peak_price": 0.03397412,
-     "miss": 0
-    },
-    {
-     "sym": "BLEND",
-     "cg_id": "fluent-network",
-     "entry_date": "2026-10-01",
-     "entry_price": 0.066806,
-     "last_price": 0.051883,
-     "peak_price": 0.067877,
-     "miss": 0
-    },
-    {
-     "sym": "LYN",
-     "cg_id": "everlyn",
-     "entry_date": "2026-10-01",
-     "entry_price": 0.02446619,
-     "last_price": 0.01352409,
-     "peak_price": 0.0278501,
-     "miss": 0
-    },
-    {
-     "sym": "FLOCK",
-     "cg_id": "flock-2",
-     "entry_date": "2026-10-01",
-     "entry_price": 0.064123,
-     "last_price": 0.04052323,
-     "peak_price": 0.064527,
-     "miss": 0
-    },
-    {
-     "sym": "SCR",
-     "cg_id": "scroll",
-     "entry_date": "2026-10-05",
-     "entry_price": 0.02860248,
-     "last_price": 0.01948647,
-     "peak_price": 0.02860248,
-     "miss": 0
-    },
-    {
-     "sym": "US",
-     "cg_id": "talus",
-     "entry_date": "2026-10-05",
-     "entry_price": 0.01167766,
-     "last_price": 0.00452754,
-     "peak_price": 0.01434645,
-     "miss": 0
-    },
-    {
-     "sym": "ZKP",
-     "cg_id": "zkpass",
-     "entry_date": "2026-10-05",
-     "entry_price": 0.05133,
-     "last_price": 0.04153844,
-     "peak_price": 0.05133,
-     "miss": 0
-    },
-    {
-     "sym": "INX",
-     "cg_id": "infinex-2",
-     "entry_date": "2026-10-05",
-     "entry_price": 0.00586107,
-     "last_price": 0.00444475,
-     "peak_price": 0.00586107,
-     "miss": 0
-    },
-    {
-     "sym": "OGN",
-     "cg_id": "origin-protocol",
-     "entry_date": "2026-10-05",
-     "entry_price": 0.02446816,
-     "last_price": 0.02612547,
-     "peak_price": 0.04024043,
-     "miss": 0
-    },
-    {
-     "sym": "WET",
-     "cg_id": "humidifi",
-     "entry_date": "2026-10-08",
-     "entry_price": 0.061185,
-     "last_price": 0.04889701,
-     "peak_price": 0.061185,
-     "miss": 0
-    },
-    {
-     "sym": "TREE",
-     "cg_id": "treehouse",
-     "entry_date": "2026-10-08",
-     "entry_price": 0.04584521,
-     "last_price": 0.03790931,
-     "peak_price": 0.04584521,
-     "miss": 0
-    },
-    {
-     "sym": "BASED",
-     "cg_id": "based-one",
-     "entry_date": "2026-10-08",
-     "entry_price": 0.068273,
-     "last_price": 0.04979379,
-     "peak_price": 0.068273,
-     "miss": 0
-    },
-    {
-     "sym": "AIA",
-     "cg_id": "aia",
-     "entry_date": "2026-10-08",
-     "entry_price": 0.081442,
-     "last_price": 0.069959,
-     "peak_price": 0.081442,
-     "miss": 0
-    },
-    {
-     "sym": "BSB",
-     "cg_id": "block-street",
-     "entry_date": "2026-10-08",
-     "entry_price": 0.101207,
-     "last_price": 0.09867,
-     "peak_price": 0.101207,
-     "miss": 0
-    },
-    {
      "sym": "LINEA",
      "cg_id": "linea",
      "entry_date": "2026-10-12",
      "entry_price": 0.00300747,
-     "last_price": 0.00252409,
+     "last_price": 0.00176421,
      "peak_price": 0.00300747,
      "miss": 0
     },
@@ -4032,7 +5086,7 @@
      "cg_id": "doppler-finance",
      "entry_date": "2026-10-12",
      "entry_price": 0.02114608,
-     "last_price": 0.01853017,
+     "last_price": 0.01271095,
      "peak_price": 0.02114608,
      "miss": 0
     },
@@ -4041,7 +5095,7 @@
      "cg_id": "dolphin-2",
      "entry_date": "2026-10-12",
      "entry_price": 0.657498,
-     "last_price": 0.428786,
+     "last_price": 0.28864,
      "peak_price": 0.689905,
      "miss": 0
     },
@@ -4050,7 +5104,7 @@
      "cg_id": "bitlayer-bitvm",
      "entry_date": "2026-10-12",
      "entry_price": 0.055784,
-     "last_price": 0.056757,
+     "last_price": 0.04539259,
      "peak_price": 0.056757,
      "miss": 0
     },
@@ -4059,8 +5113,8 @@
      "cg_id": "megaeth",
      "entry_date": "2026-10-12",
      "entry_price": 0.04604809,
-     "last_price": 0.0477594,
-     "peak_price": 0.0477594,
+     "last_price": 0.03808884,
+     "peak_price": 0.057944,
      "miss": 0
     },
     {
@@ -4068,7 +5122,7 @@
      "cg_id": "walrus-2",
      "entry_date": "2026-10-15",
      "entry_price": 0.051859,
-     "last_price": 0.03296224,
+     "last_price": 0.01876997,
      "peak_price": 0.051859,
      "miss": 0
     },
@@ -4077,7 +5131,7 @@
      "cg_id": "deep",
      "entry_date": "2026-10-15",
      "entry_price": 0.02207049,
-     "last_price": 0.0160282,
+     "last_price": 0.0096593,
      "peak_price": 0.02207049,
      "miss": 0
     },
@@ -4086,7 +5140,7 @@
      "cg_id": "stakestone",
      "entry_date": "2026-10-15",
      "entry_price": 0.0343454,
-     "last_price": 0.03190091,
+     "last_price": 0.01708509,
      "peak_price": 0.0343454,
      "miss": 0
     },
@@ -4095,8 +5149,8 @@
      "cg_id": "nesa",
      "entry_date": "2026-10-15",
      "entry_price": 0.147874,
-     "last_price": 0.11424,
-     "peak_price": 0.147874,
+     "last_price": 0.126274,
+     "peak_price": 0.292491,
      "miss": 0
     },
     {
@@ -4104,7 +5158,7 @@
      "cg_id": "dappos",
      "entry_date": "2026-10-15",
      "entry_price": 0.172867,
-     "last_price": 0.256707,
+     "last_price": 0.053638,
      "peak_price": 0.256707,
      "miss": 0
     },
@@ -4113,7 +5167,7 @@
      "cg_id": "katana-network-token",
      "entry_date": "2026-10-19",
      "entry_price": 0.00411587,
-     "last_price": 0.0047446,
+     "last_price": 0.00244092,
      "peak_price": 0.0047446,
      "miss": 0
     },
@@ -4122,7 +5176,7 @@
      "cg_id": "whuffie",
      "entry_date": "2026-10-19",
      "entry_price": 2.56,
-     "last_price": 2.15,
+     "last_price": 0.83562,
      "peak_price": 2.79,
      "miss": 0
     },
@@ -4131,7 +5185,7 @@
      "cg_id": "neosoul",
      "entry_date": "2026-10-19",
      "entry_price": 0.232528,
-     "last_price": 0.189948,
+     "last_price": 0.139193,
      "peak_price": 0.232528,
      "miss": 0
     },
@@ -4140,7 +5194,7 @@
      "cg_id": "bedrock-token",
      "entry_date": "2026-10-19",
      "entry_price": 0.493846,
-     "last_price": 0.483229,
+     "last_price": 0.256698,
      "peak_price": 0.493846,
      "miss": 0
     },
@@ -4149,8 +5203,8 @@
      "cg_id": "impossible-cloud-network-token",
      "entry_date": "2026-10-19",
      "entry_price": 0.183452,
-     "last_price": 0.17127,
-     "peak_price": 0.189481,
+     "last_price": 0.26717,
+     "peak_price": 0.388821,
      "miss": 0
     },
     {
@@ -4158,8 +5212,8 @@
      "cg_id": "moonbirds",
      "entry_date": "2026-10-22",
      "entry_price": 0.05246,
-     "last_price": 0.067069,
-     "peak_price": 0.067069,
+     "last_price": 0.05742,
+     "peak_price": 0.090817,
      "miss": 0
     },
     {
@@ -4167,8 +5221,8 @@
      "cg_id": "momentum-3",
      "entry_date": "2026-10-22",
      "entry_price": 0.141609,
-     "last_price": 0.137822,
-     "peak_price": 0.141609,
+     "last_price": 0.103369,
+     "peak_price": 0.266115,
      "miss": 0
     },
     {
@@ -4176,7 +5230,7 @@
      "cg_id": "newton-protocol",
      "entry_date": "2026-10-22",
      "entry_price": 0.04208644,
-     "last_price": 0.04361853,
+     "last_price": 0.02767517,
      "peak_price": 0.04361853,
      "miss": 0
     },
@@ -4185,7 +5239,7 @@
      "cg_id": "magma-finance",
      "entry_date": "2026-10-22",
      "entry_price": 0.517975,
-     "last_price": 0.320813,
+     "last_price": 0.218214,
      "peak_price": 0.517975,
      "miss": 0
     },
@@ -4194,7 +5248,7 @@
      "cg_id": "irys",
      "entry_date": "2026-10-22",
      "entry_price": 0.02026091,
-     "last_price": 0.02831281,
+     "last_price": 0.01144718,
      "peak_price": 0.02831281,
      "miss": 0
     },
@@ -4203,8 +5257,8 @@
      "cg_id": "brevis",
      "entry_date": "2026-10-26",
      "entry_price": 0.080131,
-     "last_price": 0.080131,
-     "peak_price": 0.080131,
+     "last_price": 0.050414,
+     "peak_price": 0.081434,
      "miss": 0
     },
     {
@@ -4212,7 +5266,7 @@
      "cg_id": "rayls",
      "entry_date": "2026-10-26",
      "entry_price": 0.00266865,
-     "last_price": 0.00266865,
+     "last_price": 0.00086255,
      "peak_price": 0.00266865,
      "miss": 0
     },
@@ -4221,7 +5275,7 @@
      "cg_id": "babylon",
      "entry_date": "2026-10-26",
      "entry_price": 0.01440107,
-     "last_price": 0.01440107,
+     "last_price": 0.00469899,
      "peak_price": 0.01440107,
      "miss": 0
     },
@@ -4230,8 +5284,8 @@
      "cg_id": "superform",
      "entry_date": "2026-10-26",
      "entry_price": 0.06033,
-     "last_price": 0.06033,
-     "peak_price": 0.06033,
+     "last_price": 0.03662445,
+     "peak_price": 0.061757,
      "miss": 0
     },
     {
@@ -4239,8 +5293,323 @@
      "cg_id": "axis-robotics",
      "entry_date": "2026-10-26",
      "entry_price": 0.264007,
-     "last_price": 0.264007,
+     "last_price": 0.063396,
      "peak_price": 0.264007,
+     "miss": 0
+    },
+    {
+     "sym": "HAEDAL",
+     "cg_id": "haedal",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.02634362,
+     "last_price": 0.01477993,
+     "peak_price": 0.02634362,
+     "miss": 0
+    },
+    {
+     "sym": "INIT",
+     "cg_id": "initia",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.141294,
+     "last_price": 0.142382,
+     "peak_price": 0.142382,
+     "miss": 0
+    },
+    {
+     "sym": "TRUST",
+     "cg_id": "intuition",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.052147,
+     "last_price": 0.074865,
+     "peak_price": 0.074865,
+     "miss": 0
+    },
+    {
+     "sym": "AKE",
+     "cg_id": "akedo",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.0056181,
+     "last_price": 0.00053412,
+     "peak_price": 0.01074601,
+     "miss": 0
+    },
+    {
+     "sym": "SHELL",
+     "cg_id": "myshell",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.02400923,
+     "last_price": 0.03988368,
+     "peak_price": 0.03988368,
+     "miss": 0
+    },
+    {
+     "sym": "ENSO",
+     "cg_id": "enso",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.444286,
+     "last_price": 0.310903,
+     "peak_price": 0.444286,
+     "miss": 0
+    },
+    {
+     "sym": "KERNEL",
+     "cg_id": "kernel-2",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.04291007,
+     "last_price": 0.03611451,
+     "peak_price": 0.04384945,
+     "miss": 0
+    },
+    {
+     "sym": "YB",
+     "cg_id": "yield-basis",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.056043,
+     "last_price": 0.0606,
+     "peak_price": 0.07195,
+     "miss": 0
+    },
+    {
+     "sym": "TRADOOR",
+     "cg_id": "tradoor",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.644239,
+     "last_price": 0.594511,
+     "peak_price": 0.644622,
+     "miss": 0
+    },
+    {
+     "sym": "ZKC",
+     "cg_id": "boundless",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.0231017,
+     "last_price": 0.01739912,
+     "peak_price": 0.0231017,
+     "miss": 0
+    },
+    {
+     "sym": "LAYER",
+     "cg_id": "solayer",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.04709753,
+     "last_price": 0.03372727,
+     "peak_price": 0.04709753,
+     "miss": 0
+    },
+    {
+     "sym": "ELSA",
+     "cg_id": "elsa",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.095974,
+     "last_price": 0.107197,
+     "peak_price": 0.112515,
+     "miss": 0
+    },
+    {
+     "sym": "PARTI",
+     "cg_id": "particle-network",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.03569454,
+     "last_price": 0.02750776,
+     "peak_price": 0.04365611,
+     "miss": 0
+    },
+    {
+     "sym": "BARD",
+     "cg_id": "lombard-protocol",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.079151,
+     "last_price": 0.055389,
+     "peak_price": 0.079151,
+     "miss": 0
+    },
+    {
+     "sym": "OPG",
+     "cg_id": "opengradient",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.161868,
+     "last_price": 0.137788,
+     "peak_price": 0.161868,
+     "miss": 0
+    },
+    {
+     "sym": "ZORA",
+     "cg_id": "zora",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.00431686,
+     "last_price": 0.0035025,
+     "peak_price": 0.00431686,
+     "miss": 0
+    },
+    {
+     "sym": "VANA",
+     "cg_id": "vana",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.671737,
+     "last_price": 0.590677,
+     "peak_price": 0.671737,
+     "miss": 0
+    },
+    {
+     "sym": "RIVER",
+     "cg_id": "river",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.70231,
+     "last_price": 0.64601,
+     "peak_price": 0.804532,
+     "miss": 0
+    },
+    {
+     "sym": "RE",
+     "cg_id": "re",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.221951,
+     "last_price": 0.17064,
+     "peak_price": 0.221951,
+     "miss": 0
+    },
+    {
+     "sym": "ROBO",
+     "cg_id": "robo-token-2",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.00308919,
+     "last_price": 0.00234268,
+     "peak_price": 0.00308919,
+     "miss": 0
+    },
+    {
+     "sym": "OPN",
+     "cg_id": "opinion",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.03030178,
+     "last_price": 0.02544486,
+     "peak_price": 0.03030178,
+     "miss": 0
+    },
+    {
+     "sym": "CT",
+     "cg_id": "concrete",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.148782,
+     "last_price": 0.140241,
+     "peak_price": 0.148782,
+     "miss": 0
+    },
+    {
+     "sym": "US",
+     "cg_id": "talus",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.00315631,
+     "last_price": 0.0023549,
+     "peak_price": 0.00315631,
+     "miss": 0
+    },
+    {
+     "sym": "HUMA",
+     "cg_id": "huma-finance",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.00575713,
+     "last_price": 0.00510684,
+     "peak_price": 0.00575713,
+     "miss": 0
+    },
+    {
+     "sym": "SAHARA",
+     "cg_id": "sahara-ai",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.00452618,
+     "last_price": 0.00364486,
+     "peak_price": 0.00452618,
+     "miss": 0
+    },
+    {
+     "sym": "SAPIEN",
+     "cg_id": "sapien-2",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.02948894,
+     "last_price": 0.03322173,
+     "peak_price": 0.03322173,
+     "miss": 0
+    },
+    {
+     "sym": "AZTEC",
+     "cg_id": "aztec",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.00894787,
+     "last_price": 0.0087295,
+     "peak_price": 0.00894787,
+     "miss": 0
+    },
+    {
+     "sym": "ESP",
+     "cg_id": "espresso",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.109398,
+     "last_price": 0.091356,
+     "peak_price": 0.109398,
+     "miss": 0
+    },
+    {
+     "sym": "PROVE",
+     "cg_id": "succinct",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.099515,
+     "last_price": 0.095068,
+     "peak_price": 0.099515,
+     "miss": 0
+    },
+    {
+     "sym": "EDGE",
+     "cg_id": "definitive",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.064143,
+     "last_price": 0.062186,
+     "peak_price": 0.064143,
+     "miss": 0
+    },
+    {
+     "sym": "STRN",
+     "cg_id": "saturn",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.092312,
+     "last_price": 0.092312,
+     "peak_price": 0.092312,
+     "miss": 0
+    },
+    {
+     "sym": "RITUAL",
+     "cg_id": "ritual",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.04794835,
+     "last_price": 0.04794835,
+     "peak_price": 0.04794835,
+     "miss": 0
+    },
+    {
+     "sym": "CHIP",
+     "cg_id": "chip-2",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.01832726,
+     "last_price": 0.01832726,
+     "peak_price": 0.01832726,
+     "miss": 0
+    },
+    {
+     "sym": "XPL",
+     "cg_id": "plasma",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.02372982,
+     "last_price": 0.02372982,
+     "peak_price": 0.02372982,
+     "miss": 0
+    },
+    {
+     "sym": "POWER",
+     "cg_id": "power-protocol",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.126868,
+     "last_price": 0.126868,
+     "peak_price": 0.126868,
      "miss": 0
     }
    ],
@@ -5024,287 +6393,407 @@
      "peak_ret_pct": 0.0,
      "close_date": "2026-10-26",
      "close_reason": "60д"
-    }
-   ]
-  },
-  "A5": {
-   "open": [
-    {
-     "sym": "PROVE",
-     "cg_id": "succinct",
-     "entry_date": "2026-09-21",
-     "entry_price": 0.2572,
-     "last_price": 0.183191,
-     "peak_price": 0.2572,
-     "miss": 0
     },
     {
-     "sym": "KII",
-     "cg_id": "kiichain",
+     "sym": "TAIKO",
+     "cg_id": "taiko",
      "entry_date": "2026-09-21",
-     "entry_price": 0.081054,
-     "last_price": 0.084649,
-     "peak_price": 0.088374,
-     "miss": 0
+     "entry_price": 0.091397,
+     "last_price": 0.062655,
+     "peak_price": 0.092964,
+     "miss": 0,
+     "ret_pct": -31.4,
+     "peak_ret_pct": 1.7,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "OPG",
-     "cg_id": "opengradient",
+     "sym": "HEMI",
+     "cg_id": "hemi",
      "entry_date": "2026-09-21",
-     "entry_price": 0.130848,
-     "last_price": 0.116088,
-     "peak_price": 0.138096,
-     "miss": 0
+     "entry_price": 0.00638477,
+     "last_price": 0.00335436,
+     "peak_price": 0.00638477,
+     "miss": 0,
+     "ret_pct": -47.5,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "DOOD",
-     "cg_id": "doodles",
+     "sym": "B2",
+     "cg_id": "bsquared-network",
      "entry_date": "2026-09-21",
-     "entry_price": 0.00184484,
-     "last_price": 0.00240237,
-     "peak_price": 0.00240237,
-     "miss": 0
+     "entry_price": 0.499591,
+     "last_price": 0.388545,
+     "peak_price": 0.535621,
+     "miss": 0,
+     "ret_pct": -22.2,
+     "peak_ret_pct": 7.2,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "DRIFT",
-     "cg_id": "drift-protocol",
+     "sym": "LAYER",
+     "cg_id": "solayer",
      "entry_date": "2026-09-21",
-     "entry_price": 0.01787083,
-     "last_price": 0.01343516,
-     "peak_price": 0.02010913,
-     "miss": 0
+     "entry_price": 0.076085,
+     "last_price": 0.04330565,
+     "peak_price": 0.080329,
+     "miss": 0,
+     "ret_pct": -43.1,
+     "peak_ret_pct": 5.6,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "CVC",
-     "cg_id": "civic",
+     "sym": "GUN",
+     "cg_id": "gunz",
+     "entry_date": "2026-09-21",
+     "entry_price": 0.0030624,
+     "last_price": 0.00139289,
+     "peak_price": 0.0032466,
+     "miss": 0,
+     "ret_pct": -54.5,
+     "peak_ret_pct": 6.0,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "CP",
+     "cg_id": "cluster-protocol",
      "entry_date": "2026-09-24",
-     "entry_price": 0.0314147,
-     "last_price": 0.02379947,
-     "peak_price": 0.0314147,
-     "miss": 0
+     "entry_price": 0.01268577,
+     "last_price": 0.00646169,
+     "peak_price": 0.01268577,
+     "miss": 0,
+     "ret_pct": -49.1,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "STEEM",
-     "cg_id": "steem",
+     "sym": "FIGHT",
+     "cg_id": "fight-2",
      "entry_date": "2026-09-24",
-     "entry_price": 0.062418,
-     "last_price": 0.04988535,
-     "peak_price": 0.063365,
-     "miss": 0
+     "entry_price": 0.00391889,
+     "last_price": 0.00325376,
+     "peak_price": 0.00440118,
+     "miss": 0,
+     "ret_pct": -17.0,
+     "peak_ret_pct": 12.3,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
     },
     {
-     "sym": "TREE",
-     "cg_id": "treehouse",
+     "sym": "PARTI",
+     "cg_id": "particle-network",
      "entry_date": "2026-09-24",
-     "entry_price": 0.04707985,
-     "last_price": 0.03790931,
-     "peak_price": 0.04707985,
-     "miss": 0
+     "entry_price": 0.02515,
+     "last_price": 0.03941901,
+     "peak_price": 0.04898587,
+     "miss": 0,
+     "ret_pct": 56.7,
+     "peak_ret_pct": 94.8,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "FHE",
+     "cg_id": "mind-network",
+     "entry_date": "2026-09-24",
+     "entry_price": 0.02294264,
+     "last_price": 0.01622792,
+     "peak_price": 0.02294264,
+     "miss": 0,
+     "ret_pct": -29.3,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "DATA",
+     "cg_id": "story-2",
+     "entry_date": "2026-09-24",
+     "entry_price": 0.214635,
+     "last_price": 0.083693,
+     "peak_price": 0.218582,
+     "miss": 0,
+     "ret_pct": -61.0,
+     "peak_ret_pct": 1.8,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "OPN",
+     "cg_id": "opinion",
+     "entry_date": "2026-09-28",
+     "entry_price": 0.05083,
+     "last_price": 0.03191821,
+     "peak_price": 0.064362,
+     "miss": 0,
+     "ret_pct": -37.2,
+     "peak_ret_pct": 26.6,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "EDGE",
+     "cg_id": "definitive",
+     "entry_date": "2026-09-28",
+     "entry_price": 0.114952,
+     "last_price": 0.070894,
+     "peak_price": 0.11551,
+     "miss": 0,
+     "ret_pct": -38.3,
+     "peak_ret_pct": 0.5,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
      "sym": "LA",
      "cg_id": "lagrange",
-     "entry_date": "2026-09-24",
-     "entry_price": 0.071996,
-     "last_price": 0.058393,
-     "peak_price": 0.071996,
-     "miss": 0
-    },
-    {
-     "sym": "G",
-     "cg_id": "g-token",
-     "entry_date": "2026-09-24",
-     "entry_price": 0.00557822,
-     "last_price": 0.00360673,
-     "peak_price": 0.00557822,
-     "miss": 0
-    },
-    {
-     "sym": "NOM",
-     "cg_id": "nomina",
      "entry_date": "2026-09-28",
-     "entry_price": 0.00202507,
-     "last_price": 0.0016994,
-     "peak_price": 0.00275549,
-     "miss": 0
+     "entry_price": 0.067456,
+     "last_price": 0.03864937,
+     "peak_price": 0.070028,
+     "miss": 0,
+     "ret_pct": -42.7,
+     "peak_ret_pct": 3.8,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
-     "sym": "RARE",
-     "cg_id": "superrare",
+     "sym": "SAGA",
+     "cg_id": "saga-2",
      "entry_date": "2026-09-28",
-     "entry_price": 0.0182641,
-     "last_price": 0.01223888,
-     "peak_price": 0.0182641,
-     "miss": 0
+     "entry_price": 0.026912,
+     "last_price": 0.01336637,
+     "peak_price": 0.026912,
+     "miss": 0,
+     "ret_pct": -50.3,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
-     "sym": "AUDIO",
-     "cg_id": "audius",
+     "sym": "IN",
+     "cg_id": "infinit",
      "entry_date": "2026-09-28",
-     "entry_price": 0.01655057,
-     "last_price": 0.01415943,
-     "peak_price": 0.01870503,
-     "miss": 0
+     "entry_price": 0.03792845,
+     "last_price": 0.02070823,
+     "peak_price": 0.03792845,
+     "miss": 0,
+     "ret_pct": -45.4,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
-     "sym": "DEBIT",
-     "cg_id": "teller",
-     "entry_date": "2026-09-28",
-     "entry_price": 1.87,
-     "last_price": 1.099,
-     "peak_price": 2.13,
-     "miss": 0
-    },
-    {
-     "sym": "TRUST",
-     "cg_id": "intuition",
-     "entry_date": "2026-09-28",
-     "entry_price": 0.062721,
-     "last_price": 0.050817,
-     "peak_price": 0.062721,
-     "miss": 0
-    },
-    {
-     "sym": "BLUR",
-     "cg_id": "blur",
+     "sym": "RECALL",
+     "cg_id": "recall",
      "entry_date": "2026-10-01",
-     "entry_price": 0.02047494,
-     "last_price": 0.00740893,
-     "peak_price": 0.02087532,
-     "miss": 0
+     "entry_price": 0.04846725,
+     "last_price": 0.02205285,
+     "peak_price": 0.04846725,
+     "miss": 0,
+     "ret_pct": -54.5,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
      "sym": "HUMA",
      "cg_id": "huma-finance",
      "entry_date": "2026-10-01",
      "entry_price": 0.03323639,
-     "last_price": 0.02201255,
+     "last_price": 0.00627966,
      "peak_price": 0.03397412,
-     "miss": 0
+     "miss": 0,
+     "ret_pct": -81.1,
+     "peak_ret_pct": 2.2,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
-     "sym": "MEGA",
-     "cg_id": "megaeth",
+     "sym": "BLEND",
+     "cg_id": "fluent-network",
      "entry_date": "2026-10-01",
-     "entry_price": 0.04722102,
-     "last_price": 0.0477594,
-     "peak_price": 0.04937442,
-     "miss": 0
+     "entry_price": 0.066806,
+     "last_price": 0.04535286,
+     "peak_price": 0.067877,
+     "miss": 0,
+     "ret_pct": -32.1,
+     "peak_ret_pct": 1.6,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
-     "sym": "TRB",
-     "cg_id": "tellor",
+     "sym": "LYN",
+     "cg_id": "everlyn",
      "entry_date": "2026-10-01",
-     "entry_price": 21.11,
-     "last_price": 17.19,
-     "peak_price": 21.11,
-     "miss": 0
+     "entry_price": 0.02446619,
+     "last_price": 0.02003668,
+     "peak_price": 0.0278501,
+     "miss": 0,
+     "ret_pct": -18.1,
+     "peak_ret_pct": 13.8,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
-     "sym": "0G",
-     "cg_id": "zero-gravity",
+     "sym": "FLOCK",
+     "cg_id": "flock-2",
      "entry_date": "2026-10-01",
-     "entry_price": 0.295167,
-     "last_price": 0.204083,
-     "peak_price": 0.306465,
-     "miss": 0
+     "entry_price": 0.064123,
+     "last_price": 0.0272995,
+     "peak_price": 0.064527,
+     "miss": 0,
+     "ret_pct": -57.4,
+     "peak_ret_pct": 0.6,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     },
     {
      "sym": "SCR",
      "cg_id": "scroll",
      "entry_date": "2026-10-05",
      "entry_price": 0.02860248,
-     "last_price": 0.01948647,
+     "last_price": 0.01609512,
      "peak_price": 0.02860248,
-     "miss": 0
+     "miss": 0,
+     "ret_pct": -43.7,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
     },
     {
-     "sym": "PARTI",
-     "cg_id": "particle-network",
+     "sym": "US",
+     "cg_id": "talus",
      "entry_date": "2026-10-05",
-     "entry_price": 0.03042035,
-     "last_price": 0.03341606,
-     "peak_price": 0.03469439,
-     "miss": 0
+     "entry_price": 0.01167766,
+     "last_price": 0.00317268,
+     "peak_price": 0.01434645,
+     "miss": 0,
+     "ret_pct": -72.8,
+     "peak_ret_pct": 22.9,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
     },
     {
-     "sym": "SAGA",
-     "cg_id": "saga-2",
+     "sym": "ZKP",
+     "cg_id": "zkpass",
      "entry_date": "2026-10-05",
-     "entry_price": 0.02416893,
-     "last_price": 0.0178495,
-     "peak_price": 0.02416893,
-     "miss": 0
+     "entry_price": 0.05133,
+     "last_price": 0.02398345,
+     "peak_price": 0.05133,
+     "miss": 0,
+     "ret_pct": -53.3,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
     },
     {
-     "sym": "CARV",
-     "cg_id": "carv",
+     "sym": "INX",
+     "cg_id": "infinex-2",
      "entry_date": "2026-10-05",
-     "entry_price": 0.052175,
-     "last_price": 0.03541418,
-     "peak_price": 0.052175,
-     "miss": 0
+     "entry_price": 0.00586107,
+     "last_price": 0.0043988,
+     "peak_price": 0.00586107,
+     "miss": 0,
+     "ret_pct": -24.9,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
     },
     {
-     "sym": "ORCA",
-     "cg_id": "orca",
+     "sym": "OGN",
+     "cg_id": "origin-protocol",
      "entry_date": "2026-10-05",
-     "entry_price": 1.97,
-     "last_price": 1.69,
-     "peak_price": 2.58,
-     "miss": 0
+     "entry_price": 0.02446816,
+     "last_price": 0.01737279,
+     "peak_price": 0.04024043,
+     "miss": 0,
+     "ret_pct": -29.0,
+     "peak_ret_pct": 64.5,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
     },
     {
-     "sym": "W",
-     "cg_id": "wormhole",
+     "sym": "WET",
+     "cg_id": "humidifi",
      "entry_date": "2026-10-08",
-     "entry_price": 0.01629727,
-     "last_price": 0.01192649,
-     "peak_price": 0.02424357,
-     "miss": 0
+     "entry_price": 0.061185,
+     "last_price": 0.030491,
+     "peak_price": 0.061185,
+     "miss": 0,
+     "ret_pct": -50.2,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
     },
     {
-     "sym": "CTSI",
-     "cg_id": "cartesi",
+     "sym": "TREE",
+     "cg_id": "treehouse",
      "entry_date": "2026-10-08",
-     "entry_price": 0.04168011,
-     "last_price": 0.02804826,
-     "peak_price": 0.04168011,
-     "miss": 0
+     "entry_price": 0.04584521,
+     "last_price": 0.02024336,
+     "peak_price": 0.04584521,
+     "miss": 0,
+     "ret_pct": -55.8,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
     },
     {
-     "sym": "AVA",
-     "cg_id": "concierge-io",
+     "sym": "BASED",
+     "cg_id": "based-one",
      "entry_date": "2026-10-08",
-     "entry_price": 0.230962,
-     "last_price": 0.366533,
-     "peak_price": 0.410155,
-     "miss": 0
+     "entry_price": 0.068273,
+     "last_price": 0.03397059,
+     "peak_price": 0.068273,
+     "miss": 0,
+     "ret_pct": -50.2,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
     },
     {
-     "sym": "NMR",
-     "cg_id": "numeraire",
+     "sym": "AIA",
+     "cg_id": "aia",
      "entry_date": "2026-10-08",
-     "entry_price": 13.84,
-     "last_price": 9.73,
-     "peak_price": 13.84,
-     "miss": 0
+     "entry_price": 0.081442,
+     "last_price": 0.02886669,
+     "peak_price": 0.081442,
+     "miss": 0,
+     "ret_pct": -64.6,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
     },
     {
-     "sym": "API3",
-     "cg_id": "api3",
+     "sym": "BSB",
+     "cg_id": "block-street",
      "entry_date": "2026-10-08",
-     "entry_price": 0.300526,
-     "last_price": 0.248045,
-     "peak_price": 0.308892,
-     "miss": 0
-    },
+     "entry_price": 0.101207,
+     "last_price": 0.056734,
+     "peak_price": 0.101207,
+     "miss": 0,
+     "ret_pct": -43.9,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
+    }
+   ]
+  },
+  "A5": {
+   "open": [
     {
      "sym": "DYM",
      "cg_id": "dymension",
      "entry_date": "2026-10-12",
      "entry_price": 0.0199748,
-     "last_price": 0.01782836,
+     "last_price": 0.00861147,
      "peak_price": 0.0199748,
      "miss": 0
     },
@@ -5313,7 +6802,7 @@
      "cg_id": "cyberconnect",
      "entry_date": "2026-10-12",
      "entry_price": 0.378655,
-     "last_price": 0.294435,
+     "last_price": 0.171131,
      "peak_price": 0.378655,
      "miss": 0
     },
@@ -5322,7 +6811,7 @@
      "cg_id": "lumia",
      "entry_date": "2026-10-12",
      "entry_price": 0.109538,
-     "last_price": 0.081145,
+     "last_price": 0.03577325,
      "peak_price": 0.109538,
      "miss": 0
     },
@@ -5331,7 +6820,7 @@
      "cg_id": "nervos-network",
      "entry_date": "2026-10-12",
      "entry_price": 0.00166981,
-     "last_price": 0.00139586,
+     "last_price": 0.00150289,
      "peak_price": 0.00166981,
      "miss": 0
     },
@@ -5340,7 +6829,7 @@
      "cg_id": "io",
      "entry_date": "2026-10-12",
      "entry_price": 0.170805,
-     "last_price": 0.14445,
+     "last_price": 0.069692,
      "peak_price": 0.170805,
      "miss": 0
     },
@@ -5349,7 +6838,7 @@
      "cg_id": "zerebro",
      "entry_date": "2026-10-15",
      "entry_price": 0.04687448,
-     "last_price": 0.02919142,
+     "last_price": 0.02235417,
      "peak_price": 0.04687448,
      "miss": 0
     },
@@ -5358,7 +6847,7 @@
      "cg_id": "opinion",
      "entry_date": "2026-10-15",
      "entry_price": 0.064744,
-     "last_price": 0.04856323,
+     "last_price": 0.02544486,
      "peak_price": 0.064744,
      "miss": 0
     },
@@ -5367,7 +6856,7 @@
      "cg_id": "zest-protocol",
      "entry_date": "2026-10-15",
      "entry_price": 0.178041,
-     "last_price": 0.181626,
+     "last_price": 0.116775,
      "peak_price": 0.183911,
      "miss": 0
     },
@@ -5376,7 +6865,7 @@
      "cg_id": "berachain-bera",
      "entry_date": "2026-10-15",
      "entry_price": 0.223767,
-     "last_price": 0.149422,
+     "last_price": 0.061567,
      "peak_price": 0.223767,
      "miss": 0
     },
@@ -5385,7 +6874,7 @@
      "cg_id": "dusk-network",
      "entry_date": "2026-10-15",
      "entry_price": 0.107311,
-     "last_price": 0.109421,
+     "last_price": 0.05145,
      "peak_price": 0.112317,
      "miss": 0
     },
@@ -5394,7 +6883,7 @@
      "cg_id": "puffer-finance",
      "entry_date": "2026-10-19",
      "entry_price": 0.0378111,
-     "last_price": 0.02810455,
+     "last_price": 0.01411744,
      "peak_price": 0.0378111,
      "miss": 0
     },
@@ -5403,8 +6892,8 @@
      "cg_id": "collect-on-fanable",
      "entry_date": "2026-10-19",
      "entry_price": 0.02270325,
-     "last_price": 0.02180913,
-     "peak_price": 0.02393153,
+     "last_price": 0.02910134,
+     "peak_price": 0.03265328,
      "miss": 0
     },
     {
@@ -5412,7 +6901,7 @@
      "cg_id": "origin-protocol",
      "entry_date": "2026-10-19",
      "entry_price": 0.02991422,
-     "last_price": 0.02612547,
+     "last_price": 0.01626928,
      "peak_price": 0.02991422,
      "miss": 0
     },
@@ -5421,7 +6910,7 @@
      "cg_id": "pha",
      "entry_date": "2026-10-19",
      "entry_price": 0.050766,
-     "last_price": 0.05046,
+     "last_price": 0.02461072,
      "peak_price": 0.058415,
      "miss": 0
     },
@@ -5430,7 +6919,7 @@
      "cg_id": "moonriver",
      "entry_date": "2026-10-19",
      "entry_price": 1.32,
-     "last_price": 1.1,
+     "last_price": 0.371437,
      "peak_price": 1.32,
      "miss": 0
     },
@@ -5439,7 +6928,7 @@
      "cg_id": "irys",
      "entry_date": "2026-10-22",
      "entry_price": 0.02026091,
-     "last_price": 0.02831281,
+     "last_price": 0.01144718,
      "peak_price": 0.02831281,
      "miss": 0
     },
@@ -5448,7 +6937,7 @@
      "cg_id": "grvt",
      "entry_date": "2026-10-22",
      "entry_price": 0.245254,
-     "last_price": 0.203683,
+     "last_price": 0.127806,
      "peak_price": 0.245254,
      "miss": 0
     },
@@ -5457,7 +6946,7 @@
      "cg_id": "citrea",
      "entry_date": "2026-10-22",
      "entry_price": 0.01706504,
-     "last_price": 0.01753391,
+     "last_price": 0.01533779,
      "peak_price": 0.01753391,
      "miss": 0
     },
@@ -5466,8 +6955,8 @@
      "cg_id": "elsa",
      "entry_date": "2026-10-22",
      "entry_price": 0.068676,
-     "last_price": 0.071522,
-     "peak_price": 0.071522,
+     "last_price": 0.107197,
+     "peak_price": 0.112515,
      "miss": 0
     },
     {
@@ -5475,8 +6964,8 @@
      "cg_id": "metaplex",
      "entry_date": "2026-10-22",
      "entry_price": 0.060822,
-     "last_price": 0.046902,
-     "peak_price": 0.060822,
+     "last_price": 0.04443312,
+     "peak_price": 0.076659,
      "miss": 0
     },
     {
@@ -5484,7 +6973,7 @@
      "cg_id": "bubblemaps",
      "entry_date": "2026-10-26",
      "entry_price": 0.02998839,
-     "last_price": 0.02998839,
+     "last_price": 0.01282088,
      "peak_price": 0.02998839,
      "miss": 0
     },
@@ -5493,8 +6982,8 @@
      "cg_id": "dodo",
      "entry_date": "2026-10-26",
      "entry_price": 0.02365107,
-     "last_price": 0.02365107,
-     "peak_price": 0.02365107,
+     "last_price": 0.03499738,
+     "peak_price": 0.04044626,
      "miss": 0
     },
     {
@@ -5502,7 +6991,7 @@
      "cg_id": "bitlight",
      "entry_date": "2026-10-26",
      "entry_price": 0.273485,
-     "last_price": 0.273485,
+     "last_price": 0.227078,
      "peak_price": 0.273485,
      "miss": 0
     },
@@ -5511,7 +7000,7 @@
      "cg_id": "iexec-rlc",
      "entry_date": "2026-10-26",
      "entry_price": 0.554744,
-     "last_price": 0.554744,
+     "last_price": 0.282746,
      "peak_price": 0.554744,
      "miss": 0
     },
@@ -5520,8 +7009,287 @@
      "cg_id": "bulla-3",
      "entry_date": "2026-10-26",
      "entry_price": 0.138465,
-     "last_price": 0.138465,
+     "last_price": 0.00568984,
      "peak_price": 0.138465,
+     "miss": 0
+    },
+    {
+     "sym": "HAEDAL",
+     "cg_id": "haedal",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.02634362,
+     "last_price": 0.01477993,
+     "peak_price": 0.02634362,
+     "miss": 0
+    },
+    {
+     "sym": "IDOL",
+     "cg_id": "meet48",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.01283502,
+     "last_price": 0.0234347,
+     "peak_price": 0.02997519,
+     "miss": 0
+    },
+    {
+     "sym": "BIRB",
+     "cg_id": "moonbirds",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.07869,
+     "last_price": 0.05742,
+     "peak_price": 0.090817,
+     "miss": 0
+    },
+    {
+     "sym": "INIT",
+     "cg_id": "initia",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.141294,
+     "last_price": 0.142382,
+     "peak_price": 0.142382,
+     "miss": 0
+    },
+    {
+     "sym": "ON",
+     "cg_id": "orochi-network",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.167159,
+     "last_price": 0.074913,
+     "peak_price": 0.179162,
+     "miss": 0
+    },
+    {
+     "sym": "MMT",
+     "cg_id": "momentum-3",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.19065,
+     "last_price": 0.103369,
+     "peak_price": 0.192801,
+     "miss": 0
+    },
+    {
+     "sym": "APR",
+     "cg_id": "apriori",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.03143122,
+     "last_price": 0.02049303,
+     "peak_price": 0.03143122,
+     "miss": 0
+    },
+    {
+     "sym": "NES",
+     "cg_id": "nesa",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.156829,
+     "last_price": 0.126274,
+     "peak_price": 0.287261,
+     "miss": 0
+    },
+    {
+     "sym": "VELVET",
+     "cg_id": "velvet",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.080559,
+     "last_price": 0.066552,
+     "peak_price": 0.095725,
+     "miss": 0
+    },
+    {
+     "sym": "ICNT",
+     "cg_id": "impossible-cloud-network-token",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.30494,
+     "last_price": 0.26717,
+     "peak_price": 0.30494,
+     "miss": 0
+    },
+    {
+     "sym": "OPG",
+     "cg_id": "opengradient",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.161868,
+     "last_price": 0.137788,
+     "peak_price": 0.161868,
+     "miss": 0
+    },
+    {
+     "sym": "O",
+     "cg_id": "o1-exchange",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.654513,
+     "last_price": 0.647101,
+     "peak_price": 0.878689,
+     "miss": 0
+    },
+    {
+     "sym": "TREE",
+     "cg_id": "tree-capital",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.195489,
+     "last_price": 0.16296,
+     "peak_price": 0.195489,
+     "miss": 0
+    },
+    {
+     "sym": "BLESS",
+     "cg_id": "bless-2",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.01607126,
+     "last_price": 0.01574017,
+     "peak_price": 0.01824811,
+     "miss": 0
+    },
+    {
+     "sym": "SPACE",
+     "cg_id": "spacecoin-2",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.00575413,
+     "last_price": 0.00448064,
+     "peak_price": 0.00621262,
+     "miss": 0
+    },
+    {
+     "sym": "LISTA",
+     "cg_id": "lista",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.098981,
+     "last_price": 0.074839,
+     "peak_price": 0.098981,
+     "miss": 0
+    },
+    {
+     "sym": "CAP",
+     "cg_id": "cap-4",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.091533,
+     "last_price": 0.099923,
+     "peak_price": 0.099923,
+     "miss": 0
+    },
+    {
+     "sym": "ONE",
+     "cg_id": "cross-2",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.131669,
+     "last_price": 0.105002,
+     "peak_price": 0.131669,
+     "miss": 0
+    },
+    {
+     "sym": "SI",
+     "cg_id": "super-inu-2",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.01510401,
+     "last_price": 0.01431391,
+     "peak_price": 0.01510401,
+     "miss": 0
+    },
+    {
+     "sym": "DGAI",
+     "cg_id": "dgrid-ai",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.874086,
+     "last_price": 0.755174,
+     "peak_price": 0.874086,
+     "miss": 0
+    },
+    {
+     "sym": "TA",
+     "cg_id": "trusta-ai",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.100198,
+     "last_price": 0.0831,
+     "peak_price": 0.100198,
+     "miss": 0
+    },
+    {
+     "sym": "AVA",
+     "cg_id": "ava-ai",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.00763182,
+     "last_price": 0.00781712,
+     "peak_price": 0.00781712,
+     "miss": 0
+    },
+    {
+     "sym": "FHE",
+     "cg_id": "mind-network",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.02169703,
+     "last_price": 0.01787148,
+     "peak_price": 0.02169703,
+     "miss": 0
+    },
+    {
+     "sym": "ESP",
+     "cg_id": "espresso",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.109398,
+     "last_price": 0.091356,
+     "peak_price": 0.109398,
+     "miss": 0
+    },
+    {
+     "sym": "ZETA",
+     "cg_id": "zetachain",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.05859,
+     "last_price": 0.0319043,
+     "peak_price": 0.05859,
+     "miss": 0
+    },
+    {
+     "sym": "SKYAI",
+     "cg_id": "skyai",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.03776693,
+     "last_price": 0.04734406,
+     "peak_price": 0.04734406,
+     "miss": 0
+    },
+    {
+     "sym": "PORTAL",
+     "cg_id": "portal-2",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.01852745,
+     "last_price": 0.01852745,
+     "peak_price": 0.01852745,
+     "miss": 0
+    },
+    {
+     "sym": "RITUAL",
+     "cg_id": "ritual",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.04794835,
+     "last_price": 0.04794835,
+     "peak_price": 0.04794835,
+     "miss": 0
+    },
+    {
+     "sym": "TRUST",
+     "cg_id": "intuition",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.076047,
+     "last_price": 0.076047,
+     "peak_price": 0.076047,
+     "miss": 0
+    },
+    {
+     "sym": "IOTX",
+     "cg_id": "iotex",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.00400579,
+     "last_price": 0.00400579,
+     "peak_price": 0.00400579,
+     "miss": 0
+    },
+    {
+     "sym": "CT",
+     "cg_id": "concrete",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.140597,
+     "last_price": 0.140597,
+     "peak_price": 0.140597,
      "miss": 0
     }
    ],
@@ -6305,89 +8073,407 @@
      "peak_ret_pct": 42.9,
      "close_date": "2026-10-26",
      "close_reason": "60д"
+    },
+    {
+     "sym": "PROVE",
+     "cg_id": "succinct",
+     "entry_date": "2026-09-21",
+     "entry_price": 0.2572,
+     "last_price": 0.13534,
+     "peak_price": 0.2572,
+     "miss": 0,
+     "ret_pct": -47.4,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "KII",
+     "cg_id": "kiichain",
+     "entry_date": "2026-09-21",
+     "entry_price": 0.081054,
+     "last_price": 0.084531,
+     "peak_price": 0.088374,
+     "miss": 0,
+     "ret_pct": 4.3,
+     "peak_ret_pct": 9.0,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "OPG",
+     "cg_id": "opengradient",
+     "entry_date": "2026-09-21",
+     "entry_price": 0.130848,
+     "last_price": 0.140617,
+     "peak_price": 0.140617,
+     "miss": 0,
+     "ret_pct": 7.5,
+     "peak_ret_pct": 7.5,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "DOOD",
+     "cg_id": "doodles",
+     "entry_date": "2026-09-21",
+     "entry_price": 0.00184484,
+     "last_price": 0.00149235,
+     "peak_price": 0.00240237,
+     "miss": 0,
+     "ret_pct": -19.1,
+     "peak_ret_pct": 30.2,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "DRIFT",
+     "cg_id": "drift-protocol",
+     "entry_date": "2026-09-21",
+     "entry_price": 0.01787083,
+     "last_price": 0.00928595,
+     "peak_price": 0.02010913,
+     "miss": 0,
+     "ret_pct": -48.0,
+     "peak_ret_pct": 12.5,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "CVC",
+     "cg_id": "civic",
+     "entry_date": "2026-09-24",
+     "entry_price": 0.0314147,
+     "last_price": 0.01873998,
+     "peak_price": 0.0314147,
+     "miss": 0,
+     "ret_pct": -40.3,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "STEEM",
+     "cg_id": "steem",
+     "entry_date": "2026-09-24",
+     "entry_price": 0.062418,
+     "last_price": 0.04466291,
+     "peak_price": 0.063365,
+     "miss": 0,
+     "ret_pct": -28.4,
+     "peak_ret_pct": 1.5,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "TREE",
+     "cg_id": "treehouse",
+     "entry_date": "2026-09-24",
+     "entry_price": 0.04707985,
+     "last_price": 0.02969371,
+     "peak_price": 0.04707985,
+     "miss": 0,
+     "ret_pct": -36.9,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "LA",
+     "cg_id": "lagrange",
+     "entry_date": "2026-09-24",
+     "entry_price": 0.071996,
+     "last_price": 0.04300254,
+     "peak_price": 0.071996,
+     "miss": 0,
+     "ret_pct": -40.3,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "G",
+     "cg_id": "g-token",
+     "entry_date": "2026-09-24",
+     "entry_price": 0.00557822,
+     "last_price": 0.00270324,
+     "peak_price": 0.00557822,
+     "miss": 0,
+     "ret_pct": -51.5,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "NOM",
+     "cg_id": "nomina",
+     "entry_date": "2026-09-28",
+     "entry_price": 0.00202507,
+     "last_price": 0.00117807,
+     "peak_price": 0.00275549,
+     "miss": 0,
+     "ret_pct": -41.8,
+     "peak_ret_pct": 36.1,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "RARE",
+     "cg_id": "superrare",
+     "entry_date": "2026-09-28",
+     "entry_price": 0.0182641,
+     "last_price": 0.01013457,
+     "peak_price": 0.0182641,
+     "miss": 0,
+     "ret_pct": -44.5,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "AUDIO",
+     "cg_id": "audius",
+     "entry_date": "2026-09-28",
+     "entry_price": 0.01655057,
+     "last_price": 0.01005171,
+     "peak_price": 0.01870503,
+     "miss": 0,
+     "ret_pct": -39.3,
+     "peak_ret_pct": 13.0,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "DEBIT",
+     "cg_id": "teller",
+     "entry_date": "2026-09-28",
+     "entry_price": 1.87,
+     "last_price": 0.470725,
+     "peak_price": 2.13,
+     "miss": 0,
+     "ret_pct": -74.8,
+     "peak_ret_pct": 13.9,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "TRUST",
+     "cg_id": "intuition",
+     "entry_date": "2026-09-28",
+     "entry_price": 0.062721,
+     "last_price": 0.051691,
+     "peak_price": 0.062721,
+     "miss": 0,
+     "ret_pct": -17.6,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "BLUR",
+     "cg_id": "blur",
+     "entry_date": "2026-10-01",
+     "entry_price": 0.02047494,
+     "last_price": 0.00392856,
+     "peak_price": 0.02087532,
+     "miss": 0,
+     "ret_pct": -80.8,
+     "peak_ret_pct": 2.0,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "HUMA",
+     "cg_id": "huma-finance",
+     "entry_date": "2026-10-01",
+     "entry_price": 0.03323639,
+     "last_price": 0.00627966,
+     "peak_price": 0.03397412,
+     "miss": 0,
+     "ret_pct": -81.1,
+     "peak_ret_pct": 2.2,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "MEGA",
+     "cg_id": "megaeth",
+     "entry_date": "2026-10-01",
+     "entry_price": 0.04722102,
+     "last_price": 0.03751516,
+     "peak_price": 0.057944,
+     "miss": 0,
+     "ret_pct": -20.6,
+     "peak_ret_pct": 22.7,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "TRB",
+     "cg_id": "tellor",
+     "entry_date": "2026-10-01",
+     "entry_price": 21.11,
+     "last_price": 12.73,
+     "peak_price": 21.11,
+     "miss": 0,
+     "ret_pct": -39.7,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "0G",
+     "cg_id": "zero-gravity",
+     "entry_date": "2026-10-01",
+     "entry_price": 0.295167,
+     "last_price": 0.102198,
+     "peak_price": 0.306465,
+     "miss": 0,
+     "ret_pct": -65.4,
+     "peak_ret_pct": 3.8,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "SCR",
+     "cg_id": "scroll",
+     "entry_date": "2026-10-05",
+     "entry_price": 0.02860248,
+     "last_price": 0.01609512,
+     "peak_price": 0.02860248,
+     "miss": 0,
+     "ret_pct": -43.7,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "PARTI",
+     "cg_id": "particle-network",
+     "entry_date": "2026-10-05",
+     "entry_price": 0.03042035,
+     "last_price": 0.02878155,
+     "peak_price": 0.04898587,
+     "miss": 0,
+     "ret_pct": -5.4,
+     "peak_ret_pct": 61.0,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "SAGA",
+     "cg_id": "saga-2",
+     "entry_date": "2026-10-05",
+     "entry_price": 0.02416893,
+     "last_price": 0.01316411,
+     "peak_price": 0.02416893,
+     "miss": 0,
+     "ret_pct": -45.5,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "CARV",
+     "cg_id": "carv",
+     "entry_date": "2026-10-05",
+     "entry_price": 0.052175,
+     "last_price": 0.02280652,
+     "peak_price": 0.052175,
+     "miss": 0,
+     "ret_pct": -56.3,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "ORCA",
+     "cg_id": "orca",
+     "entry_date": "2026-10-05",
+     "entry_price": 1.97,
+     "last_price": 1.19,
+     "peak_price": 2.58,
+     "miss": 0,
+     "ret_pct": -39.6,
+     "peak_ret_pct": 31.0,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "W",
+     "cg_id": "wormhole",
+     "entry_date": "2026-10-08",
+     "entry_price": 0.01629727,
+     "last_price": 0.00741735,
+     "peak_price": 0.02424357,
+     "miss": 0,
+     "ret_pct": -54.5,
+     "peak_ret_pct": 48.8,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "CTSI",
+     "cg_id": "cartesi",
+     "entry_date": "2026-10-08",
+     "entry_price": 0.04168011,
+     "last_price": 0.01665476,
+     "peak_price": 0.04168011,
+     "miss": 0,
+     "ret_pct": -60.0,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "AVA",
+     "cg_id": "concierge-io",
+     "entry_date": "2026-10-08",
+     "entry_price": 0.230962,
+     "last_price": 0.195439,
+     "peak_price": 0.410155,
+     "miss": 0,
+     "ret_pct": -15.4,
+     "peak_ret_pct": 77.6,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "NMR",
+     "cg_id": "numeraire",
+     "entry_date": "2026-10-08",
+     "entry_price": 13.84,
+     "last_price": 6.28,
+     "peak_price": 13.84,
+     "miss": 0,
+     "ret_pct": -54.6,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "API3",
+     "cg_id": "api3",
+     "entry_date": "2026-10-08",
+     "entry_price": 0.300526,
+     "last_price": 0.145944,
+     "peak_price": 0.308892,
+     "miss": 0,
+     "ret_pct": -51.4,
+     "peak_ret_pct": 2.8,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
     }
    ]
   },
   "A6": {
    "open": [
     {
-     "sym": "ZORA",
-     "cg_id": "zora",
-     "entry_date": "2026-08-31",
-     "entry_price": 0.00937186,
-     "last_price": 0.00610429,
-     "peak_price": 0.00937186,
-     "miss": 0
-    },
-    {
-     "sym": "ROBO",
-     "cg_id": "robo-token-2",
-     "entry_date": "2026-09-03",
-     "entry_price": 0.01172245,
-     "last_price": 0.00552779,
-     "peak_price": 0.01172245,
-     "miss": 0
-    },
-    {
-     "sym": "HEMI",
-     "cg_id": "hemi",
-     "entry_date": "2026-09-07",
-     "entry_price": 0.00894011,
-     "last_price": 0.00464851,
-     "peak_price": 0.00894011,
-     "miss": 0
-    },
-    {
-     "sym": "BIRB",
-     "cg_id": "moonbirds",
-     "entry_date": "2026-09-10",
-     "entry_price": 0.067928,
-     "last_price": 0.067069,
-     "peak_price": 0.068225,
-     "miss": 0
-    },
-    {
-     "sym": "CP",
-     "cg_id": "cluster-protocol",
-     "entry_date": "2026-09-24",
-     "entry_price": 0.01268577,
-     "last_price": 0.00857363,
-     "peak_price": 0.01268577,
-     "miss": 0
-    },
-    {
-     "sym": "B2",
-     "cg_id": "bsquared-network",
-     "entry_date": "2026-09-24",
-     "entry_price": 0.494988,
-     "last_price": 0.421034,
-     "peak_price": 0.535621,
-     "miss": 0
-    },
-    {
-     "sym": "SAGA",
-     "cg_id": "saga-2",
-     "entry_date": "2026-09-28",
-     "entry_price": 0.026912,
-     "last_price": 0.0178495,
-     "peak_price": 0.026912,
-     "miss": 0
-    },
-    {
-     "sym": "PROMPT",
-     "cg_id": "wayfinder",
-     "entry_date": "2026-10-01",
-     "entry_price": 0.02262408,
-     "last_price": 0.01705055,
-     "peak_price": 0.02262408,
-     "miss": 0
-    },
-    {
      "sym": "LAYER",
      "cg_id": "solayer",
      "entry_date": "2026-10-15",
      "entry_price": 0.065567,
-     "last_price": 0.064703,
+     "last_price": 0.03372727,
      "peak_price": 0.065567,
      "miss": 0
     },
@@ -6396,8 +8482,8 @@
      "cg_id": "lagrange",
      "entry_date": "2026-10-15",
      "entry_price": 0.056731,
-     "last_price": 0.058393,
-     "peak_price": 0.058393,
+     "last_price": 0.03124849,
+     "peak_price": 0.060942,
      "miss": 0
     },
     {
@@ -6405,7 +8491,7 @@
      "cg_id": "opinion",
      "entry_date": "2026-10-15",
      "entry_price": 0.064744,
-     "last_price": 0.04856323,
+     "last_price": 0.02544486,
      "peak_price": 0.064744,
      "miss": 0
     },
@@ -6414,7 +8500,7 @@
      "cg_id": "newton-protocol",
      "entry_date": "2026-10-15",
      "entry_price": 0.0421426,
-     "last_price": 0.04361853,
+     "last_price": 0.02767517,
      "peak_price": 0.04361853,
      "miss": 0
     },
@@ -6423,7 +8509,7 @@
      "cg_id": "katana-network-token",
      "entry_date": "2026-10-19",
      "entry_price": 0.00411587,
-     "last_price": 0.0047446,
+     "last_price": 0.00244092,
      "peak_price": 0.0047446,
      "miss": 0
     },
@@ -6432,7 +8518,7 @@
      "cg_id": "whuffie",
      "entry_date": "2026-10-19",
      "entry_price": 2.56,
-     "last_price": 2.15,
+     "last_price": 0.83562,
      "peak_price": 2.79,
      "miss": 0
     },
@@ -6441,7 +8527,7 @@
      "cg_id": "treehouse",
      "entry_date": "2026-10-26",
      "entry_price": 0.03679701,
-     "last_price": 0.03679701,
+     "last_price": 0.02026069,
      "peak_price": 0.03679701,
      "miss": 0
     },
@@ -6450,7 +8536,7 @@
      "cg_id": "irys",
      "entry_date": "2026-10-26",
      "entry_price": 0.02854032,
-     "last_price": 0.02854032,
+     "last_price": 0.01144718,
      "peak_price": 0.02854032,
      "miss": 0
     },
@@ -6459,8 +8545,179 @@
      "cg_id": "brevis",
      "entry_date": "2026-10-26",
      "entry_price": 0.080131,
-     "last_price": 0.080131,
-     "peak_price": 0.080131,
+     "last_price": 0.050414,
+     "peak_price": 0.081434,
+     "miss": 0
+    },
+    {
+     "sym": "EDGE",
+     "cg_id": "edgex",
+     "entry_date": "2026-10-29",
+     "entry_price": 0.349006,
+     "last_price": 0.16901,
+     "peak_price": 0.429832,
+     "miss": 0
+    },
+    {
+     "sym": "AXIS",
+     "cg_id": "axis-robotics",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.123156,
+     "last_price": 0.063396,
+     "peak_price": 0.13937,
+     "miss": 0
+    },
+    {
+     "sym": "TRUST",
+     "cg_id": "intuition",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.052147,
+     "last_price": 0.074865,
+     "peak_price": 0.074865,
+     "miss": 0
+    },
+    {
+     "sym": "AKE",
+     "cg_id": "akedo",
+     "entry_date": "2026-11-05",
+     "entry_price": 0.00258169,
+     "last_price": 0.00053412,
+     "peak_price": 0.01074601,
+     "miss": 0
+    },
+    {
+     "sym": "JCT",
+     "cg_id": "janction",
+     "entry_date": "2026-11-05",
+     "entry_price": 0.00362653,
+     "last_price": 0.0008374,
+     "peak_price": 0.0099083,
+     "miss": 0
+    },
+    {
+     "sym": "HUMA",
+     "cg_id": "huma-finance",
+     "entry_date": "2026-11-09",
+     "entry_price": 0.01039012,
+     "last_price": 0.00510684,
+     "peak_price": 0.01039012,
+     "miss": 0
+    },
+    {
+     "sym": "NXPC",
+     "cg_id": "nexpace",
+     "entry_date": "2026-11-09",
+     "entry_price": 0.154751,
+     "last_price": 0.094982,
+     "peak_price": 0.154751,
+     "miss": 0
+    },
+    {
+     "sym": "INIT",
+     "cg_id": "initia",
+     "entry_date": "2026-11-12",
+     "entry_price": 0.127852,
+     "last_price": 0.142382,
+     "peak_price": 0.142382,
+     "miss": 0
+    },
+    {
+     "sym": "BIRB",
+     "cg_id": "moonbirds",
+     "entry_date": "2026-11-16",
+     "entry_price": 0.067332,
+     "last_price": 0.05742,
+     "peak_price": 0.069114,
+     "miss": 0
+    },
+    {
+     "sym": "NES",
+     "cg_id": "nesa",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.156829,
+     "last_price": 0.126274,
+     "peak_price": 0.287261,
+     "miss": 0
+    },
+    {
+     "sym": "DOS",
+     "cg_id": "dappos",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.075088,
+     "last_price": 0.053638,
+     "peak_price": 0.075088,
+     "miss": 0
+    },
+    {
+     "sym": "ZORA",
+     "cg_id": "zora",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.00431686,
+     "last_price": 0.0035025,
+     "peak_price": 0.00431686,
+     "miss": 0
+    },
+    {
+     "sym": "YB",
+     "cg_id": "yield-basis",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.063695,
+     "last_price": 0.0606,
+     "peak_price": 0.07195,
+     "miss": 0
+    },
+    {
+     "sym": "VANA",
+     "cg_id": "vana",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.603946,
+     "last_price": 0.590677,
+     "peak_price": 0.603946,
+     "miss": 0
+    },
+    {
+     "sym": "US",
+     "cg_id": "talus",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.00315631,
+     "last_price": 0.0023549,
+     "peak_price": 0.00315631,
+     "miss": 0
+    },
+    {
+     "sym": "AZTEC",
+     "cg_id": "aztec",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.00894787,
+     "last_price": 0.0087295,
+     "peak_price": 0.00894787,
+     "miss": 0
+    },
+    {
+     "sym": "ESP",
+     "cg_id": "espresso",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.109398,
+     "last_price": 0.091356,
+     "peak_price": 0.109398,
+     "miss": 0
+    },
+    {
+     "sym": "SAPIEN",
+     "cg_id": "sapien-2",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.03321908,
+     "last_price": 0.03321908,
+     "peak_price": 0.03321908,
+     "miss": 0
+    },
+    {
+     "sym": "STRN",
+     "cg_id": "saturn",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.092312,
+     "last_price": 0.092312,
+     "peak_price": 0.092312,
      "miss": 0
     }
    ],
@@ -6737,287 +8994,121 @@
      "peak_ret_pct": 46.9,
      "close_date": "2026-10-26",
      "close_reason": "60д"
+    },
+    {
+     "sym": "ZORA",
+     "cg_id": "zora",
+     "entry_date": "2026-08-31",
+     "entry_price": 0.00937186,
+     "last_price": 0.00567734,
+     "peak_price": 0.00937186,
+     "miss": 0,
+     "ret_pct": -39.4,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-02",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "ROBO",
+     "cg_id": "robo-token-2",
+     "entry_date": "2026-09-03",
+     "entry_price": 0.01172245,
+     "last_price": 0.00497191,
+     "peak_price": 0.01172245,
+     "miss": 0,
+     "ret_pct": -57.6,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-02",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "HEMI",
+     "cg_id": "hemi",
+     "entry_date": "2026-09-07",
+     "entry_price": 0.00894011,
+     "last_price": 0.00430007,
+     "peak_price": 0.00894011,
+     "miss": 0,
+     "ret_pct": -51.9,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-09",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "BIRB",
+     "cg_id": "moonbirds",
+     "entry_date": "2026-09-10",
+     "entry_price": 0.067928,
+     "last_price": 0.0893,
+     "peak_price": 0.090817,
+     "miss": 0,
+     "ret_pct": 31.5,
+     "peak_ret_pct": 33.7,
+     "close_date": "2026-11-09",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "CP",
+     "cg_id": "cluster-protocol",
+     "entry_date": "2026-09-24",
+     "entry_price": 0.01268577,
+     "last_price": 0.00646169,
+     "peak_price": 0.01268577,
+     "miss": 0,
+     "ret_pct": -49.1,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "B2",
+     "cg_id": "bsquared-network",
+     "entry_date": "2026-09-24",
+     "entry_price": 0.494988,
+     "last_price": 0.388545,
+     "peak_price": 0.535621,
+     "miss": 0,
+     "ret_pct": -21.5,
+     "peak_ret_pct": 8.2,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "SAGA",
+     "cg_id": "saga-2",
+     "entry_date": "2026-09-28",
+     "entry_price": 0.026912,
+     "last_price": 0.01336637,
+     "peak_price": 0.026912,
+     "miss": 0,
+     "ret_pct": -50.3,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "PROMPT",
+     "cg_id": "wayfinder",
+     "entry_date": "2026-10-01",
+     "entry_price": 0.02262408,
+     "last_price": 0.0088754,
+     "peak_price": 0.02262408,
+     "miss": 0,
+     "ret_pct": -60.8,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
     }
    ]
   },
   "A7": {
    "open": [
     {
-     "sym": "JELLYJELLY",
-     "cg_id": "jelly-my-jelly",
-     "entry_date": "2026-08-31",
-     "entry_price": 0.054645,
-     "last_price": 0.04943353,
-     "peak_price": 0.057243,
-     "miss": 0
-    },
-    {
-     "sym": "LAB",
-     "cg_id": "lab",
-     "entry_date": "2026-08-31",
-     "entry_price": 0.073237,
-     "last_price": 0.0395887,
-     "peak_price": 0.073237,
-     "miss": 0
-    },
-    {
-     "sym": "MUBARAK",
-     "cg_id": "mubarak",
-     "entry_date": "2026-08-31",
-     "entry_price": 0.02115548,
-     "last_price": 0.05196,
-     "peak_price": 0.074711,
-     "miss": 0
-    },
-    {
-     "sym": "NOM",
-     "cg_id": "nomina",
-     "entry_date": "2026-09-21",
-     "entry_price": 0.00177458,
-     "last_price": 0.0016994,
-     "peak_price": 0.00275549,
-     "miss": 0
-    },
-    {
-     "sym": "HOLO",
-     "cg_id": "holoworld",
-     "entry_date": "2026-09-21",
-     "entry_price": 0.06436,
-     "last_price": 0.059445,
-     "peak_price": 0.064934,
-     "miss": 0
-    },
-    {
-     "sym": "GEOD",
-     "cg_id": "geodnet",
-     "entry_date": "2026-09-21",
-     "entry_price": 0.250983,
-     "last_price": 0.250801,
-     "peak_price": 0.311916,
-     "miss": 0
-    },
-    {
-     "sym": "T",
-     "cg_id": "threshold-network-token",
-     "entry_date": "2026-09-21",
-     "entry_price": 0.00518017,
-     "last_price": 0.00480094,
-     "peak_price": 0.00550998,
-     "miss": 0
-    },
-    {
-     "sym": "HNT",
-     "cg_id": "helium",
-     "entry_date": "2026-09-21",
-     "entry_price": 0.485381,
-     "last_price": 0.392633,
-     "peak_price": 0.538431,
-     "miss": 0
-    },
-    {
-     "sym": "ZEN",
-     "cg_id": "zencash",
-     "entry_date": "2026-09-24",
-     "entry_price": 7.12,
-     "last_price": 5.7,
-     "peak_price": 7.13,
-     "miss": 0
-    },
-    {
-     "sym": "UP",
-     "cg_id": "up-2",
-     "entry_date": "2026-09-24",
-     "entry_price": 0.353541,
-     "last_price": 0.163856,
-     "peak_price": 0.353541,
-     "miss": 0
-    },
-    {
-     "sym": "DIA",
-     "cg_id": "dia-data",
-     "entry_date": "2026-09-24",
-     "entry_price": 0.141838,
-     "last_price": 0.143167,
-     "peak_price": 0.17926,
-     "miss": 0
-    },
-    {
-     "sym": "OGN",
-     "cg_id": "origin-protocol",
-     "entry_date": "2026-09-28",
-     "entry_price": 0.01986292,
-     "last_price": 0.02612547,
-     "peak_price": 0.04024043,
-     "miss": 0
-    },
-    {
-     "sym": "TAKE",
-     "cg_id": "overtake",
-     "entry_date": "2026-09-28",
-     "entry_price": 0.056537,
-     "last_price": 0.066838,
-     "peak_price": 0.068146,
-     "miss": 0
-    },
-    {
-     "sym": "CSPR",
-     "cg_id": "casper-network",
-     "entry_date": "2026-09-28",
-     "entry_price": 0.00263846,
-     "last_price": 0.00214638,
-     "peak_price": 0.00263846,
-     "miss": 0
-    },
-    {
-     "sym": "CLANKER",
-     "cg_id": "tokenbot-2",
-     "entry_date": "2026-09-28",
-     "entry_price": 13.85,
-     "last_price": 13.44,
-     "peak_price": 14.19,
-     "miss": 0
-    },
-    {
-     "sym": "TRIA",
-     "cg_id": "tria",
-     "entry_date": "2026-09-28",
-     "entry_price": 0.00417598,
-     "last_price": 0.00281197,
-     "peak_price": 0.00417598,
-     "miss": 0
-    },
-    {
-     "sym": "TOSHI",
-     "cg_id": "toshi",
-     "entry_date": "2026-10-01",
-     "entry_price": 0.00012145,
-     "last_price": 0.00011665,
-     "peak_price": 0.00012346,
-     "miss": 0
-    },
-    {
-     "sym": "API3",
-     "cg_id": "api3",
-     "entry_date": "2026-10-01",
-     "entry_price": 0.27757,
-     "last_price": 0.248045,
-     "peak_price": 0.308892,
-     "miss": 0
-    },
-    {
-     "sym": "MOVR",
-     "cg_id": "moonriver",
-     "entry_date": "2026-10-01",
-     "entry_price": 2.83,
-     "last_price": 1.1,
-     "peak_price": 2.83,
-     "miss": 0
-    },
-    {
-     "sym": "TRUST",
-     "cg_id": "trust-3",
-     "entry_date": "2026-10-01",
-     "entry_price": 6.325e-05,
-     "last_price": 3.362e-05,
-     "peak_price": 6.325e-05,
-     "miss": 0
-    },
-    {
-     "sym": "RPL",
-     "cg_id": "rocket-pool",
-     "entry_date": "2026-10-05",
-     "entry_price": 1.91,
-     "last_price": 1.48,
-     "peak_price": 1.91,
-     "miss": 0
-    },
-    {
-     "sym": "ENSO",
-     "cg_id": "enso",
-     "entry_date": "2026-10-05",
-     "entry_price": 1.001,
-     "last_price": 0.632967,
-     "peak_price": 1.001,
-     "miss": 0
-    },
-    {
-     "sym": "BAND",
-     "cg_id": "band-protocol",
-     "entry_date": "2026-10-05",
-     "entry_price": 0.23034,
-     "last_price": 0.20087,
-     "peak_price": 0.240131,
-     "miss": 0
-    },
-    {
-     "sym": "FLOCK",
-     "cg_id": "flock-2",
-     "entry_date": "2026-10-05",
-     "entry_price": 0.064611,
-     "last_price": 0.04052323,
-     "peak_price": 0.064611,
-     "miss": 0
-    },
-    {
-     "sym": "ENJ",
-     "cg_id": "enjincoin",
-     "entry_date": "2026-10-05",
-     "entry_price": 0.03294526,
-     "last_price": 0.02543713,
-     "peak_price": 0.03294526,
-     "miss": 0
-    },
-    {
-     "sym": "SXT",
-     "cg_id": "space-and-time",
-     "entry_date": "2026-10-08",
-     "entry_price": 0.0090422,
-     "last_price": 0.008184,
-     "peak_price": 0.00953181,
-     "miss": 0
-    },
-    {
-     "sym": "Q",
-     "cg_id": "quack-ai",
-     "entry_date": "2026-10-08",
-     "entry_price": 0.02330841,
-     "last_price": 0.05753,
-     "peak_price": 0.126147,
-     "miss": 0
-    },
-    {
-     "sym": "MTL",
-     "cg_id": "metal",
-     "entry_date": "2026-10-08",
-     "entry_price": 0.303238,
-     "last_price": 0.256556,
-     "peak_price": 0.308488,
-     "miss": 0
-    },
-    {
-     "sym": "ACU",
-     "cg_id": "acurast",
-     "entry_date": "2026-10-08",
-     "entry_price": 0.117533,
-     "last_price": 0.110963,
-     "peak_price": 0.117533,
-     "miss": 0
-    },
-    {
-     "sym": "BAN",
-     "cg_id": "comedian",
-     "entry_date": "2026-10-08",
-     "entry_price": 0.063947,
-     "last_price": 0.058501,
-     "peak_price": 0.063947,
-     "miss": 0
-    },
-    {
      "sym": "DOT",
      "cg_id": "dot",
      "entry_date": "2026-10-12",
      "entry_price": 0.00950938,
-     "last_price": 0.00960241,
+     "last_price": 0.00316993,
      "peak_price": 0.00960241,
      "miss": 0
     },
@@ -7026,7 +9117,7 @@
      "cg_id": "gala",
      "entry_date": "2026-10-12",
      "entry_price": 0.00231209,
-     "last_price": 0.0017441,
+     "last_price": 0.00113808,
      "peak_price": 0.00231209,
      "miss": 0
     },
@@ -7035,8 +9126,8 @@
      "cg_id": "cap-4",
      "entry_date": "2026-10-12",
      "entry_price": 0.096144,
-     "last_price": 0.088867,
-     "peak_price": 0.096144,
+     "last_price": 0.099923,
+     "peak_price": 0.10555,
      "miss": 0
     },
     {
@@ -7044,7 +9135,7 @@
      "cg_id": "bas",
      "entry_date": "2026-10-15",
      "entry_price": 0.0196864,
-     "last_price": 0.01614785,
+     "last_price": 0.01070481,
      "peak_price": 0.0196864,
      "miss": 0
     },
@@ -7053,7 +9144,7 @@
      "cg_id": "arcium",
      "entry_date": "2026-10-15",
      "entry_price": 0.245452,
-     "last_price": 0.201121,
+     "last_price": 0.156572,
      "peak_price": 0.245452,
      "miss": 0
     },
@@ -7062,8 +9153,8 @@
      "cg_id": "openeden",
      "entry_date": "2026-10-15",
      "entry_price": 0.055898,
-     "last_price": 0.05772,
-     "peak_price": 0.05772,
+     "last_price": 0.122797,
+     "peak_price": 0.122797,
      "miss": 0
     },
     {
@@ -7071,7 +9162,7 @@
      "cg_id": "apecoin",
      "entry_date": "2026-10-15",
      "entry_price": 0.135761,
-     "last_price": 0.122908,
+     "last_price": 0.050769,
      "peak_price": 0.146558,
      "miss": 0
     },
@@ -7080,8 +9171,8 @@
      "cg_id": "meet48",
      "entry_date": "2026-10-19",
      "entry_price": 0.00706662,
-     "last_price": 0.0077647,
-     "peak_price": 0.0077647,
+     "last_price": 0.0234347,
+     "peak_price": 0.02997519,
      "miss": 0
     },
     {
@@ -7089,7 +9180,7 @@
      "cg_id": "catizen",
      "entry_date": "2026-10-19",
      "entry_price": 0.050314,
-     "last_price": 0.04490349,
+     "last_price": 0.03381244,
      "peak_price": 0.05047,
      "miss": 0
     },
@@ -7098,7 +9189,7 @@
      "cg_id": "epic-chain",
      "entry_date": "2026-10-19",
      "entry_price": 0.264212,
-     "last_price": 0.115267,
+     "last_price": 0.054642,
      "peak_price": 0.264212,
      "miss": 0
     },
@@ -7107,7 +9198,7 @@
      "cg_id": "velo",
      "entry_date": "2026-10-19",
      "entry_price": 0.00406417,
-     "last_price": 0.00380126,
+     "last_price": 0.00176473,
      "peak_price": 0.0041075,
      "miss": 0
     },
@@ -7116,7 +9207,7 @@
      "cg_id": "anonymous-cat",
      "entry_date": "2026-10-19",
      "entry_price": 0.04956648,
-     "last_price": 0.0492602,
+     "last_price": 0.01662219,
      "peak_price": 0.04956648,
      "miss": 0
     },
@@ -7125,8 +9216,8 @@
      "cg_id": "humidifi",
      "entry_date": "2026-10-22",
      "entry_price": 0.052465,
-     "last_price": 0.04889701,
-     "peak_price": 0.052465,
+     "last_price": 0.0318104,
+     "peak_price": 0.055603,
      "miss": 0
     },
     {
@@ -7134,7 +9225,7 @@
      "cg_id": "magic",
      "entry_date": "2026-10-22",
      "entry_price": 0.092938,
-     "last_price": 0.082108,
+     "last_price": 0.071271,
      "peak_price": 0.092938,
      "miss": 0
     },
@@ -7143,7 +9234,7 @@
      "cg_id": "notcoin",
      "entry_date": "2026-10-22",
      "entry_price": 0.00038924,
-     "last_price": 0.00036871,
+     "last_price": 0.00023276,
      "peak_price": 0.00038924,
      "miss": 0
     },
@@ -7152,7 +9243,7 @@
      "cg_id": "astar",
      "entry_date": "2026-10-22",
      "entry_price": 0.00600394,
-     "last_price": 0.00644339,
+     "last_price": 0.00373947,
      "peak_price": 0.00644339,
      "miss": 0
     },
@@ -7161,7 +9252,7 @@
      "cg_id": "kusama",
      "entry_date": "2026-10-26",
      "entry_price": 3.78,
-     "last_price": 3.78,
+     "last_price": 2.04,
      "peak_price": 3.78,
      "miss": 0
     },
@@ -7170,7 +9261,7 @@
      "cg_id": "rayls",
      "entry_date": "2026-10-26",
      "entry_price": 0.00266865,
-     "last_price": 0.00266865,
+     "last_price": 0.00086255,
      "peak_price": 0.00266865,
      "miss": 0
     },
@@ -7179,7 +9270,7 @@
      "cg_id": "nillion",
      "entry_date": "2026-10-26",
      "entry_price": 0.092105,
-     "last_price": 0.092105,
+     "last_price": 0.03619239,
      "peak_price": 0.092105,
      "miss": 0
     },
@@ -7188,7 +9279,7 @@
      "cg_id": "dymension",
      "entry_date": "2026-10-26",
      "entry_price": 0.01779322,
-     "last_price": 0.01779322,
+     "last_price": 0.00861147,
      "peak_price": 0.01779322,
      "miss": 0
     },
@@ -7197,8 +9288,359 @@
      "cg_id": "spark-2",
      "entry_date": "2026-10-26",
      "entry_price": 0.01834681,
-     "last_price": 0.01834681,
+     "last_price": 0.01140295,
      "peak_price": 0.01834681,
+     "miss": 0
+    },
+    {
+     "sym": "H",
+     "cg_id": "humanity",
+     "entry_date": "2026-10-29",
+     "entry_price": 0.056506,
+     "last_price": 0.00420663,
+     "peak_price": 0.056506,
+     "miss": 0
+    },
+    {
+     "sym": "B",
+     "cg_id": "build-on",
+     "entry_date": "2026-10-29",
+     "entry_price": 0.133958,
+     "last_price": 0.08548,
+     "peak_price": 0.133958,
+     "miss": 0
+    },
+    {
+     "sym": "IMX",
+     "cg_id": "immutable-x",
+     "entry_date": "2026-10-29",
+     "entry_price": 0.137242,
+     "last_price": 0.070268,
+     "peak_price": 0.137242,
+     "miss": 0
+    },
+    {
+     "sym": "CHZ",
+     "cg_id": "chiliz",
+     "entry_date": "2026-10-29",
+     "entry_price": 0.0128364,
+     "last_price": 0.00683521,
+     "peak_price": 0.0128364,
+     "miss": 0
+    },
+    {
+     "sym": "DGAI",
+     "cg_id": "dgrid-ai",
+     "entry_date": "2026-10-29",
+     "entry_price": 0.786376,
+     "last_price": 0.755174,
+     "peak_price": 1.07,
+     "miss": 0
+    },
+    {
+     "sym": "YB",
+     "cg_id": "yield-basis",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.059956,
+     "last_price": 0.0606,
+     "peak_price": 0.07195,
+     "miss": 0
+    },
+    {
+     "sym": "PROM",
+     "cg_id": "prometeus",
+     "entry_date": "2026-11-02",
+     "entry_price": 5.45,
+     "last_price": 4.71,
+     "peak_price": 5.51,
+     "miss": 0
+    },
+    {
+     "sym": "BNT",
+     "cg_id": "bancor",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.284783,
+     "last_price": 0.186578,
+     "peak_price": 0.28753,
+     "miss": 0
+    },
+    {
+     "sym": "US",
+     "cg_id": "talus",
+     "entry_date": "2026-11-02",
+     "entry_price": 0.00470774,
+     "last_price": 0.0023549,
+     "peak_price": 0.0047587,
+     "miss": 0
+    },
+    {
+     "sym": "CAT",
+     "cg_id": "simon-s-cat",
+     "entry_date": "2026-11-02",
+     "entry_price": 1.79e-06,
+     "last_price": 1.16e-06,
+     "peak_price": 1.79e-06,
+     "miss": 0
+    },
+    {
+     "sym": "SAFE",
+     "cg_id": "safe",
+     "entry_date": "2026-11-05",
+     "entry_price": 0.081954,
+     "last_price": 0.059292,
+     "peak_price": 0.088407,
+     "miss": 0
+    },
+    {
+     "sym": "4",
+     "cg_id": "4-2",
+     "entry_date": "2026-11-05",
+     "entry_price": 0.01070363,
+     "last_price": 0.00747524,
+     "peak_price": 0.01070363,
+     "miss": 0
+    },
+    {
+     "sym": "RECALL",
+     "cg_id": "recall",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.0228876,
+     "last_price": 0.01956719,
+     "peak_price": 0.0228876,
+     "miss": 0
+    },
+    {
+     "sym": "FIDA",
+     "cg_id": "bonfida",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.01326026,
+     "last_price": 0.01118207,
+     "peak_price": 0.01326026,
+     "miss": 0
+    },
+    {
+     "sym": "MASK",
+     "cg_id": "nullmask",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.01722479,
+     "last_price": 0.01215923,
+     "peak_price": 0.01722479,
+     "miss": 0
+    },
+    {
+     "sym": "BREV",
+     "cg_id": "brevis",
+     "entry_date": "2026-11-23",
+     "entry_price": 0.064994,
+     "last_price": 0.050414,
+     "peak_price": 0.064994,
+     "miss": 0
+    },
+    {
+     "sym": "SIREN",
+     "cg_id": "siren-2",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.02495873,
+     "last_price": 0.02084682,
+     "peak_price": 0.02531621,
+     "miss": 0
+    },
+    {
+     "sym": "CTSI",
+     "cg_id": "cartesi",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.02035474,
+     "last_price": 0.01689407,
+     "peak_price": 0.02035474,
+     "miss": 0
+    },
+    {
+     "sym": "MET",
+     "cg_id": "meteora",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.208855,
+     "last_price": 0.16684,
+     "peak_price": 0.208855,
+     "miss": 0
+    },
+    {
+     "sym": "GOAT",
+     "cg_id": "goatseus-maximus",
+     "entry_date": "2026-11-26",
+     "entry_price": 0.01084201,
+     "last_price": 0.00969861,
+     "peak_price": 0.01159564,
+     "miss": 0
+    },
+    {
+     "sym": "BEL",
+     "cg_id": "bella-protocol",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.080729,
+     "last_price": 0.075409,
+     "peak_price": 0.084717,
+     "miss": 0
+    },
+    {
+     "sym": "DYDX",
+     "cg_id": "dydx-chain",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.069838,
+     "last_price": 0.052031,
+     "peak_price": 0.069838,
+     "miss": 0
+    },
+    {
+     "sym": "CORE",
+     "cg_id": "coredaoorg",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.00792135,
+     "last_price": 0.00549142,
+     "peak_price": 0.00792135,
+     "miss": 0
+    },
+    {
+     "sym": "SAND",
+     "cg_id": "the-sandbox",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.03333818,
+     "last_price": 0.02806004,
+     "peak_price": 0.03333818,
+     "miss": 0
+    },
+    {
+     "sym": "DATA",
+     "cg_id": "story-2",
+     "entry_date": "2026-11-30",
+     "entry_price": 0.074441,
+     "last_price": 0.050876,
+     "peak_price": 0.074441,
+     "miss": 0
+    },
+    {
+     "sym": "DRIFT",
+     "cg_id": "drift-protocol",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.00947467,
+     "last_price": 0.0069158,
+     "peak_price": 0.00947467,
+     "miss": 0
+    },
+    {
+     "sym": "TREE",
+     "cg_id": "tree-capital",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.173711,
+     "last_price": 0.16296,
+     "peak_price": 0.173711,
+     "miss": 0
+    },
+    {
+     "sym": "WIF",
+     "cg_id": "dogwifcoin",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.139336,
+     "last_price": 0.115388,
+     "peak_price": 0.139336,
+     "miss": 0
+    },
+    {
+     "sym": "INIT",
+     "cg_id": "initia",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.112128,
+     "last_price": 0.142382,
+     "peak_price": 0.142382,
+     "miss": 0
+    },
+    {
+     "sym": "KNTQ",
+     "cg_id": "kinetiq",
+     "entry_date": "2026-12-04",
+     "entry_price": 0.208576,
+     "last_price": 0.177911,
+     "peak_price": 0.208576,
+     "miss": 0
+    },
+    {
+     "sym": "AIOT",
+     "cg_id": "okzoo",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.091979,
+     "last_price": 0.085226,
+     "peak_price": 0.091979,
+     "miss": 0
+    },
+    {
+     "sym": "SFP",
+     "cg_id": "safepal",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.137877,
+     "last_price": 0.140059,
+     "peak_price": 0.140059,
+     "miss": 0
+    },
+    {
+     "sym": "DOLO",
+     "cg_id": "dolomite",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.01412083,
+     "last_price": 0.0144338,
+     "peak_price": 0.0144338,
+     "miss": 0
+    },
+    {
+     "sym": "GAS",
+     "cg_id": "gas",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.855297,
+     "last_price": 0.846479,
+     "peak_price": 0.855297,
+     "miss": 0
+    },
+    {
+     "sym": "WAL",
+     "cg_id": "walrus-2",
+     "entry_date": "2026-12-07",
+     "entry_price": 0.02046673,
+     "last_price": 0.01876997,
+     "peak_price": 0.02046673,
+     "miss": 0
+    },
+    {
+     "sym": "CELR",
+     "cg_id": "celer-network",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.00159694,
+     "last_price": 0.00159694,
+     "peak_price": 0.00159694,
+     "miss": 0
+    },
+    {
+     "sym": "RE",
+     "cg_id": "re",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.170996,
+     "last_price": 0.170996,
+     "peak_price": 0.170996,
+     "miss": 0
+    },
+    {
+     "sym": "COLLECT",
+     "cg_id": "collect-on-fanable",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.0291204,
+     "last_price": 0.0291204,
+     "peak_price": 0.0291204,
+     "miss": 0
+    },
+    {
+     "sym": "FLUX",
+     "cg_id": "zelcash",
+     "entry_date": "2026-12-10",
+     "entry_price": 0.03857761,
+     "last_price": 0.03857761,
+     "peak_price": 0.03857761,
      "miss": 0
     }
    ],
@@ -7943,6 +10385,396 @@
      "peak_ret_pct": 2.6,
      "close_date": "2026-10-26",
      "close_reason": "60д"
+    },
+    {
+     "sym": "JELLYJELLY",
+     "cg_id": "jelly-my-jelly",
+     "entry_date": "2026-08-31",
+     "entry_price": 0.054645,
+     "last_price": 0.04273782,
+     "peak_price": 0.057243,
+     "miss": 0,
+     "ret_pct": -21.8,
+     "peak_ret_pct": 4.8,
+     "close_date": "2026-11-02",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "LAB",
+     "cg_id": "lab",
+     "entry_date": "2026-08-31",
+     "entry_price": 0.073237,
+     "last_price": 0.04449095,
+     "peak_price": 0.073237,
+     "miss": 0,
+     "ret_pct": -39.3,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-02",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "MUBARAK",
+     "cg_id": "mubarak",
+     "entry_date": "2026-08-31",
+     "entry_price": 0.02115548,
+     "last_price": 0.04282165,
+     "peak_price": 0.074711,
+     "miss": 0,
+     "ret_pct": 102.4,
+     "peak_ret_pct": 253.2,
+     "close_date": "2026-11-02",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "NOM",
+     "cg_id": "nomina",
+     "entry_date": "2026-09-21",
+     "entry_price": 0.00177458,
+     "last_price": 0.00120254,
+     "peak_price": 0.00275549,
+     "miss": 0,
+     "ret_pct": -32.2,
+     "peak_ret_pct": 55.3,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "HOLO",
+     "cg_id": "holoworld",
+     "entry_date": "2026-09-21",
+     "entry_price": 0.06436,
+     "last_price": 0.04157529,
+     "peak_price": 0.064934,
+     "miss": 0,
+     "ret_pct": -35.4,
+     "peak_ret_pct": 0.9,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "GEOD",
+     "cg_id": "geodnet",
+     "entry_date": "2026-09-21",
+     "entry_price": 0.250983,
+     "last_price": 0.185152,
+     "peak_price": 0.311916,
+     "miss": 0,
+     "ret_pct": -26.2,
+     "peak_ret_pct": 24.3,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "T",
+     "cg_id": "threshold-network-token",
+     "entry_date": "2026-09-21",
+     "entry_price": 0.00518017,
+     "last_price": 0.003679,
+     "peak_price": 0.00550998,
+     "miss": 0,
+     "ret_pct": -29.0,
+     "peak_ret_pct": 6.4,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "HNT",
+     "cg_id": "helium",
+     "entry_date": "2026-09-21",
+     "entry_price": 0.485381,
+     "last_price": 0.224126,
+     "peak_price": 0.538431,
+     "miss": 0,
+     "ret_pct": -53.8,
+     "peak_ret_pct": 10.9,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "ZEN",
+     "cg_id": "zencash",
+     "entry_date": "2026-09-24",
+     "entry_price": 7.12,
+     "last_price": 3.79,
+     "peak_price": 7.13,
+     "miss": 0,
+     "ret_pct": -46.8,
+     "peak_ret_pct": 0.1,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "UP",
+     "cg_id": "up-2",
+     "entry_date": "2026-09-24",
+     "entry_price": 0.353541,
+     "last_price": 0.110948,
+     "peak_price": 0.353541,
+     "miss": 0,
+     "ret_pct": -68.6,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "DIA",
+     "cg_id": "dia-data",
+     "entry_date": "2026-09-24",
+     "entry_price": 0.141838,
+     "last_price": 0.121036,
+     "peak_price": 0.17926,
+     "miss": 0,
+     "ret_pct": -14.7,
+     "peak_ret_pct": 26.4,
+     "close_date": "2026-11-23",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "OGN",
+     "cg_id": "origin-protocol",
+     "entry_date": "2026-09-28",
+     "entry_price": 0.01986292,
+     "last_price": 0.01844909,
+     "peak_price": 0.04024043,
+     "miss": 0,
+     "ret_pct": -7.1,
+     "peak_ret_pct": 102.6,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "TAKE",
+     "cg_id": "overtake",
+     "entry_date": "2026-09-28",
+     "entry_price": 0.056537,
+     "last_price": 0.062888,
+     "peak_price": 0.069375,
+     "miss": 0,
+     "ret_pct": 11.2,
+     "peak_ret_pct": 22.7,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "CSPR",
+     "cg_id": "casper-network",
+     "entry_date": "2026-09-28",
+     "entry_price": 0.00263846,
+     "last_price": 0.00175651,
+     "peak_price": 0.00263846,
+     "miss": 0,
+     "ret_pct": -33.4,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "CLANKER",
+     "cg_id": "tokenbot-2",
+     "entry_date": "2026-09-28",
+     "entry_price": 13.85,
+     "last_price": 10.58,
+     "peak_price": 17.12,
+     "miss": 0,
+     "ret_pct": -23.6,
+     "peak_ret_pct": 23.6,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "TRIA",
+     "cg_id": "tria",
+     "entry_date": "2026-09-28",
+     "entry_price": 0.00417598,
+     "last_price": 0.002109,
+     "peak_price": 0.00417598,
+     "miss": 0,
+     "ret_pct": -49.5,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "TOSHI",
+     "cg_id": "toshi",
+     "entry_date": "2026-10-01",
+     "entry_price": 0.00012145,
+     "last_price": 8.086e-05,
+     "peak_price": 0.00012346,
+     "miss": 0,
+     "ret_pct": -33.4,
+     "peak_ret_pct": 1.7,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "API3",
+     "cg_id": "api3",
+     "entry_date": "2026-10-01",
+     "entry_price": 0.27757,
+     "last_price": 0.172466,
+     "peak_price": 0.308892,
+     "miss": 0,
+     "ret_pct": -37.9,
+     "peak_ret_pct": 11.3,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "MOVR",
+     "cg_id": "moonriver",
+     "entry_date": "2026-10-01",
+     "entry_price": 2.83,
+     "last_price": 0.772648,
+     "peak_price": 2.83,
+     "miss": 0,
+     "ret_pct": -72.7,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "TRUST",
+     "cg_id": "trust-3",
+     "entry_date": "2026-10-01",
+     "entry_price": 6.325e-05,
+     "last_price": 2.958e-05,
+     "peak_price": 6.325e-05,
+     "miss": 0,
+     "ret_pct": -53.2,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-11-30",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "RPL",
+     "cg_id": "rocket-pool",
+     "entry_date": "2026-10-05",
+     "entry_price": 1.91,
+     "last_price": 1.2,
+     "peak_price": 1.91,
+     "miss": 0,
+     "ret_pct": -37.2,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "ENSO",
+     "cg_id": "enso",
+     "entry_date": "2026-10-05",
+     "entry_price": 1.001,
+     "last_price": 0.355144,
+     "peak_price": 1.001,
+     "miss": 0,
+     "ret_pct": -64.5,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "BAND",
+     "cg_id": "band-protocol",
+     "entry_date": "2026-10-05",
+     "entry_price": 0.23034,
+     "last_price": 0.144656,
+     "peak_price": 0.240131,
+     "miss": 0,
+     "ret_pct": -37.2,
+     "peak_ret_pct": 4.3,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "FLOCK",
+     "cg_id": "flock-2",
+     "entry_date": "2026-10-05",
+     "entry_price": 0.064611,
+     "last_price": 0.02634015,
+     "peak_price": 0.064611,
+     "miss": 0,
+     "ret_pct": -59.2,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "ENJ",
+     "cg_id": "enjincoin",
+     "entry_date": "2026-10-05",
+     "entry_price": 0.03294526,
+     "last_price": 0.01746827,
+     "peak_price": 0.03294526,
+     "miss": 0,
+     "ret_pct": -47.0,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-04",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "SXT",
+     "cg_id": "space-and-time",
+     "entry_date": "2026-10-08",
+     "entry_price": 0.0090422,
+     "last_price": 0.00670508,
+     "peak_price": 0.00953181,
+     "miss": 0,
+     "ret_pct": -25.8,
+     "peak_ret_pct": 5.4,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "Q",
+     "cg_id": "quack-ai",
+     "entry_date": "2026-10-08",
+     "entry_price": 0.02330841,
+     "last_price": 0.02429714,
+     "peak_price": 0.126147,
+     "miss": 0,
+     "ret_pct": 4.2,
+     "peak_ret_pct": 441.2,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "MTL",
+     "cg_id": "metal",
+     "entry_date": "2026-10-08",
+     "entry_price": 0.303238,
+     "last_price": 0.172639,
+     "peak_price": 0.308488,
+     "miss": 0,
+     "ret_pct": -43.1,
+     "peak_ret_pct": 1.7,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "ACU",
+     "cg_id": "acurast",
+     "entry_date": "2026-10-08",
+     "entry_price": 0.117533,
+     "last_price": 0.089206,
+     "peak_price": 0.12965,
+     "miss": 0,
+     "ret_pct": -24.1,
+     "peak_ret_pct": 10.3,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
+    },
+    {
+     "sym": "BAN",
+     "cg_id": "comedian",
+     "entry_date": "2026-10-08",
+     "entry_price": 0.063947,
+     "last_price": 0.03625089,
+     "peak_price": 0.063947,
+     "miss": 0,
+     "ret_pct": -43.3,
+     "peak_ret_pct": 0.0,
+     "close_date": "2026-12-07",
+     "close_reason": "60д"
     }
    ]
   },
@@ -8395,7 +11227,40 @@
   "metaplex": -1,
   "aura-final-boss-2": -1,
   "ecash": -1,
-  "big-titty-coin": -1
+  "big-titty-coin": -1,
+  "akedo": -1,
+  "concrete": -1,
+  "gitcoin": -1,
+  "super-inu-3": -1,
+  "jagent": -1,
+  "haedal": -1,
+  "axie-infinity": -1,
+  "baton-3": -1,
+  "kinetiq": -1,
+  "ethereum-pow-iou": -1,
+  "liquity": -1,
+  "aerodrome-finance": -1,
+  "capybobo": -1,
+  "spacecoin-2": -1,
+  "smooth-love-potion": -1,
+  "bulla-3": -1,
+  "cross-2": -1,
+  "maverick-protocol": -1,
+  "humanity": -1,
+  "jito-governance-token": -1,
+  "qtum": -1,
+  "tagger": -1,
+  "nullmask": -1,
+  "eigenlayer": -1,
+  "comedian": -1,
+  "montra": -1,
+  "optimism": -1,
+  "plasma": -1,
+  "compound-governance-token": -1,
+  "vaulta": -1,
+  "ravedao": -1,
+  "ritual": -1,
+  "saturn": -1
  },
  "meta": {
   "started": "2026-07-20",

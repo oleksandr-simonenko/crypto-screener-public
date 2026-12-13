@@ -1,0 +1,353 @@
+{
+ "generated_utc": "2026-12-12T01:28:17Z",
+ "source": "pre-BEAT screener (private repo), еженедельный экспорт",
+ "week_runs": [
+  "2026-12-07T19:54:30Z-47903867216",
+  "2026-12-10T23:04:42Z-48667858181"
+ ],
+ "note": "top_contracts: монеты из топ-15 прогонов за 7 дней, дедуп по cg_id (тикеры не уникальны!). blacklist: снапшот на момент экспорта; event_date=null = дата не подтверждена источниками, карантин бессрочный.",
+ "top_contracts": [
+  {
+   "ticker": "SAPIEN",
+   "cg_id": "sapien-2",
+   "run_timestamp": "2026-12-10T23:04:42Z",
+   "score": 85,
+   "mcap_usd": 8815523,
+   "price_usd": 0.03321908,
+   "entered_paper": false,
+   "contracts": {
+    "base": "0xc729777d0470f30612b1564fd96e8dd26f5814e3"
+   }
+  },
+  {
+   "ticker": "KAT",
+   "cg_id": "katana-network-token",
+   "run_timestamp": "2026-12-10T23:04:42Z",
+   "score": 85,
+   "mcap_usd": 8486947,
+   "price_usd": 0.0024672,
+   "entered_paper": false,
+   "contracts": {
+    "katana": "0x7f1f4b4b29f5058fa32cc7a97141b8d7e5abdc2d",
+    "base": "0xd5390300c5db71f80d46f0fa9983fc72d4d1e3da"
+   }
+  },
+  {
+   "ticker": "LINEA",
+   "cg_id": "linea",
+   "run_timestamp": "2026-12-07T19:54:30Z",
+   "score": 75,
+   "mcap_usd": 40843735,
+   "price_usd": 0.00166525,
+   "entered_paper": true,
+   "contracts": {
+    "linea": "0x1789e0043623282d5dcc7f213d703c6d8bafbb04",
+    "ethereum": "0x1789e0043623282d5dcc7f213d703c6d8bafbb04"
+   }
+  },
+  {
+   "ticker": "AZTEC",
+   "cg_id": "aztec",
+   "run_timestamp": "2026-12-07T19:54:30Z",
+   "score": 75,
+   "mcap_usd": 35859458,
+   "price_usd": 0.00894787,
+   "entered_paper": true,
+   "contracts": {
+    "ethereum": "0xa27ec0006e59f245217ff08cd52a7e8b169e62d2",
+    "hyperliquid": "0x32b15e526a6136d7215cbbbfa924afc7",
+    "hyperevm": "0x5515b8079793caa680df5391a6ef4c73911a3920"
+   }
+  },
+  {
+   "ticker": "STRN",
+   "cg_id": "saturn",
+   "run_timestamp": "2026-12-10T23:04:42Z",
+   "score": 75,
+   "mcap_usd": 14308304,
+   "price_usd": 0.092312,
+   "entered_paper": true,
+   "contracts": {
+    "ethereum": "0x72934cd27c70f69c55371ee5c744b27a758882e2",
+    "binance-smart-chain": "0x9b0189b80c7041c98ce354531e039b8f0fa7258d",
+    "x-layer": "0x9b0189b80c7041c98ce354531e039b8f0fa7258d",
+    "monad": "0x9b0189b80c7041c98ce354531e039b8f0fa7258d"
+   }
+  },
+  {
+   "ticker": "NES",
+   "cg_id": "nesa",
+   "run_timestamp": "2026-12-10T23:04:42Z",
+   "score": 73,
+   "mcap_usd": 39207020,
+   "price_usd": 0.129069,
+   "entered_paper": false,
+   "contracts": {
+    "binance-smart-chain": "0x097acf27503753e77bca940277806156c5925b81",
+    "ethereum": "0x863F08A3d3B14fbD3D42fFD061D0e290F7dBC538"
+   }
+  },
+  {
+   "ticker": "VANA",
+   "cg_id": "vana",
+   "run_timestamp": "2026-12-07T19:54:30Z",
+   "score": 73,
+   "mcap_usd": 17771038,
+   "price_usd": 0.576982,
+   "entered_paper": false,
+   "contracts": {
+    "ethereum": "0x7ff7fa94b8b66ef313f7970d4eebd2cb3103a2c0",
+    "base": "0x7ff7fa94b8b66ef313f7970d4eebd2cb3103a2c0",
+    "binance-smart-chain": "0x7ff7fa94b8b66ef313f7970d4eebd2cb3103a2c0",
+    "polygon-pos": "0x7ff7fa94b8b66ef313f7970d4eebd2cb3103a2c0",
+    "arbitrum-one": "0x7ff7fa94b8b66ef313f7970d4eebd2cb3103a2c0",
+    "optimistic-ethereum": "0x7ff7fa94b8b66ef313f7970d4eebd2cb3103a2c0"
+   }
+  },
+  {
+   "ticker": "ESP",
+   "cg_id": "espresso",
+   "run_timestamp": "2026-12-07T19:54:30Z",
+   "score": 70,
+   "mcap_usd": 80802558,
+   "price_usd": 0.109398,
+   "entered_paper": true,
+   "contracts": {
+    "ethereum": "0x031de51f3e8016514bd0963d0b2ab825a591db9a",
+    "arbitrum-one": "0x3b8db18e69d6686ad9371a423afe3dd1065c94f1"
+   }
+  },
+  {
+   "ticker": "MMT",
+   "cg_id": "momentum-3",
+   "run_timestamp": "2026-12-10T23:04:42Z",
+   "score": 65,
+   "mcap_usd": 21181256,
+   "price_usd": 0.103781,
+   "entered_paper": false,
+   "contracts": {
+    "sui": "0x35169bc93e1fddfcf3a82a9eae726d349689ed59e4b065369af8789fe59f8608::mmt::MMT",
+    "binance-smart-chain": "0xac246674dd88dd08f9c6dd0ab5e2115988bff34a"
+   }
+  },
+  {
+   "ticker": "LAYER",
+   "cg_id": "solayer",
+   "run_timestamp": "2026-12-10T23:04:42Z",
+   "score": 65,
+   "mcap_usd": 7093177,
+   "price_usd": 0.03377703,
+   "entered_paper": true,
+   "contracts": {
+    "solana": "LAYER4xPpTCb3QL8S9u41EAhAX7mhBn8Q6xMTwY2Yzc"
+   }
+  },
+  {
+   "ticker": "ENSO",
+   "cg_id": "enso",
+   "run_timestamp": "2026-12-10T23:04:42Z",
+   "score": 63,
+   "mcap_usd": 6415803,
+   "price_usd": 0.311598,
+   "entered_paper": false,
+   "contracts": {
+    "ethereum": "0x699f088b5dddcafb7c4824db5b10b57b37cb0c66",
+    "binance-smart-chain": "0xfeb339236d25d3e415f280189bc7c2fbab6ae9ef"
+   }
+  },
+  {
+   "ticker": "RITUAL",
+   "cg_id": "ritual",
+   "run_timestamp": "2026-12-10T23:04:42Z",
+   "score": 60,
+   "mcap_usd": 86307038,
+   "price_usd": 0.04794835,
+   "entered_paper": false,
+   "contracts": {}
+  },
+  {
+   "ticker": "DEEP",
+   "cg_id": "deep",
+   "run_timestamp": "2026-12-07T19:54:30Z",
+   "score": 60,
+   "mcap_usd": 24362657,
+   "price_usd": 0.00974506,
+   "entered_paper": false,
+   "contracts": {
+    "sui": "0xdeeb7a4662eec9f2f3def03fb937a663dddaa2e215b8078a284d026b7946c270::deep::DEEP"
+   }
+  },
+  {
+   "ticker": "XDP",
+   "cg_id": "doppler-finance",
+   "run_timestamp": "2026-12-07T19:54:30Z",
+   "score": 60,
+   "mcap_usd": 14366896,
+   "price_usd": 0.0143669,
+   "entered_paper": false,
+   "contracts": {
+    "base": "0x07b3d902783c3c12b077508c3b5c00113d1291d0"
+   }
+  },
+  {
+   "ticker": "ZKC",
+   "cg_id": "boundless",
+   "run_timestamp": "2026-12-10T23:04:42Z",
+   "score": 60,
+   "mcap_usd": 5103435,
+   "price_usd": 0.01755924,
+   "entered_paper": false,
+   "contracts": {
+    "binance-smart-chain": "0x15247e6e23d3923a853ccf15940a20ccdf16e94a",
+    "ethereum": "0x000006c2a22ff4a44ff1f5d0f2ed65f781f55555"
+   }
+  },
+  {
+   "ticker": "AXIS",
+   "cg_id": "axis-robotics",
+   "run_timestamp": "2026-12-10T23:04:42Z",
+   "score": 60,
+   "mcap_usd": 10502316,
+   "price_usd": 0.06365,
+   "entered_paper": false,
+   "contracts": {
+    "base": "0x5be75e3b0aff5d1a042a5363ae36acb1d6d755ea"
+   }
+  },
+  {
+   "ticker": "FIGHT",
+   "cg_id": "fight-2",
+   "run_timestamp": "2026-12-07T19:54:30Z",
+   "score": 55,
+   "mcap_usd": 47050608,
+   "price_usd": 0.02295152,
+   "entered_paper": false,
+   "contracts": {
+    "solana": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU",
+    "binance-smart-chain": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab"
+   }
+  },
+  {
+   "ticker": "BLESS",
+   "cg_id": "bless-2",
+   "run_timestamp": "2026-12-07T19:54:30Z",
+   "score": 55,
+   "mcap_usd": 35030873,
+   "price_usd": 0.01902129,
+   "entered_paper": false,
+   "contracts": {
+    "solana": "A1t2UviBYwyfYZDJyKY2W6Td8ritgsCriUDuNaAQN49S",
+    "binance-smart-chain": "0x7c8217517ed4711fe2deccdfeffe8d906b9ae11f"
+   }
+  },
+  {
+   "ticker": "PROVE",
+   "cg_id": "succinct",
+   "run_timestamp": "2026-12-07T19:54:30Z",
+   "score": 55,
+   "mcap_usd": 19405357,
+   "price_usd": 0.099515,
+   "entered_paper": false,
+   "contracts": {
+    "ethereum": "0x6bef15d938d4e72056ac92ea4bdd0d76b1c4ad29",
+    "binance-smart-chain": "0x7ddf164cecfddd0f992299d033b5a11279a15929"
+   }
+  },
+  {
+   "ticker": "CHIP",
+   "cg_id": "chip-2",
+   "run_timestamp": "2026-12-10T23:04:42Z",
+   "score": 55,
+   "mcap_usd": 36654525,
+   "price_usd": 0.01832726,
+   "entered_paper": false,
+   "contracts": {
+    "arbitrum-one": "0x0c1c1c109fe34733fca54b82d7b46b75cfb71f6e",
+    "ethereum": "0x0c1c1c109fe34733fca54b82d7b46b75cfb71f6e",
+    "base": "0x0c1c1c109fe34733fca54b82d7b46b75cfb71f6e",
+    "solana": "chipCAT7vi5CZtbZsn9z7iMPXvFwyAnKz3QFu8XVuHm"
+   }
+  },
+  {
+   "ticker": "INIT",
+   "cg_id": "initia",
+   "run_timestamp": "2026-12-10T23:04:42Z",
+   "score": 55,
+   "mcap_usd": 31559477,
+   "price_usd": 0.142436,
+   "entered_paper": false,
+   "contracts": {
+    "initia": "uinit",
+    "osmosis": "ibc/DD7EA9AF1E58E9FDD7F9810976817E203D5B87BAEF7AEA592FA34DF73310620B"
+   }
+  },
+  {
+   "ticker": "POWER",
+   "cg_id": "power-protocol",
+   "run_timestamp": "2026-12-10T23:04:42Z",
+   "score": 55,
+   "mcap_usd": 26642185,
+   "price_usd": 0.126868,
+   "entered_paper": false,
+   "contracts": {
+    "ethereum": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
+    "binance-smart-chain": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
+    "ronin": "0x394cef8bdd737ee24dbc9f43d0d5d2ab83136054"
+   }
+  },
+  {
+   "ticker": "TRUST",
+   "cg_id": "intuition",
+   "run_timestamp": "2026-12-10T23:04:42Z",
+   "score": 55,
+   "mcap_usd": 13661628,
+   "price_usd": 0.076047,
+   "entered_paper": false,
+   "contracts": {
+    "base": "0x6cd905df2ed214b22e0d48ff17cd4200c1c6d8a3"
+   }
+  },
+  {
+   "ticker": "EDGE",
+   "cg_id": "edgex",
+   "run_timestamp": "2026-12-10T23:04:42Z",
+   "score": 50,
+   "mcap_usd": 59285496,
+   "price_usd": 0.169387,
+   "entered_paper": false,
+   "contracts": {
+    "ethereum": "0xb0076de78dc50581770bba1d211ddc0ad4f2a241"
+   }
+  }
+ ],
+ "blacklist": {
+  "ERA": {
+   "reason": "РЕКУРРЕНТНЫЕ РАЗЛОКИ: ежемесячные анлоки Caldera 17-го числа: 17.07.2026 — 77.46M ERA (7.75% total supply, ~52% mcap, DropsTab); транш 17.08.2026 — ~$1.44M, +16.03% к предложению (Bitcoin News Digest 18.08.2026), Tokenomics.com оценивает августовский транш в 26.4M ERA (2.6% total supply, >11% mcap); траншы 17.09.2026 и далее ежемесячно — исключение бессрочное, пока идёт месячный вестинг",
+   "event_date": null
+  },
+  "HEMI": {
+   "reason": "КЛАСС А, РЕКУРРЕНТНЫЕ РАЗЛОКИ: после истечения 12-мес клиффа инвесторов (28%) и команды (25%) 29.08.2026 идёт 24-мес линейный вестинг (официальный пост Hemi) — траншы ежемесячные; 29.10.2026 — ~11.4% mcap (app.tokenomics.com), независимо 6.53% mcap (TokenPost, обзор 26.10-01.11.2026); очередной транш исполнен 30.11.2026 (wisevoter/Tokenomist, недельный срез 30.11-06.12.2026: ~$67M разлоков 30.11, ",
+   "event_date": null
+  },
+  "KAITO": {
+   "reason": "РЕКУРРЕНТНЫЕ РАЗЛОКИ: месячные транши 20-го числа; 20.08.2026 — 32.6M KAITO ($11.3M), 3.26% total supply, ~13.5% циркуляции при float ~240M (DefiLlama/CoinGecko/AMBCrypto); транш 20.09.2026 исполнен — ~$5.85M, 7.3% от mcap (CryptoRank), далее ежемесячно; разлочено 241.39M KAITO = 24.14% total supply (Tokenomist); исключение бессрочное, пока идёт месячный вестинг (сверено 23.10.2026)",
+   "event_date": null
+  },
+  "LA": {
+   "reason": "РЕКУРРЕНТНЫЕ РАЗЛОКИ (КЛАСС А): месячные траншы Lagrange 4-го числа; транш 04.11.2026 — 30,331,350 LA, 3% total supply = 7.3% mcap (app.tokenomics.com), независимо 8.13% mcap (CryptoRank/TokenPost 02.11.2026); транш 04.12.2026 исполнен — 7.76% от капитализации (wisevoter, недельный срез 30.11-06.12.2026); исключение бессрочное, пока идёт месячный вестинг (сверено 04.12.2026)",
+   "event_date": null
+  },
+  "MOVE": {
+   "reason": "СТРУКТУРНЫЙ (БАНКРОТСТВО): Chapter 11 Movement Labs с 15.07.2026 (скандал с маркет-мейкером); выкуп финансировался из замороженных средств, не из выручки; ежемесячные анлоки ~5.18% supply — ближайший подтверждён DefiLlama (срез 04.12.2026): MOVE $721,409 на 09.12.2026; исключение бессрочное (сверено 04.12.2026)",
+   "event_date": null
+  },
+  "PROMPT": {
+   "reason": "СТРУКТУРНЫЙ (ДЕЛИСТИНГ): Binance Futures принудительно закрыла позиции и делистила бессрочный контракт PROMPTUSDT 05.10.2026 (автоматический сеттлмент 16:30, ChainCatcher 01.10.2026; Bitcoin Sistemi 01.10.2026); дополнительно KuCoin Futures делистила PROMPTUSDT перп 05.10.2026 (страница делистингов KuCoin) — уход перп-ликвидности и шорт-инфраструктуры с крупнейших бирж; исключение бессрочное",
+   "event_date": null
+  },
+  "RED": {
+   "reason": "РЕКУРРЕНТНЫЕ РАЗЛОКИ: ежемесячные транши RedStone 6-го числа: ~40.85M RED (early backers 26.42M + core contributors 5.56M + ecosystem 5.54M + protocol dev 3.33M), ~8.5% циркуляции при 481M unlocked (Tokenomist 48.11%, подтверждено Yahoo/BeInCrypto по траншам 06.03 и 06.05.2026; CoinMarketCap: >72% supply заблокировано, вестинг 4 года); транш 06.10.2026 исполнен, далее ежемесячно — исключение бесср",
+   "event_date": null
+  }
+ }
+}

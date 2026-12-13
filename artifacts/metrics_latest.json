@@ -2,10 +2,10 @@
   "schema_version": 1,
   "status": "есть закрытые сделки",
   "provenance": {
-    "git_sha": "30d87fcda937",
-    "generated_utc": "2026-10-26T14:16:54Z",
+    "git_sha": "013d2100f63d",
+    "generated_utc": "2026-12-11T00:12:40Z",
     "tool_version": "1.0.0",
-    "python": "3.12.15"
+    "python": "3.12.16"
   },
   "rules_sha256": "80a3f55a0934c270e1dde5e793e430e003ea0b2149600d270f734b5ec944bd2a",
   "rules_file": "screener_tournament_rules_v1.md",
@@ -40,23 +40,23 @@
   "sources": {
     "tournament.json": {
       "exists": true,
-      "size_bytes": 191228,
-      "mtime_utc": "2026-10-26T14:16:25Z"
+      "size_bytes": 258365,
+      "mtime_utc": "2026-12-11T00:12:13Z"
     },
     "positions.json": {
       "exists": true,
-      "size_bytes": 48233,
-      "mtime_utc": "2026-10-26T14:16:25Z"
+      "size_bytes": 69096,
+      "mtime_utc": "2026-12-11T00:12:13Z"
     },
     "candidates_log.jsonl": {
       "exists": true,
-      "size_bytes": 25172470,
-      "mtime_utc": "2026-10-26T14:16:25Z"
+      "size_bytes": 36234697,
+      "mtime_utc": "2026-12-11T00:12:13Z"
     },
     "costs.yaml": {
       "exists": true,
       "size_bytes": 13222,
-      "mtime_utc": "2026-10-26T14:16:25Z"
+      "mtime_utc": "2026-12-11T00:12:13Z"
     }
   },
   "paths_are_relative_to": "корень репозитория (repo_dir)",
@@ -75,47 +75,47 @@
     "max_drawdown_pct_equal_weight": "равновзвешенный портфель: капитал делится поровну между всеми N закрытыми сделками, результат приходит в день выхода, просадка меряется по датам; от порядка внутри дня не зависит вовсе",
     "limitation": "ни одно из двух чисел не является просадкой портфеля дорожки: дорожка держит до 60 позиций одновременно, а переоценки открытых позиций в расчёте нет и быть не может (§2 замороженных правил запрещает open_pnl в любом виде). max_drawdown_pct — просадка последовательности исходов, max_drawdown_pct_equal_weight — просадка РЕАЛИЗОВАННОГО результата портфеля, то есть нижняя оценка настоящей"
   },
-  "n_closed_total": 412,
-  "n_open_total": 368,
-  "n_trades_total": 780,
+  "n_closed_total": 619,
+  "n_open_total": 420,
+  "n_trades_total": 1039,
   "liq_class_fallback_n": 153,
   "liq_class_fallback_n_all": 153,
-  "liq_class_fallback_n_closed": 151,
+  "liq_class_fallback_n_closed": 152,
   "liq_class_fallback_note": "liq_class_fallback_n_all — по ВСЕМ загруженным сделкам (закрытым и открытым), liq_class_fallback_n_closed — только по закрытым; liq_class_fallback_n = ..._all",
   "tracks_without_closed": [],
   "tracks": {
     "A0": {
-      "n_closed": 38,
-      "n_open": 30,
-      "mean_gross": 6.002632,
-      "median_gross": 2.95,
-      "mean_net": 4.257595,
-      "median_net": 1.9761,
+      "n_closed": 59,
+      "n_open": 36,
+      "mean_gross": -9.916949,
+      "median_gross": -9.2,
+      "mean_net": -11.221703,
+      "median_net": -11.3792,
       "iqr_net": [
-        -16.460425,
-        19.9412
+        -43.74655,
+        15.13835
       ],
-      "share_profitable_net": 0.526316,
+      "share_profitable_net": 0.355932,
       "max_drawdown_pct": 282.9856,
-      "max_drawdown_pct_equal_weight": 6.937053,
+      "max_drawdown_pct_equal_weight": 13.953806,
       "max_drawdown_note": "«одна ставка за раз», а дорожка держит до 60 позиций сразу — это НЕ просадка портфеля; портфельная оценка рядом: max_drawdown_pct_equal_weight",
       "equity_curve_order": "exit_date, entry_date, track, cg_id, sym, ret_net_pct",
-      "top3_contribution_share": 2.004505,
-      "top3_contribution_note": "доля суммы 3 лучших сделок в общей сумме net",
-      "worst_trade_net": -68.6212,
+      "top3_contribution_share": null,
+      "top3_contribution_note": "сумма net <= 0 (-662.0805) — доля вклада не определена, деление на неположительную сумму меняет смысл числа",
+      "worst_trade_net": -76.168,
       "best_trade_net": 128.0921,
       "liq_class_fallback_n": 21,
       "liq_class_fallback_n_all": 21,
       "liq_class_fallback_n_closed": 21,
       "liq_class_fallback_note": "liq_class_fallback_n_all — по ВСЕМ загруженным сделкам (закрытым и открытым), liq_class_fallback_n_closed — только по закрытым; liq_class_fallback_n = ..._all",
       "liq_class_counts": {
-        "deep": 13,
-        "medium": 4,
+        "deep": 29,
+        "medium": 9,
         "unknown": 21
       },
       "liq_class_counts_all": {
-        "deep": 33,
-        "medium": 14,
+        "deep": 52,
+        "medium": 22,
         "unknown": 21
       },
       "n_closed_without_ret": 0,
@@ -123,46 +123,46 @@
       "sensitivity": [
         {
           "mult": 0.5,
-          "n_closed": 38,
-          "mean_net": 5.130113,
-          "median_net": 2.46305,
-          "share_profitable_net": 0.526316
+          "n_closed": 59,
+          "mean_net": -10.569326,
+          "median_net": -10.2896,
+          "share_profitable_net": 0.355932
         },
         {
           "mult": 1.0,
-          "n_closed": 38,
-          "mean_net": 4.257595,
-          "median_net": 1.9761,
-          "share_profitable_net": 0.526316
+          "n_closed": 59,
+          "mean_net": -11.221703,
+          "median_net": -11.3792,
+          "share_profitable_net": 0.355932
         },
         {
           "mult": 2.0,
-          "n_closed": 38,
-          "mean_net": 2.512558,
-          "median_net": 0.7948,
-          "share_profitable_net": 0.5
+          "n_closed": 59,
+          "mean_net": -12.526458,
+          "median_net": -13.5584,
+          "share_profitable_net": 0.338983
         }
       ],
       "in_statistical_test": false
     },
     "A1": {
-      "n_closed": 56,
-      "n_open": 50,
-      "mean_gross": 11.841071,
-      "median_gross": 9.15,
-      "mean_net": 10.290804,
-      "median_net": 8.0425,
+      "n_closed": 84,
+      "n_open": 60,
+      "mean_gross": -3.377381,
+      "median_gross": -8.45,
+      "mean_net": -4.598425,
+      "median_net": -9.31985,
       "iqr_net": [
-        -15.635225,
-        26.2456
+        -35.749075,
+        15.568925
       ],
-      "share_profitable_net": 0.607143,
-      "max_drawdown_pct": 29.657478,
-      "max_drawdown_pct_equal_weight": 1.189508,
+      "share_profitable_net": 0.416667,
+      "max_drawdown_pct": 141.022526,
+      "max_drawdown_pct_equal_weight": 10.83048,
       "max_drawdown_note": "«одна ставка за раз», а дорожка держит до 60 позиций сразу — это НЕ просадка портфеля; портфельная оценка рядом: max_drawdown_pct_equal_weight",
       "equity_curve_order": "exit_date, entry_date, track, cg_id, sym, ret_net_pct",
-      "top3_contribution_share": 0.692978,
-      "top3_contribution_note": "доля суммы 3 лучших сделок в общей сумме net",
+      "top3_contribution_share": null,
+      "top3_contribution_note": "сумма net <= 0 (-386.2677) — доля вклада не определена, деление на неположительную сумму меняет смысл числа",
       "worst_trade_net": -82.0416,
       "best_trade_net": 158.4608,
       "liq_class_fallback_n": 20,
@@ -170,14 +170,14 @@
       "liq_class_fallback_n_closed": 20,
       "liq_class_fallback_note": "liq_class_fallback_n_all — по ВСЕМ загруженным сделкам (закрытым и открытым), liq_class_fallback_n_closed — только по закрытым; liq_class_fallback_n = ..._all",
       "liq_class_counts": {
-        "deep": 28,
-        "medium": 7,
-        "thin": 1,
+        "deep": 50,
+        "medium": 12,
+        "thin": 2,
         "unknown": 20
       },
       "liq_class_counts_all": {
-        "deep": 67,
-        "medium": 16,
+        "deep": 91,
+        "medium": 30,
         "thin": 3,
         "unknown": 20
       },
@@ -186,59 +186,60 @@
       "sensitivity": [
         {
           "mult": 0.5,
-          "n_closed": 56,
-          "mean_net": 11.065938,
-          "median_net": 8.767975,
-          "share_profitable_net": 0.607143
+          "n_closed": 84,
+          "mean_net": -3.987903,
+          "median_net": -8.884925,
+          "share_profitable_net": 0.416667
         },
         {
           "mult": 1.0,
-          "n_closed": 56,
-          "mean_net": 10.290804,
-          "median_net": 8.0425,
-          "share_profitable_net": 0.607143
+          "n_closed": 84,
+          "mean_net": -4.598425,
+          "median_net": -9.31985,
+          "share_profitable_net": 0.416667
         },
         {
           "mult": 2.0,
-          "n_closed": 56,
-          "mean_net": 8.740536,
-          "median_net": 6.148,
-          "share_profitable_net": 0.589286
+          "n_closed": 84,
+          "mean_net": -5.819469,
+          "median_net": -10.1261,
+          "share_profitable_net": 0.404762
         }
       ],
       "in_statistical_test": true
     },
     "A2": {
-      "n_closed": 60,
-      "n_open": 55,
-      "mean_gross": 57.4,
-      "median_gross": 2.1,
-      "mean_net": 55.698893,
-      "median_net": 0.01585,
+      "n_closed": 90,
+      "n_open": 60,
+      "mean_gross": 25.515556,
+      "median_gross": -11.95,
+      "mean_net": 24.224287,
+      "median_net": -13.08225,
       "iqr_net": [
-        -18.476925,
-        26.129525
+        -38.18575,
+        11.3984
       ],
-      "share_profitable_net": 0.5,
+      "share_profitable_net": 0.355556,
       "max_drawdown_pct": 112.3104,
-      "max_drawdown_pct_equal_weight": 1.724107,
+      "max_drawdown_pct_equal_weight": 9.413013,
       "max_drawdown_note": "«одна ставка за раз», а дорожка держит до 60 позиций сразу — это НЕ просадка портфеля; портфельная оценка рядом: max_drawdown_pct_equal_weight",
       "equity_curve_order": "exit_date, entry_date, track, cg_id, sym, ret_net_pct",
-      "top3_contribution_share": 0.914572,
+      "top3_contribution_share": 1.401917,
       "top3_contribution_note": "доля суммы 3 лучших сделок в общей сумме net",
-      "worst_trade_net": -53.7262,
+      "worst_trade_net": -88.7791,
       "best_trade_net": 2750.1086,
       "liq_class_fallback_n": 20,
       "liq_class_fallback_n_all": 20,
       "liq_class_fallback_n_closed": 20,
       "liq_class_fallback_note": "liq_class_fallback_n_all — по ВСЕМ загруженным сделкам (закрытым и открытым), liq_class_fallback_n_closed — только по закрытым; liq_class_fallback_n = ..._all",
       "liq_class_counts": {
-        "deep": 40,
+        "deep": 68,
+        "medium": 2,
         "unknown": 20
       },
       "liq_class_counts_all": {
-        "deep": 92,
-        "medium": 3,
+        "deep": 124,
+        "medium": 6,
         "unknown": 20
       },
       "n_closed_without_ret": 0,
@@ -246,45 +247,45 @@
       "sensitivity": [
         {
           "mult": 0.5,
-          "n_closed": 60,
-          "mean_net": 56.549447,
-          "median_net": 0.8748,
-          "share_profitable_net": 0.533333
+          "n_closed": 90,
+          "mean_net": 24.869921,
+          "median_net": -12.391125,
+          "share_profitable_net": 0.377778
         },
         {
           "mult": 1.0,
-          "n_closed": 60,
-          "mean_net": 55.698893,
-          "median_net": 0.01585,
-          "share_profitable_net": 0.5
+          "n_closed": 90,
+          "mean_net": 24.224287,
+          "median_net": -13.08225,
+          "share_profitable_net": 0.355556
         },
         {
           "mult": 2.0,
-          "n_closed": 60,
-          "mean_net": 53.997787,
-          "median_net": -1.0056,
-          "share_profitable_net": 0.483333
+          "n_closed": 90,
+          "mean_net": 22.933018,
+          "median_net": -14.4645,
+          "share_profitable_net": 0.344444
         }
       ],
       "in_statistical_test": true
     },
     "A3": {
-      "n_closed": 60,
-      "n_open": 55,
-      "mean_gross": 17.166667,
-      "median_gross": 1.8,
-      "mean_net": 15.159962,
-      "median_net": -0.6432,
+      "n_closed": 90,
+      "n_open": 60,
+      "mean_gross": 3.096667,
+      "median_gross": -10.0,
+      "mean_net": 1.455797,
+      "median_net": -11.4254,
       "iqr_net": [
-        -23.7628,
-        24.7084
+        -41.461,
+        22.1915
       ],
-      "share_profitable_net": 0.483333,
-      "max_drawdown_pct": 35.284956,
-      "max_drawdown_pct_equal_weight": 0.775233,
+      "share_profitable_net": 0.388889,
+      "max_drawdown_pct": 85.614004,
+      "max_drawdown_pct_equal_weight": 8.356031,
       "max_drawdown_note": "«одна ставка за раз», а дорожка держит до 60 позиций сразу — это НЕ просадка портфеля; портфельная оценка рядом: max_drawdown_pct_equal_weight",
       "equity_curve_order": "exit_date, entry_date, track, cg_id, sym, ret_net_pct",
-      "top3_contribution_share": 1.107455,
+      "top3_contribution_share": 8.225233,
       "top3_contribution_note": "доля суммы 3 лучших сделок в общей сумме net",
       "worst_trade_net": -95.1343,
       "best_trade_net": 580.6624,
@@ -293,15 +294,15 @@
       "liq_class_fallback_n_closed": 20,
       "liq_class_fallback_note": "liq_class_fallback_n_all — по ВСЕМ загруженным сделкам (закрытым и открытым), liq_class_fallback_n_closed — только по закрытым; liq_class_fallback_n = ..._all",
       "liq_class_counts": {
-        "deep": 13,
-        "medium": 21,
-        "thin": 6,
+        "deep": 16,
+        "medium": 45,
+        "thin": 9,
         "unknown": 20
       },
       "liq_class_counts_all": {
-        "deep": 21,
-        "medium": 61,
-        "thin": 13,
+        "deep": 27,
+        "medium": 85,
+        "thin": 18,
         "unknown": 20
       },
       "n_closed_without_ret": 0,
@@ -309,46 +310,46 @@
       "sensitivity": [
         {
           "mult": 0.5,
-          "n_closed": 60,
-          "mean_net": 16.163314,
-          "median_net": 0.5784,
-          "share_profitable_net": 0.516667
+          "n_closed": 90,
+          "mean_net": 2.276232,
+          "median_net": -10.6127,
+          "share_profitable_net": 0.411111
         },
         {
           "mult": 1.0,
-          "n_closed": 60,
-          "mean_net": 15.159962,
-          "median_net": -0.6432,
-          "share_profitable_net": 0.483333
+          "n_closed": 90,
+          "mean_net": 1.455797,
+          "median_net": -11.4254,
+          "share_profitable_net": 0.388889
         },
         {
           "mult": 2.0,
-          "n_closed": 60,
-          "mean_net": 13.153257,
-          "median_net": -3.0384,
-          "share_profitable_net": 0.45
+          "n_closed": 90,
+          "mean_net": -0.185073,
+          "median_net": -13.0508,
+          "share_profitable_net": 0.366667
         }
       ],
       "in_statistical_test": true
     },
     "A4": {
-      "n_closed": 60,
-      "n_open": 55,
-      "mean_gross": 5.513333,
-      "median_gross": 3.6,
-      "mean_net": 3.98256,
-      "median_net": 2.6183,
+      "n_closed": 90,
+      "n_open": 60,
+      "mean_gross": -10.145556,
+      "median_gross": -14.65,
+      "mean_net": -11.360197,
+      "median_net": -16.6984,
       "iqr_net": [
-        -17.973475,
-        22.854
+        -43.399,
+        15.808625
       ],
-      "share_profitable_net": 0.516667,
-      "max_drawdown_pct": 54.8688,
-      "max_drawdown_pct_equal_weight": 3.95722,
+      "share_profitable_net": 0.355556,
+      "max_drawdown_pct": 228.400777,
+      "max_drawdown_pct_equal_weight": 15.990211,
       "max_drawdown_note": "«одна ставка за раз», а дорожка держит до 60 позиций сразу — это НЕ просадка портфеля; портфельная оценка рядом: max_drawdown_pct_equal_weight",
       "equity_curve_order": "exit_date, entry_date, track, cg_id, sym, ret_net_pct",
-      "top3_contribution_share": 1.522581,
-      "top3_contribution_note": "доля суммы 3 лучших сделок в общей сумме net",
+      "top3_contribution_share": null,
+      "top3_contribution_note": "сумма net <= 0 (-1022.4177) — доля вклада не определена, деление на неположительную сумму меняет смысл числа",
       "worst_trade_net": -95.1343,
       "best_trade_net": 128.9196,
       "liq_class_fallback_n": 21,
@@ -356,14 +357,15 @@
       "liq_class_fallback_n_closed": 21,
       "liq_class_fallback_note": "liq_class_fallback_n_all — по ВСЕМ загруженным сделкам (закрытым и открытым), liq_class_fallback_n_closed — только по закрытым; liq_class_fallback_n = ..._all",
       "liq_class_counts": {
-        "deep": 23,
-        "medium": 16,
+        "deep": 38,
+        "medium": 30,
+        "thin": 1,
         "unknown": 21
       },
       "liq_class_counts_all": {
-        "deep": 54,
-        "medium": 39,
-        "thin": 1,
+        "deep": 75,
+        "medium": 52,
+        "thin": 2,
         "unknown": 21
       },
       "n_closed_without_ret": 0,
@@ -371,46 +373,46 @@
       "sensitivity": [
         {
           "mult": 0.5,
-          "n_closed": 60,
-          "mean_net": 4.747947,
-          "median_net": 3.10915,
-          "share_profitable_net": 0.516667
+          "n_closed": 90,
+          "mean_net": -10.752876,
+          "median_net": -15.6742,
+          "share_profitable_net": 0.355556
         },
         {
           "mult": 1.0,
-          "n_closed": 60,
-          "mean_net": 3.98256,
-          "median_net": 2.6183,
-          "share_profitable_net": 0.516667
+          "n_closed": 90,
+          "mean_net": -11.360197,
+          "median_net": -16.6984,
+          "share_profitable_net": 0.355556
         },
         {
           "mult": 2.0,
-          "n_closed": 60,
-          "mean_net": 2.451787,
-          "median_net": 1.6366,
-          "share_profitable_net": 0.516667
+          "n_closed": 90,
+          "mean_net": -12.574838,
+          "median_net": -18.7468,
+          "share_profitable_net": 0.355556
         }
       ],
       "in_statistical_test": true
     },
     "A5": {
-      "n_closed": 60,
-      "n_open": 55,
-      "mean_gross": 12.593333,
-      "median_gross": -1.45,
-      "mean_net": 11.064428,
-      "median_net": -2.13985,
+      "n_closed": 90,
+      "n_open": 56,
+      "mean_gross": -5.294444,
+      "median_gross": -16.35,
+      "mean_net": -6.462107,
+      "median_net": -16.93555,
       "iqr_net": [
-        -19.840075,
-        19.40825
+        -40.56895,
+        9.0116
       ],
-      "share_profitable_net": 0.483333,
-      "max_drawdown_pct": 66.685016,
-      "max_drawdown_pct_equal_weight": 1.990685,
+      "share_profitable_net": 0.344444,
+      "max_drawdown_pct": 157.412664,
+      "max_drawdown_pct_equal_weight": 13.493961,
       "max_drawdown_note": "«одна ставка за раз», а дорожка держит до 60 позиций сразу — это НЕ просадка портфеля; портфельная оценка рядом: max_drawdown_pct_equal_weight",
       "equity_curve_order": "exit_date, entry_date, track, cg_id, sym, ret_net_pct",
-      "top3_contribution_share": 0.793167,
-      "top3_contribution_note": "доля суммы 3 лучших сделок в общей сумме net",
+      "top3_contribution_share": null,
+      "top3_contribution_note": "сумма net <= 0 (-581.5896) — доля вклада не определена, деление на неположительную сумму меняет смысл числа",
       "worst_trade_net": -87.2548,
       "best_trade_net": 251.3234,
       "liq_class_fallback_n": 20,
@@ -418,13 +420,14 @@
       "liq_class_fallback_n_closed": 20,
       "liq_class_fallback_note": "liq_class_fallback_n_all — по ВСЕМ загруженным сделкам (закрытым и открытым), liq_class_fallback_n_closed — только по закрытым; liq_class_fallback_n = ..._all",
       "liq_class_counts": {
-        "deep": 32,
-        "medium": 8,
+        "deep": 59,
+        "medium": 11,
         "unknown": 20
       },
       "liq_class_counts_all": {
-        "deep": 78,
-        "medium": 17,
+        "deep": 93,
+        "medium": 32,
+        "thin": 1,
         "unknown": 20
       },
       "n_closed_without_ret": 0,
@@ -432,60 +435,60 @@
       "sensitivity": [
         {
           "mult": 0.5,
-          "n_closed": 60,
-          "mean_net": 11.828881,
-          "median_net": -1.794925,
-          "share_profitable_net": 0.483333
+          "n_closed": 90,
+          "mean_net": -5.878276,
+          "median_net": -16.642775,
+          "share_profitable_net": 0.344444
         },
         {
           "mult": 1.0,
-          "n_closed": 60,
-          "mean_net": 11.064428,
-          "median_net": -2.13985,
-          "share_profitable_net": 0.483333
+          "n_closed": 90,
+          "mean_net": -6.462107,
+          "median_net": -16.93555,
+          "share_profitable_net": 0.344444
         },
         {
           "mult": 2.0,
-          "n_closed": 60,
-          "mean_net": 9.535523,
-          "median_net": -2.8297,
-          "share_profitable_net": 0.466667
+          "n_closed": 90,
+          "mean_net": -7.629769,
+          "median_net": -17.5211,
+          "share_profitable_net": 0.333333
         }
       ],
       "in_statistical_test": true
     },
     "A6": {
-      "n_closed": 21,
-      "n_open": 17,
-      "mean_gross": 10.119048,
-      "median_gross": 9.8,
-      "mean_net": 8.720081,
-      "median_net": 7.1648,
+      "n_closed": 29,
+      "n_open": 28,
+      "mean_gross": -2.986207,
+      "median_gross": -5.7,
+      "mean_net": -4.128934,
+      "median_net": -6.3601,
       "iqr_net": [
-        -10.5984,
-        20.7312
+        -33.6676,
+        17.5712
       ],
-      "share_profitable_net": 0.619048,
-      "max_drawdown_pct": 54.7312,
-      "max_drawdown_pct_equal_weight": 1.46674,
+      "share_profitable_net": 0.482759,
+      "max_drawdown_pct": 106.385568,
+      "max_drawdown_pct_equal_weight": 10.46734,
       "max_drawdown_note": "«одна ставка за раз», а дорожка держит до 60 позиций сразу — это НЕ просадка портфеля; портфельная оценка рядом: max_drawdown_pct_equal_weight",
       "equity_curve_order": "exit_date, entry_date, track, cg_id, sym, ret_net_pct",
-      "top3_contribution_share": 1.106677,
-      "top3_contribution_note": "доля суммы 3 лучших сделок в общей сумме net",
-      "worst_trade_net": -44.2704,
+      "top3_contribution_share": null,
+      "top3_contribution_note": "сумма net <= 0 (-119.7391) — доля вклада не определена, деление на неположительную сумму меняет смысл числа",
+      "worst_trade_net": -61.0744,
       "best_trade_net": 128.0921,
       "liq_class_fallback_n": 7,
       "liq_class_fallback_n_all": 7,
       "liq_class_fallback_n_closed": 7,
       "liq_class_fallback_note": "liq_class_fallback_n_all — по ВСЕМ загруженным сделкам (закрытым и открытым), liq_class_fallback_n_closed — только по закрытым; liq_class_fallback_n = ..._all",
       "liq_class_counts": {
-        "deep": 11,
-        "medium": 3,
+        "deep": 18,
+        "medium": 4,
         "unknown": 7
       },
       "liq_class_counts_all": {
-        "deep": 22,
-        "medium": 9,
+        "deep": 35,
+        "medium": 15,
         "unknown": 7
       },
       "n_closed_without_ret": 0,
@@ -493,62 +496,62 @@
       "sensitivity": [
         {
           "mult": 0.5,
-          "n_closed": 21,
-          "mean_net": 9.419564,
-          "median_net": 8.4824,
-          "share_profitable_net": 0.619048
+          "n_closed": 29,
+          "mean_net": -3.557571,
+          "median_net": -6.03005,
+          "share_profitable_net": 0.482759
         },
         {
           "mult": 1.0,
-          "n_closed": 21,
-          "mean_net": 8.720081,
-          "median_net": 7.1648,
-          "share_profitable_net": 0.619048
+          "n_closed": 29,
+          "mean_net": -4.128934,
+          "median_net": -6.3601,
+          "share_profitable_net": 0.482759
         },
         {
           "mult": 2.0,
-          "n_closed": 21,
-          "mean_net": 7.321114,
-          "median_net": 4.5296,
-          "share_profitable_net": 0.52381
+          "n_closed": 29,
+          "mean_net": -5.271662,
+          "median_net": -7.0202,
+          "share_profitable_net": 0.413793
         }
       ],
       "in_statistical_test": true
     },
     "A7": {
-      "n_closed": 57,
-      "n_open": 51,
-      "mean_gross": 13.757895,
-      "median_gross": 14.2,
-      "mean_net": 11.819432,
-      "median_net": 12.8296,
+      "n_closed": 87,
+      "n_open": 60,
+      "mean_gross": -1.816092,
+      "median_gross": -7.1,
+      "mean_net": -3.381759,
+      "median_net": -8.2148,
       "iqr_net": [
-        -15.3284,
-        33.9728
+        -36.6604,
+        26.1268
       ],
-      "share_profitable_net": 0.578947,
-      "max_drawdown_pct": 45.13407,
-      "max_drawdown_pct_equal_weight": 1.930728,
+      "share_profitable_net": 0.413793,
+      "max_drawdown_pct": 121.598678,
+      "max_drawdown_pct_equal_weight": 11.51048,
       "max_drawdown_note": "«одна ставка за раз», а дорожка держит до 60 позиций сразу — это НЕ просадка портфеля; портфельная оценка рядом: max_drawdown_pct_equal_weight",
       "equity_curve_order": "exit_date, entry_date, track, cg_id, sym, ret_net_pct",
-      "top3_contribution_share": 0.453012,
-      "top3_contribution_note": "доля суммы 3 лучших сделок в общей сумме net",
+      "top3_contribution_share": null,
+      "top3_contribution_note": "сумма net <= 0 (-294.2130) — доля вклада не определена, деление на неположительную сумму меняет смысл числа",
       "worst_trade_net": -74.624,
       "best_trade_net": 105.0576,
       "liq_class_fallback_n": 24,
       "liq_class_fallback_n_all": 24,
-      "liq_class_fallback_n_closed": 22,
+      "liq_class_fallback_n_closed": 23,
       "liq_class_fallback_note": "liq_class_fallback_n_all — по ВСЕМ загруженным сделкам (закрытым и открытым), liq_class_fallback_n_closed — только по закрытым; liq_class_fallback_n = ..._all",
       "liq_class_counts": {
-        "deep": 4,
-        "medium": 27,
-        "thin": 4,
-        "unknown": 22
+        "deep": 8,
+        "medium": 50,
+        "thin": 6,
+        "unknown": 23
       },
       "liq_class_counts_all": {
-        "deep": 15,
-        "medium": 60,
-        "thin": 9,
+        "deep": 22,
+        "medium": 80,
+        "thin": 21,
         "unknown": 24
       },
       "n_closed_without_ret": 0,
@@ -556,63 +559,63 @@
       "sensitivity": [
         {
           "mult": 0.5,
-          "n_closed": 57,
-          "mean_net": 12.788663,
-          "median_net": 13.5148,
-          "share_profitable_net": 0.578947
+          "n_closed": 87,
+          "mean_net": -2.598925,
+          "median_net": -7.6574,
+          "share_profitable_net": 0.413793
         },
         {
           "mult": 1.0,
-          "n_closed": 57,
-          "mean_net": 11.819432,
-          "median_net": 12.8296,
-          "share_profitable_net": 0.578947
+          "n_closed": 87,
+          "mean_net": -3.381759,
+          "median_net": -8.2148,
+          "share_profitable_net": 0.413793
         },
         {
           "mult": 2.0,
-          "n_closed": 57,
-          "mean_net": 9.880968,
-          "median_net": 11.4592,
-          "share_profitable_net": 0.578947
+          "n_closed": 87,
+          "mean_net": -4.947425,
+          "median_net": -9.3296,
+          "share_profitable_net": 0.413793
         }
       ],
       "in_statistical_test": true
     }
   },
   "overall": {
-    "n_closed": 412,
-    "n_open": 368,
-    "mean_gross": 18.078398,
-    "median_gross": 5.05,
-    "mean_net": 16.381683,
-    "median_net": 3.8678,
+    "n_closed": 619,
+    "n_open": 420,
+    "mean_gross": 0.116478,
+    "median_gross": -10.1,
+    "mean_net": -1.219871,
+    "median_net": -11.574,
     "iqr_net": [
-      -18.51175,
-      25.1158
+      -39.2928,
+      17.4128
     ],
-    "share_profitable_net": 0.531553,
+    "share_profitable_net": 0.38126,
     "max_drawdown_pct": 274.9008,
-    "max_drawdown_pct_equal_weight": 0.639825,
+    "max_drawdown_pct_equal_weight": 11.329813,
     "max_drawdown_note": "«одна ставка за раз», а дорожка держит до 60 позиций сразу — это НЕ просадка портфеля; портфельная оценка рядом: max_drawdown_pct_equal_weight",
     "equity_curve_order": "exit_date, entry_date, track, cg_id, sym, ret_net_pct",
-    "top3_contribution_share": 0.538366,
-    "top3_contribution_note": "доля суммы 3 лучших сделок в общей сумме net",
+    "top3_contribution_share": null,
+    "top3_contribution_note": "сумма net <= 0 (-755.1001) — доля вклада не определена, деление на неположительную сумму меняет смысл числа",
     "worst_trade_net": -95.1343,
     "best_trade_net": 2750.1086,
     "liq_class_fallback_n": 153,
     "liq_class_fallback_n_all": 153,
-    "liq_class_fallback_n_closed": 151,
+    "liq_class_fallback_n_closed": 152,
     "liq_class_fallback_note": "liq_class_fallback_n_all — по ВСЕМ загруженным сделкам (закрытым и открытым), liq_class_fallback_n_closed — только по закрытым; liq_class_fallback_n = ..._all",
     "liq_class_counts": {
-      "deep": 164,
-      "medium": 86,
-      "thin": 11,
-      "unknown": 151
+      "deep": 286,
+      "medium": 163,
+      "thin": 18,
+      "unknown": 152
     },
     "liq_class_counts_all": {
-      "deep": 382,
-      "medium": 219,
-      "thin": 26,
+      "deep": 519,
+      "medium": 322,
+      "thin": 45,
       "unknown": 153
     },
     "n_closed_without_ret": 0,
@@ -620,32 +623,32 @@
     "sensitivity": [
       {
         "mult": 0.5,
-        "n_closed": 412,
-        "mean_net": 17.230041,
-        "median_net": 4.38215,
-        "share_profitable_net": 0.541262
+        "n_closed": 619,
+        "mean_net": -0.551696,
+        "median_net": -10.9129,
+        "share_profitable_net": 0.387722
       },
       {
         "mult": 1.0,
-        "n_closed": 412,
-        "mean_net": 16.381683,
-        "median_net": 3.8678,
-        "share_profitable_net": 0.531553
+        "n_closed": 619,
+        "mean_net": -1.219871,
+        "median_net": -11.574,
+        "share_profitable_net": 0.38126
       },
       {
         "mult": 2.0,
-        "n_closed": 412,
-        "mean_net": 14.684968,
-        "median_net": 2.9282,
-        "share_profitable_net": 0.512136
+        "n_closed": 619,
+        "mean_net": -2.55622,
+        "median_net": -13.5584,
+        "share_profitable_net": 0.368336
       }
     ]
   },
   "funnel": {
     "log_path": "candidates_log.jsonl",
     "status": "ok",
-    "n_runs": 25,
-    "n_lines": 37797,
+    "n_runs": 38,
+    "n_lines": 54316,
     "bad_lines": 0,
     "runs": [
       {
@@ -1347,6 +1350,367 @@
           "share_vanished_since_prev": 0.01011,
           "share_new_coin": 0.02114
         }
+      },
+      {
+        "run_id": "2026-10-29T13:12:45Z-40879772472",
+        "run_ts": "2026-10-29T13:12:45Z",
+        "n_lines": 35,
+        "enter_n": 0,
+        "reject_counts": {
+          "float_gate": 10,
+          "in_top_not_entered": 1,
+          "low_score": 6,
+          "no_perp": 18
+        },
+        "no_perp_n": 18,
+        "no_perp_share": 0.514286,
+        "no_perp_sources": {
+          "prev_run_id": "2026-10-26T13:18:38Z-40328709930",
+          "no_venue_at_all": 18,
+          "venues_but_no_perp": 0,
+          "venues_field_missing": 0,
+          "vanished_since_prev": 0,
+          "new_coin": 1,
+          "share_no_venue_at_all": 1.0,
+          "share_vanished_since_prev": 0.0,
+          "share_new_coin": 0.055556
+        }
+      },
+      {
+        "run_id": "2026-11-02T16:13:42Z-41478540932",
+        "run_ts": "2026-11-02T16:13:42Z",
+        "n_lines": 1487,
+        "enter_n": 5,
+        "reject_counts": {
+          "below_top_n": 18,
+          "blacklist": 6,
+          "float_gate": 239,
+          "in_top_not_entered": 12,
+          "low_score": 145,
+          "no_perp": 1062,
+          "none": 5
+        },
+        "no_perp_n": 1062,
+        "no_perp_share": 0.71419,
+        "no_perp_sources": {
+          "prev_run_id": "2026-10-29T13:12:45Z-40879772472",
+          "no_venue_at_all": 1062,
+          "venues_but_no_perp": 0,
+          "venues_field_missing": 0,
+          "vanished_since_prev": 0,
+          "new_coin": 1046,
+          "share_no_venue_at_all": 1.0,
+          "share_vanished_since_prev": 0.0,
+          "share_new_coin": 0.984934
+        }
+      },
+      {
+        "run_id": "2026-11-05T14:49:24Z-42047912314",
+        "run_ts": "2026-11-05T14:49:24Z",
+        "n_lines": 1489,
+        "enter_n": 3,
+        "reject_counts": {
+          "below_top_n": 29,
+          "blacklist": 6,
+          "float_gate": 235,
+          "in_top_not_entered": 13,
+          "low_score": 128,
+          "no_perp": 1075,
+          "none": 3
+        },
+        "no_perp_n": 1075,
+        "no_perp_share": 0.721961,
+        "no_perp_sources": {
+          "prev_run_id": "2026-11-02T16:13:42Z-41478540932",
+          "no_venue_at_all": 1075,
+          "venues_but_no_perp": 0,
+          "venues_field_missing": 0,
+          "vanished_since_prev": 6,
+          "new_coin": 25,
+          "share_no_venue_at_all": 1.0,
+          "share_vanished_since_prev": 0.005581,
+          "share_new_coin": 0.023256
+        }
+      },
+      {
+        "run_id": "2026-11-09T16:36:26Z-42655593937",
+        "run_ts": "2026-11-09T16:36:26Z",
+        "n_lines": 1455,
+        "enter_n": 2,
+        "reject_counts": {
+          "below_top_n": 20,
+          "blacklist": 7,
+          "float_gate": 237,
+          "in_top_not_entered": 14,
+          "low_score": 131,
+          "no_perp": 1044,
+          "none": 2
+        },
+        "no_perp_n": 1044,
+        "no_perp_share": 0.717526,
+        "no_perp_sources": {
+          "prev_run_id": "2026-11-05T14:49:24Z-42047912314",
+          "no_venue_at_all": 1044,
+          "venues_but_no_perp": 0,
+          "venues_field_missing": 0,
+          "vanished_since_prev": 0,
+          "new_coin": 22,
+          "share_no_venue_at_all": 1.0,
+          "share_vanished_since_prev": 0.0,
+          "share_new_coin": 0.021073
+        }
+      },
+      {
+        "run_id": "2026-11-12T15:28:00Z-43247123406",
+        "run_ts": "2026-11-12T15:28:00Z",
+        "n_lines": 1421,
+        "enter_n": 1,
+        "reject_counts": {
+          "below_top_n": 18,
+          "blacklist": 7,
+          "float_gate": 234,
+          "in_top_not_entered": 15,
+          "low_score": 136,
+          "no_perp": 1010,
+          "none": 1
+        },
+        "no_perp_n": 1010,
+        "no_perp_share": 0.710767,
+        "no_perp_sources": {
+          "prev_run_id": "2026-11-09T16:36:26Z-42655593937",
+          "no_venue_at_all": 1010,
+          "venues_but_no_perp": 0,
+          "venues_field_missing": 0,
+          "vanished_since_prev": 0,
+          "new_coin": 23,
+          "share_no_venue_at_all": 1.0,
+          "share_vanished_since_prev": 0.0,
+          "share_new_coin": 0.022772
+        }
+      },
+      {
+        "run_id": "2026-11-16T16:03:55Z-43902277767",
+        "run_ts": "2026-11-16T16:03:55Z",
+        "n_lines": 1391,
+        "enter_n": 1,
+        "reject_counts": {
+          "below_top_n": 22,
+          "blacklist": 6,
+          "float_gate": 235,
+          "in_top_not_entered": 14,
+          "low_score": 128,
+          "no_perp": 985,
+          "none": 1
+        },
+        "no_perp_n": 985,
+        "no_perp_share": 0.708124,
+        "no_perp_sources": {
+          "prev_run_id": "2026-11-12T15:28:00Z-43247123406",
+          "no_venue_at_all": 985,
+          "venues_but_no_perp": 0,
+          "venues_field_missing": 0,
+          "vanished_since_prev": 11,
+          "new_coin": 23,
+          "share_no_venue_at_all": 1.0,
+          "share_vanished_since_prev": 0.011168,
+          "share_new_coin": 0.02335
+        }
+      },
+      {
+        "run_id": "2026-11-19T15:56:19Z-44559467385",
+        "run_ts": "2026-11-19T15:56:19Z",
+        "n_lines": 1365,
+        "enter_n": 2,
+        "reject_counts": {
+          "below_top_n": 24,
+          "blacklist": 6,
+          "float_gate": 233,
+          "in_top_not_entered": 13,
+          "low_score": 127,
+          "no_perp": 960,
+          "none": 2
+        },
+        "no_perp_n": 960,
+        "no_perp_share": 0.703297,
+        "no_perp_sources": {
+          "prev_run_id": "2026-11-16T16:03:55Z-43902277767",
+          "no_venue_at_all": 960,
+          "venues_but_no_perp": 0,
+          "venues_field_missing": 0,
+          "vanished_since_prev": 0,
+          "new_coin": 23,
+          "share_no_venue_at_all": 1.0,
+          "share_vanished_since_prev": 0.0,
+          "share_new_coin": 0.023958
+        }
+      },
+      {
+        "run_id": "2026-11-23T18:27:09Z-45237615693",
+        "run_ts": "2026-11-23T18:27:09Z",
+        "n_lines": 1358,
+        "enter_n": 3,
+        "reject_counts": {
+          "below_top_n": 24,
+          "blacklist": 6,
+          "float_gate": 237,
+          "in_top_not_entered": 13,
+          "low_score": 121,
+          "no_perp": 954,
+          "none": 3
+        },
+        "no_perp_n": 954,
+        "no_perp_share": 0.702504,
+        "no_perp_sources": {
+          "prev_run_id": "2026-11-19T15:56:19Z-44559467385",
+          "no_venue_at_all": 954,
+          "venues_but_no_perp": 0,
+          "venues_field_missing": 0,
+          "vanished_since_prev": 0,
+          "new_coin": 29,
+          "share_no_venue_at_all": 1.0,
+          "share_vanished_since_prev": 0.0,
+          "share_new_coin": 0.030398
+        }
+      },
+      {
+        "run_id": "2026-11-26T17:05:53Z-45863956491",
+        "run_ts": "2026-11-26T17:05:53Z",
+        "n_lines": 1342,
+        "enter_n": 2,
+        "reject_counts": {
+          "below_top_n": 11,
+          "blacklist": 5,
+          "float_gate": 240,
+          "in_top_not_entered": 14,
+          "low_score": 136,
+          "no_perp": 934,
+          "none": 2
+        },
+        "no_perp_n": 934,
+        "no_perp_share": 0.695976,
+        "no_perp_sources": {
+          "prev_run_id": "2026-11-23T18:27:09Z-45237615693",
+          "no_venue_at_all": 934,
+          "venues_but_no_perp": 0,
+          "venues_field_missing": 0,
+          "vanished_since_prev": 0,
+          "new_coin": 18,
+          "share_no_venue_at_all": 1.0,
+          "share_vanished_since_prev": 0.0,
+          "share_new_coin": 0.019272
+        }
+      },
+      {
+        "run_id": "2026-11-30T19:31:06Z-46495091528",
+        "run_ts": "2026-11-30T19:31:06Z",
+        "n_lines": 1334,
+        "enter_n": 2,
+        "reject_counts": {
+          "below_top_n": 27,
+          "blacklist": 5,
+          "float_gate": 244,
+          "in_top_not_entered": 14,
+          "low_score": 120,
+          "no_perp": 922,
+          "none": 2
+        },
+        "no_perp_n": 922,
+        "no_perp_share": 0.691154,
+        "no_perp_sources": {
+          "prev_run_id": "2026-11-26T17:05:53Z-45863956491",
+          "no_venue_at_all": 922,
+          "venues_but_no_perp": 0,
+          "venues_field_missing": 0,
+          "vanished_since_prev": 0,
+          "new_coin": 21,
+          "share_no_venue_at_all": 1.0,
+          "share_vanished_since_prev": 0.0,
+          "share_new_coin": 0.022777
+        }
+      },
+      {
+        "run_id": "2026-12-04T06:47:28Z-47283401223",
+        "run_ts": "2026-12-04T06:47:28Z",
+        "n_lines": 1305,
+        "enter_n": 1,
+        "reject_counts": {
+          "below_top_n": 46,
+          "blacklist": 5,
+          "float_gate": 247,
+          "in_top_not_entered": 15,
+          "low_score": 95,
+          "no_perp": 896,
+          "none": 1
+        },
+        "no_perp_n": 896,
+        "no_perp_share": 0.68659,
+        "no_perp_sources": {
+          "prev_run_id": "2026-11-30T19:31:06Z-46495091528",
+          "no_venue_at_all": 896,
+          "venues_but_no_perp": 0,
+          "venues_field_missing": 0,
+          "vanished_since_prev": 0,
+          "new_coin": 23,
+          "share_no_venue_at_all": 1.0,
+          "share_vanished_since_prev": 0.0,
+          "share_new_coin": 0.02567
+        }
+      },
+      {
+        "run_id": "2026-12-07T19:54:30Z-47903867216",
+        "run_ts": "2026-12-07T19:54:30Z",
+        "n_lines": 1274,
+        "enter_n": 4,
+        "reject_counts": {
+          "below_top_n": 34,
+          "blacklist": 6,
+          "float_gate": 248,
+          "in_top_not_entered": 11,
+          "low_score": 105,
+          "no_perp": 866,
+          "none": 4
+        },
+        "no_perp_n": 866,
+        "no_perp_share": 0.679749,
+        "no_perp_sources": {
+          "prev_run_id": "2026-12-04T06:47:28Z-47283401223",
+          "no_venue_at_all": 866,
+          "venues_but_no_perp": 0,
+          "venues_field_missing": 0,
+          "vanished_since_prev": 1,
+          "new_coin": 17,
+          "share_no_venue_at_all": 1.0,
+          "share_vanished_since_prev": 0.001155,
+          "share_new_coin": 0.01963
+        }
+      },
+      {
+        "run_id": "2026-12-10T23:04:42Z-48667858181",
+        "run_ts": "2026-12-10T23:04:42Z",
+        "n_lines": 1263,
+        "enter_n": 2,
+        "reject_counts": {
+          "below_top_n": 19,
+          "blacklist": 6,
+          "float_gate": 249,
+          "in_top_not_entered": 14,
+          "low_score": 116,
+          "no_perp": 857,
+          "none": 2
+        },
+        "no_perp_n": 857,
+        "no_perp_share": 0.678543,
+        "no_perp_sources": {
+          "prev_run_id": "2026-12-07T19:54:30Z-47903867216",
+          "no_venue_at_all": 857,
+          "venues_but_no_perp": 0,
+          "venues_field_missing": 0,
+          "vanished_since_prev": 0,
+          "new_coin": 18,
+          "share_no_venue_at_all": 1.0,
+          "share_vanished_since_prev": 0.0,
+          "share_new_coin": 0.021004
+        }
       }
     ],
     "no_perp_trend": [
@@ -1449,6 +1813,58 @@
       [
         "2026-10-26T13:18:38Z",
         0.723404
+      ],
+      [
+        "2026-10-29T13:12:45Z",
+        0.514286
+      ],
+      [
+        "2026-11-02T16:13:42Z",
+        0.71419
+      ],
+      [
+        "2026-11-05T14:49:24Z",
+        0.721961
+      ],
+      [
+        "2026-11-09T16:36:26Z",
+        0.717526
+      ],
+      [
+        "2026-11-12T15:28:00Z",
+        0.710767
+      ],
+      [
+        "2026-11-16T16:03:55Z",
+        0.708124
+      ],
+      [
+        "2026-11-19T15:56:19Z",
+        0.703297
+      ],
+      [
+        "2026-11-23T18:27:09Z",
+        0.702504
+      ],
+      [
+        "2026-11-26T17:05:53Z",
+        0.695976
+      ],
+      [
+        "2026-11-30T19:31:06Z",
+        0.691154
+      ],
+      [
+        "2026-12-04T06:47:28Z",
+        0.68659
+      ],
+      [
+        "2026-12-07T19:54:30Z",
+        0.679749
+      ],
+      [
+        "2026-12-10T23:04:42Z",
+        0.678543
       ]
     ],
     "weekly": [
@@ -1538,14 +1954,56 @@
       },
       {
         "week": "2026-W44",
-        "n_runs": 1,
-        "n_lines": 1504,
-        "no_perp_n": 1088,
-        "share": 0.723404
+        "n_runs": 2,
+        "n_lines": 1539,
+        "no_perp_n": 1106,
+        "share": 0.718648
+      },
+      {
+        "week": "2026-W45",
+        "n_runs": 2,
+        "n_lines": 2976,
+        "no_perp_n": 2137,
+        "share": 0.718078
+      },
+      {
+        "week": "2026-W46",
+        "n_runs": 2,
+        "n_lines": 2876,
+        "no_perp_n": 2054,
+        "share": 0.714186
+      },
+      {
+        "week": "2026-W47",
+        "n_runs": 2,
+        "n_lines": 2756,
+        "no_perp_n": 1945,
+        "share": 0.705733
+      },
+      {
+        "week": "2026-W48",
+        "n_runs": 2,
+        "n_lines": 2700,
+        "no_perp_n": 1888,
+        "share": 0.699259
+      },
+      {
+        "week": "2026-W49",
+        "n_runs": 2,
+        "n_lines": 2639,
+        "no_perp_n": 1818,
+        "share": 0.688897
+      },
+      {
+        "week": "2026-W50",
+        "n_runs": 2,
+        "n_lines": 2537,
+        "no_perp_n": 1723,
+        "share": 0.679149
       }
     ],
-    "delta_last_week_pp": 0.347,
+    "delta_last_week_pp": -0.9748,
     "note": "разрезы no_perp не складываются в общее число: no_venue_at_all — признак монеты в текущем прогоне, vanished_since_prev и new_coin — её история относительно предыдущего прогона"
   },
-  "note": "Числа посчитаны кодом (metrics.py) по ЗАКРЫТЫМ сделкам. Открытые позиции не участвуют (§2 замороженных правил). net содержит допущение о слиппедже — читать вместе с таблицей sensitivity. Класс ликвидности подставлен худшим (thin) у 153 сделок из 780 загруженных, из них закрытых 151 — поля liq_class_fallback_n_all и liq_class_fallback_n_closed."
+  "note": "Числа посчитаны кодом (metrics.py) по ЗАКРЫТЫМ сделкам. Открытые позиции не участвуют (§2 замороженных правил). net содержит допущение о слиппедже — читать вместе с таблицей sensitivity. Класс ликвидности подставлен худшим (thin) у 153 сделок из 1039 загруженных, из них закрытых 152 — поля liq_class_fallback_n_all и liq_class_fallback_n_closed."
 }
